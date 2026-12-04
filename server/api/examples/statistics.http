@@ -1,0 +1,19 @@
+﻿@server = http://127.0.0.1:5000
+
+### 한국 시간 오늘 · 전체 소자 · 실제 검사
+GET {{server}}/api/v1/statistics/inspections
+
+### MCP3008 · 지정 한국 날짜 · 실제 검사
+GET {{server}}/api/v1/statistics/inspections?from_date=2026-10-22&to_date=2026-10-22&component_type=MCP3008&source=VISION_PC
+
+### 오늘 포함 7일 · 두 소자 · 그래프와 일별 통계
+GET {{server}}/api/v1/statistics/inspections?from_date=2026-10-16&to_date=2026-10-22
+
+### 시험 자료 명시 선택. 최근 60분 알림 평가를 실행하지 않음.
+GET {{server}}/api/v1/statistics/inspections?from_date=2026-10-20&to_date=2026-10-22&source=SIMULATOR
+
+### 정확히 31일 허용
+GET {{server}}/api/v1/statistics/inspections?from_date=2026-10-01&to_date=2026-10-31
+
+### 양끝 포함 32일이므로 400 STATISTICS_RANGE_LIMIT
+GET {{server}}/api/v1/statistics/inspections?from_date=2026-10-01&to_date=2026-11-01

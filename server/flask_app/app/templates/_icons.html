@@ -1,0 +1,28 @@
+{% macro icon(name, cls='') -%}
+<svg class="icon {{ cls }}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+{% if name == 'grid' %}<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>
+{% elif name == 'activity' %}<path d="M3 12h4l3-8 4 16 3-8h4"/>
+{% elif name == 'list' %}<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>
+{% elif name == 'chart' %}<path d="M4 3v17h17M9 15v-4M14 15V6M19 15V9"/>
+{% elif name == 'bell' %}<path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/>
+{% elif name == 'box' %}<path d="m12 3 9 5-9 5-9-5 9-5ZM3 8v9l9 5 9-5V8M12 13v9"/>
+{% elif name == 'sliders' %}<path d="M5 3v5m0 5v8M12 3v10m0 5v3M19 3v2m0 5v11"/><path d="M2 8h6m1 10h6m1-13h6"/>
+{% elif name == 'arrow' %}<path d="M5 12h14m-5-5 5 5-5 5"/>
+{% elif name == 'down' %}<path d="M12 3v12m-4-4 4 4 4-4M4 16v5h16v-5"/>
+{% elif name == 'refresh' %}<path d="M20 7v5h-5M4 17v-5h5"/><path d="M6 7a7 7 0 0 1 12-2l2 3M4 16l2 3a7 7 0 0 0 12-2"/>
+{% elif name == 'check' %}<path d="m6 12 4 4 8-9"/><circle cx="12" cy="12" r="10"/>
+{% elif name == 'warning' %}<path d="m12 3 10 18H2L12 3Z"/><path d="M12 9v5m0 3v.2"/>
+{% elif name == 'search' %}<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>
+{% elif name == 'chevron' %}<path d="m9 5 7 7-7 7"/>
+{% elif name == 'close' %}<path d="m6 6 12 12M18 6 6 18"/>
+{% elif name == 'help' %}<circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4 3v2m-1 3v.1"/>
+{% elif name == 'clock' %}<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>
+{% elif name == 'menu' %}<path d="M4 6h16M4 12h16M4 18h16"/>
+{% elif name == 'plus' %}<path d="M12 5v14M5 12h14"/>
+{% elif name == 'chip' %}<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4"/>
+{% elif name == 'temperature' %}<path d="M9 14V5a3 3 0 0 1 6 0v9a5 5 0 1 1-6 0Z"/><path d="M12 7v10m6-11h3m-3 4h2"/>
+{% elif name == 'drop' %}<path d="M12 2C9 7 4 11 4 15a8 8 0 0 0 16 0c0-4-5-8-8-13Z"/><path d="M8 15a4 4 0 0 0 4 4"/>
+{% elif name == 'motor' %}<rect x="5" y="7" width="14" height="12" rx="2"/><path d="M9 3h6v4m4 6h4M1 13h4m3 9v-3m8 3v-3M9 11v4m3-4v4m3-4v4"/>
+{% else %}<circle cx="12" cy="12" r="8"/><path d="M8 12h8"/>{% endif %}
+</svg>
+{%- endmacro %}

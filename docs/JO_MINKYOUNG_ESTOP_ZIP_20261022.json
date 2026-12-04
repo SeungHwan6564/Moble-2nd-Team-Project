@@ -1,0 +1,27 @@
+{
+  "source_name": "CONVEYOR_ESTOP_TEAM_HANDOFF_CODE__.zip",
+  "sha256": "57e777cb7a922000af8973749925ff45793df31658d7eb100e323673b6021b36",
+  "classification": "teammate reference only; not firmware replacement",
+  "files": [
+    {
+      "path": "main_aux_sorting/main_aux_sorting.ino",
+      "bytes": 314,
+      "sha256": "d8d0ad2681ec0f084f43730c3419ab58b260def8fbb0b2eabfd65aac1ecee676"
+    },
+    {
+      "path": "main_aux_sorting/MainAuxController.cpp",
+      "bytes": 113971,
+      "sha256": "d061a7def2df0212b8bcfaa6fdf4ccbae45fcbf835ea316eb81c4ac0d84c4253"
+    },
+    {
+      "path": "컨베이어_긴급정지_팀장인계_최종수정_20261022.md",
+      "bytes": 6237,
+      "sha256": "6c403fece7cfb334870f6bf5fd01c859a496f35ea0c7fe745b76971c884ebf2c"
+    },
+    {
+      "path": "README_팀장_먼저읽기.txt",
+      "bytes": 374,
+      "sha256": "ad339adfbd9f83b8ca87269f161c33f6d65ebf54d79667eab7114f5a974ed8d4"
+    }
+  ]
+}

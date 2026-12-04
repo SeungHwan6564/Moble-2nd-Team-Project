@@ -1,0 +1,43 @@
+﻿@server = http://127.0.0.1:5000
+
+### 상태 확인
+GET {{server}}/api/v1/health
+
+### 좌측 핀 3·6 누락: 요청 검증만 수행, DB 미저장
+POST {{server}}/api/v1/inspections/validate
+Content-Type: application/json
+
+{
+  "inspection_id": "TEST_LEFT_001",
+  "camera_role": "LEFT",
+  "judgment": "DEFECT",
+  "missing_pin_numbers": [3, 6]
+}
+
+### 우측 정상
+POST {{server}}/api/v1/inspections/validate
+Content-Type: application/json
+
+{
+  "inspection_id": "TEST_RIGHT_001",
+  "camera_role": "RIGHT",
+  "judgment": "NORMAL",
+  "missing_pin_numbers": []
+}
+
+### 오류 예: 우측에 내부 자리 3·6을 보내면 거부(표시 번호 11·14 필요)
+POST {{server}}/api/v1/inspections/validate
+Content-Type: application/json
+
+{
+  "inspection_id": "TEST_RIGHT_002",
+  "camera_role": "RIGHT",
+  "judgment": "DEFECT",
+  "missing_pin_numbers": [3, 6]
+}
+
+### DB 연결 확인: 현재 접속 정보가 없으면 503 / NOT_CONFIGURED
+GET {{server}}/api/v1/database/health
+
+### 기존 DB 회차 조회: 실제 passages.id 사용, 접속 정보 필요
+GET {{server}}/api/v1/passages/1

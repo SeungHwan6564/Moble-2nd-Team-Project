@@ -1,0 +1,1019 @@
+{
+  "branches": [
+    {
+      "sha": "5095e91be53d7e2912d2ae5dc7c1806c77229f86",
+      "committed_at": "2026-10-20T21:23:21+09:00",
+      "subject": "Merge pull request #9 from smlee11-hash/codex/sorting-main-20261020",
+      "ref": "main"
+    },
+    {
+      "sha": "4758be3c22d664cb00632578b6616f0066e1a565",
+      "committed_at": "2026-10-22T01:53:57+09:00",
+      "subject": "Connect PC inspection to current MFC state and preserve STOP handling",
+      "ref": "feature/mfc"
+    },
+    {
+      "sha": "965ead383e7787ddceb63eb2d5b8c96c2200981e",
+      "committed_at": "2026-10-22T23:21:37+09:00",
+      "subject": "Add quality monitoring, history and period statistics APIs; clarify service responsibilities",
+      "ref": "feature/opencv"
+    },
+    {
+      "sha": "492201710545982f9e805589c6ebebd7502d5f4c",
+      "committed_at": "2026-10-22T23:22:42+09:00",
+      "subject": "fix(flask): publish history landing and requested UI refinements",
+      "ref": "feature/flask"
+    },
+    {
+      "sha": "46fd5950256342554a413726f8d44ff1d4965cd7",
+      "committed_at": "2026-10-21T14:31:45+09:00",
+      "subject": "Correct MCP missing class count for updated local training dataset",
+      "ref": "feature/yolo"
+    },
+    {
+      "sha": "5095e91be53d7e2912d2ae5dc7c1806c77229f86",
+      "committed_at": "2026-10-20T21:23:21+09:00",
+      "subject": "Merge pull request #9 from smlee11-hash/codex/sorting-main-20261020",
+      "ref": "feature/arduino"
+    },
+    {
+      "sha": "5095e91be53d7e2912d2ae5dc7c1806c77229f86",
+      "committed_at": "2026-10-20T21:23:21+09:00",
+      "subject": "Merge pull request #9 from smlee11-hash/codex/sorting-main-20261020",
+      "ref": "feature/sorting"
+    }
+  ],
+  "files": [
+    {
+      "path": "server/README.md",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": "1a832a6d81b1ba79d0fde56a2499cee8d21e564de2637abb664937ebde1c99aa",
+      "integration_sha256": "1a832a6d81b1ba79d0fde56a2499cee8d21e564de2637abb664937ebde1c99aa",
+      "upstream_sha256": "275d9a5e984a02939952770317a4598178018d26c2483629888357dc3b94d0e6"
+    },
+    {
+      "path": "server/api/README.md",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": "aec3551bfcce72cd6568121c656a73ad7ef33aae8996f32ee46b6d38729063fb",
+      "integration_sha256": "aec3551bfcce72cd6568121c656a73ad7ef33aae8996f32ee46b6d38729063fb",
+      "upstream_sha256": "9c7b6eaf795af9535a4bde5636e8ff0fe293445ab621d3624c944cbd6f70e9e3"
+    },
+    {
+      "path": "server/api/examples/history.http",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "59b98eeccef547086f32c6e120b76caa0a39cbb7ca614275a318330b6eb583d4"
+    },
+    {
+      "path": "server/api/examples/quality.http",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "3418bbcce669cfe8f25f999ca90b68369c917395db4583e811ac97f93a8346e9"
+    },
+    {
+      "path": "server/api/examples/statistics.http",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "ee19c4c42795e0762efd6bc125fc7279814f98f267ef5aa7451b98618188b085"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Controllers/MfcController.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": "9248f52d011c6b6e46feada358f6a7ee76fd844e5610474c3fb556dc2bfcc262",
+      "integration_sha256": "9248f52d011c6b6e46feada358f6a7ee76fd844e5610474c3fb556dc2bfcc262",
+      "upstream_sha256": "ca73938d77f6a3474eacd9a740fefad831112f9b4e38df686c9b9e4acd56aa0d"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Controllers/PassageHistoryController.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "d84dd346ad1b05dbb613ac9e6f7d47d0163e8e818ed0c7b937a8397727685abc"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Controllers/PeriodStatisticsController.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "a96d6a498af1e45068c63dc7b8d51dc11f55ba272ee4393f11e9acb95783b02c"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Controllers/QualityController.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "415f68a1bcee7db1d7e053ed6432d6e415be7d7d178bd4480691554bc1a43c95"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/DTOs/PassageHistoryResponse.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "0dfd7d976edbe5a843c3f913ab6a2c9691ae3f659f60d5ad8104cef62438380a"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/DTOs/PassageResponse.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": "39030d01ca49ac9ec6274a8bddbf764d9a7fc0da1e0078b23e215eb0f12ebd07",
+      "integration_sha256": "39030d01ca49ac9ec6274a8bddbf764d9a7fc0da1e0078b23e215eb0f12ebd07",
+      "upstream_sha256": "f792bb143e7f33500ebe917dbef512454ac84a2253db71cf08d8daaac7bdf999"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/DTOs/PeriodStatisticsResponse.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "c23243feafa468282cb535ee0c55c36c8c767401c2145e6f92a4fc6316a14e65"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/DTOs/QualityResponse.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "ef2524ab677d3191cb8ec4fa351d10b2e505ed8c617e024fc293fe57b7bed827"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Data/QualityPersistence.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "87d304ee19fa869b9a87c3315a997aebb051a73ecb32befdb2b37afe31d6dfed"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Program.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": "e0daa6c5c4e3be610d6f5da0eea07b088e8c3a5893384f68f7b8adf725085ed1",
+      "integration_sha256": "e0daa6c5c4e3be610d6f5da0eea07b088e8c3a5893384f68f7b8adf725085ed1",
+      "upstream_sha256": "0cf334a0cf2ec71561674394ff37fe008728d79ce39ce1e6910aabb2f94a861a"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Properties/launchSettings.json",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": "d91747d51881a2a39a94478cfa58e7f913382c5ba69c3448d186b26d0e92a502",
+      "integration_sha256": "d91747d51881a2a39a94478cfa58e7f913382c5ba69c3448d186b26d0e92a502",
+      "upstream_sha256": "050a3509a6dda47f7f1cb0296bef70e933aa3cd387ca17a6efe3c598f8dafd35"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Repositories/InspectionRepository.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": "111261a4e38a2d7d9bf6415089c56828c6cc7d702fdb09c2ea1129939e51745f",
+      "integration_sha256": "111261a4e38a2d7d9bf6415089c56828c6cc7d702fdb09c2ea1129939e51745f",
+      "upstream_sha256": "3fb507d021f5226d4fe1e70b25ba82a075e7dc780a853f169c83802a745f1692"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Repositories/PassageHistoryRepository.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "8df034740abd9d5c2b17147818b42c9201fda03bb267fd7bb88f9283f545d293"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Repositories/QualityRepository.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "56067fe0851c952d259e83e896ffd62920a146cb6989bb2e6e20c976d3f9b806"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Repositories/WorkOrderRepository.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": "e75ad05eef29749dece4e802f429b7c46e5c4f191142c1ef582d6eec2d8556a5",
+      "integration_sha256": "e75ad05eef29749dece4e802f429b7c46e5c4f191142c1ef582d6eec2d8556a5",
+      "upstream_sha256": "594e25e0f727b2e9f8f9bd07c94d64d64a495523e9b38765d4e1688dd9cb7487"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Services/InspectionResultMapper.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "445d60e4408ec5cac0ecdf9e26e9586c0898e2d97d15f653abd9944eca3eaef0"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Services/MfcDemoService.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "c567747f342ef61a3294b39cf68d42f2f7304d7730d36b0a814c740e410d8cb7"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Services/MfcInspectionService.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_delete_review",
+      "base_sha256": "bb52b5e1c3a6780a661d575f7d87141d9fce9825bacc9db731562ed4ba156264",
+      "integration_sha256": "bb52b5e1c3a6780a661d575f7d87141d9fce9825bacc9db731562ed4ba156264",
+      "upstream_sha256": null
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Services/PassageHistoryFilter.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "8d94cc257e4fc0aa55f72f94cdad74262c3b1a6542abecc904b7e0cb197a09cc"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Services/PassageHistoryService.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "88d3e6ed071bbd5aae0fd723cc85e809dfa19ad63fd0569265a3079e01184e13"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Services/PeriodStatisticsCalculator.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "8f1c403c06e1e878ecd939294bee2d7ec44ebd7104443bada33724e9f7448c53"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Services/PeriodStatisticsFilter.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "2dc61a688dcae6df23337d2cc94906bcc97886c2abe8527367674cdb042c0fea"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Services/PeriodStatisticsService.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "224faea5d1dbf9ecc44728c8feef684406e4f8616da621798295fe35bfcf7471"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Services/QualityCalculator.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "5f17b5b83a95f6a5cdf90cd730d70c890f8cf74cf34576cdeb54633f8387fb3f"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Services/QualityMonitorWorker.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "ee21f43ee5d3f8aa73f20e198ccba96d4080112df61a55adf647664e1896da6d"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Services/QualityPolicy.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "7d14ae7f9744550adcaafb2215a9112cdd15972c25aac78adbedec43253c0f9e"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Services/QualityService.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "5306b32f14b7795d01d9b483d3dcd51cf9de208ac46c5cd6846064da7769e9fc"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Services/WorkOrderService.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": "be0f28a97d10416a78638e5f9268fd0d2ceaa9417a1daf44eb533d4ed96b706d",
+      "integration_sha256": "be0f28a97d10416a78638e5f9268fd0d2ceaa9417a1daf44eb533d4ed96b706d",
+      "upstream_sha256": "2a084d1e99afff20552fd80dbbd0129eae979ff1c3a01f6a8eb5673c1eac5da2"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/appsettings.Local.example.json",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": "77298aa173109c6e38ac3066f344213e7ced613a6005ebb390592c40831f5c4e",
+      "integration_sha256": "77298aa173109c6e38ac3066f344213e7ced613a6005ebb390592c40831f5c4e",
+      "upstream_sha256": "90f307cbcda67d000978fdd37f77fde1075b5eb9c19d3d1d0aaa7f1cffb4517d"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/appsettings.json",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": "eb877168d75c459cadff80c5d5c8638b86aeb2ca60710c4b8d62db07867b007e",
+      "integration_sha256": "eb877168d75c459cadff80c5d5c8638b86aeb2ca60710c4b8d62db07867b007e",
+      "upstream_sha256": "20d9c96393a20609d7d7add29e1ff5b5ecdd451601ba39571411610271fe1501"
+    },
+    {
+      "path": "server/api/검증/history_mysql_checks.py",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "488fc7dda720e032abb33180bd16ecfb28771067313586b268bb013ccef73c45"
+    },
+    {
+      "path": "server/api/검증/mfc_contract/Program.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": "33f115ced2c018c7402417d09ce369bf3908876c8970b61b5ac9e908d4f6ced4",
+      "integration_sha256": "33f115ced2c018c7402417d09ce369bf3908876c8970b61b5ac9e908d4f6ced4",
+      "upstream_sha256": "856b647af871ffe3b28ab408c1286c4a3d6e72b453a13f6702a0c113e51d9d86"
+    },
+    {
+      "path": "server/api/검증/quality_api_checks.ps1",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "046b8a4e255adb41e52fa4cdf4b404c3516731070824c40ba5768b5ba5621d8f"
+    },
+    {
+      "path": "server/api/검증/quality_contract/Program.cs",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "2b12d30b8898891a238ee470e35dada7b5460f1fafa59647d203b5d729e2f2e4"
+    },
+    {
+      "path": "server/api/검증/quality_contract/QualityChecks.csproj",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "c179bdd0797f98780301515acd722e14d7825ff97399c6428f97d43131973af9"
+    },
+    {
+      "path": "server/api/검증/quality_mysql_checks.py",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "7f8b388bdd2d572b389d5f392de4001405411b449c60c6763ccbf7ae48b7f1ae"
+    },
+    {
+      "path": "server/api/검증/statistics_mysql_checks.py",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "22f1b4425634ef6f5de84d0e079a0ff3616d5f66c039e809fb6e7373fe16a4c1"
+    },
+    {
+      "path": "server/api/검증/submission_api_checks.py",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": "161bd1cf3e61e930c1f4cb9045d19d8cf7ab420f8bbb55300218822e3fd30c7c",
+      "integration_sha256": "161bd1cf3e61e930c1f4cb9045d19d8cf7ab420f8bbb55300218822e3fd30c7c",
+      "upstream_sha256": "5ea1f57a18208af3541a49b9fef518a21dd1ad28473c58fdbde519010bf89952"
+    },
+    {
+      "path": "server/api/검증/submission_mysql_checks.py",
+      "owner": "opencv",
+      "base_commit": "fefa284c7b5f2ea8bd394c860a30786d16a3c367",
+      "upstream_ref": "feature/opencv",
+      "kind": "upstream_only",
+      "base_sha256": "cf65cec0c9aecd0428a06c112d5ed17d917dedb88da725535688cb47a737c805",
+      "integration_sha256": "cf65cec0c9aecd0428a06c112d5ed17d917dedb88da725535688cb47a737c805",
+      "upstream_sha256": "8f3aee54eedcb31cd15706eafbad2c3d96f2c42d9461f35e179077346aebe00e"
+    },
+    {
+      "path": "server/flask_app/API_INTEGRATION.md",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": "fc1b998da038a6e3b35cdb46d24986628ead8aadceef2fe53b60b717e36dffae",
+      "integration_sha256": "fc1b998da038a6e3b35cdb46d24986628ead8aadceef2fe53b60b717e36dffae",
+      "upstream_sha256": "f08aaa7243cef284ae534d5bbc055b4ebff5e9cf0c5268335e8d59916a56c8b6"
+    },
+    {
+      "path": "server/flask_app/README.md",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": "4cf4671e27e5a06376d5e14fb7d65e13eebd12cb7055812a68182c833b3fad46",
+      "integration_sha256": "4cf4671e27e5a06376d5e14fb7d65e13eebd12cb7055812a68182c833b3fad46",
+      "upstream_sha256": "0bd8c7a43c91c4f46d297cdf4fb4811a8752e17f6011106b3217088a1263f9c0"
+    },
+    {
+      "path": "server/flask_app/WORK_REPORT.md",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": "84b6ba84933de79236d25439881bf0d3d3620e339decd37c0f415279f1deb1cb",
+      "integration_sha256": "84b6ba84933de79236d25439881bf0d3d3620e339decd37c0f415279f1deb1cb",
+      "upstream_sha256": "83de8244f4ff8f00e08a97307a7cd2e79ac3c641fa58cde64907870f9c5d9688"
+    },
+    {
+      "path": "server/flask_app/app/api_client.py",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": "92d4f417200554fde79594c1911d83087fb072c832dcfbb278edcf2dc189d83a",
+      "integration_sha256": "92d4f417200554fde79594c1911d83087fb072c832dcfbb278edcf2dc189d83a",
+      "upstream_sha256": "e53686ecf83551008adbfc5b193d6497f74f5063ce5f3d0c91be3e74c5e35d6e"
+    },
+    {
+      "path": "server/flask_app/app/api_web.py",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": "579525ebd5fd1785588720bf249f61110fd86ba57cfe1909b8efb1224a398a39",
+      "integration_sha256": "579525ebd5fd1785588720bf249f61110fd86ba57cfe1909b8efb1224a398a39",
+      "upstream_sha256": "cfec7a94f6188dcbc84795a758d33a959aa650881e72b56797b1830a6502864e"
+    },
+    {
+      "path": "server/flask_app/app/history_contract.py",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "d2b7ca194c1b7997e42e9831716509db51b32bd7cba460c7e23e14ce7352f937"
+    },
+    {
+      "path": "server/flask_app/app/quality_contract.py",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "b68abb3a00bbe6c9d8d8a1fd138aed35f873fece30f8fcbd31180af3b0a6e93f"
+    },
+    {
+      "path": "server/flask_app/app/static/api_dashboard.css",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": "0e363a01801bdc8b2fe93c299a4e8573aab65ee355635b562689cbd79d19b3fb",
+      "integration_sha256": "0e363a01801bdc8b2fe93c299a4e8573aab65ee355635b562689cbd79d19b3fb",
+      "upstream_sha256": "57b3e1721d3584fe16c33ea3ab92203573e2c3ea93b6e2ef9648e554a02bc83f"
+    },
+    {
+      "path": "server/flask_app/app/static/api_dashboard.js",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": "0328ba383c4cd60bd0c86492503a878b2bdc5b899d00e8222b40bf43b91ac828",
+      "integration_sha256": "0328ba383c4cd60bd0c86492503a878b2bdc5b899d00e8222b40bf43b91ac828",
+      "upstream_sha256": "aeaf0e071b447310febfcc59622f0285653782a2311c33fa416166f7f727efc5"
+    },
+    {
+      "path": "server/flask_app/app/static/compact.css",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "6c05100a7acb44d095917105a41fd3d8471136250af94ba08528dccdb50fc2da"
+    },
+    {
+      "path": "server/flask_app/app/static/compact_ui.js",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "0dcabbde14baaca85b8c4bb9427f372f7387301790f695d1f6aa15434433b112"
+    },
+    {
+      "path": "server/flask_app/app/static/inspection_images.js",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "d964f7a850d3d3fca159476d5905e9dbc7abec24afb3d1de937f539a3c46318b"
+    },
+    {
+      "path": "server/flask_app/app/static/live_history.js",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "cf953a3ac1e0263aa2e3ec2c2530d35f78c9da8ea754bb974b284e664b04ea8c"
+    },
+    {
+      "path": "server/flask_app/app/static/period_statistics.js",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "a4d17ffb1b27f9df105f794f2082ce10c05bb86f55334478e7e0cab8a59ba567"
+    },
+    {
+      "path": "server/flask_app/app/static/quality_chart.js",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "e9a2abb89092b93c70b3cc87221719f00bea195ad910a915ee0dbb8fe1d41293"
+    },
+    {
+      "path": "server/flask_app/app/statistics_contract.py",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "4e1f8053fad1193980a402cce6b1d681d07a9dbaf254451fa59e91ecafe57a95"
+    },
+    {
+      "path": "server/flask_app/app/templates/_history_panel.html",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": "d83819f188e6104da16dc64f64bc74349d35b0a42fe7036e29d0e8c16bc9f97a",
+      "integration_sha256": "d83819f188e6104da16dc64f64bc74349d35b0a42fe7036e29d0e8c16bc9f97a",
+      "upstream_sha256": "9668cb401585b0225466e4bf511331c13acabfee28e1107ea67557435a7eb15d"
+    },
+    {
+      "path": "server/flask_app/app/templates/_period_statistics.html",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "4f3629b9afc669c154a2c42cac1175b307442209d4966780f83b4cbf075acc6a"
+    },
+    {
+      "path": "server/flask_app/app/templates/_quality_summary.html",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "550f89a143e61c46af87a09e08ceae5a9f469269903ce4636bff5985cc14b48c"
+    },
+    {
+      "path": "server/flask_app/app/templates/_workspace_alerts.html",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "66f8d3147f20eb721bdd3e0a65e9e9f2db856e543c84a94108e450d2538517aa"
+    },
+    {
+      "path": "server/flask_app/app/templates/_workspace_analytics.html",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "c9efbbfefe6c47f7331b899cb44605fb2d2723bda2d51eef10f381047964e0eb"
+    },
+    {
+      "path": "server/flask_app/app/templates/_workspace_criteria.html",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "a2bd1e83016a4769cc8e430f385e2cc2bf74d27c4ed12e4c08acea61b8b542b1"
+    },
+    {
+      "path": "server/flask_app/app/templates/_workspace_lookup.html",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "e0182d5859a0580805e0c512e6b1fcb234fe64fafd4575760baca3612848a8a0"
+    },
+    {
+      "path": "server/flask_app/app/templates/_workspace_operations.html",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "6efb7c9b45ee49954fc29c1e7cc9830acab9eac3caba283b82ee544cfb22c53f"
+    },
+    {
+      "path": "server/flask_app/app/templates/api_dashboard.html",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": "598037222df3bee1e0d4827aba5c69775c9cf4d5fedaf99bc8379c86466add88",
+      "integration_sha256": "598037222df3bee1e0d4827aba5c69775c9cf4d5fedaf99bc8379c86466add88",
+      "upstream_sha256": "e51ab6e45c9fbf5862511e2b4cf1c0cae23ba9a96d7311553da2afa29d1cf3ac"
+    },
+    {
+      "path": "server/flask_app/docs/API.md",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": "942671877ae37562a7fd367396178e71111e66177a70e95b2b33c942e761f1fd",
+      "integration_sha256": "942671877ae37562a7fd367396178e71111e66177a70e95b2b33c942e761f1fd",
+      "upstream_sha256": "2c948bb2a9e9f7ceaaa6f368931c5ac1f3014cd0ce04a7dac47c4018b06ed455"
+    },
+    {
+      "path": "server/flask_app/docs/COMPACT_UI_AUDIT_2026-10-22.md",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "2379c473d1c47618ef49f94cabc2ef34d22ce82fec355b7243cb5c28959e47a4"
+    },
+    {
+      "path": "server/flask_app/docs/COMPACT_UI_DEPLOYMENT_2026-10-22.md",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "dc2d365ae40aa1ad112bb80ed82737338e9d4e9c2307d2be68ed5b424d37fad9"
+    },
+    {
+      "path": "server/flask_app/docs/COMPACT_UI_RECHECK_2026-10-22.md",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "bf0f15f2af4635e08a1506632e36eec1bb1d7d9d862fea76e92a48be3dcce42b"
+    },
+    {
+      "path": "server/flask_app/docs/HISTORY_CSV_CONNECTION_2026-10-21.md",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "31462d0439dac6e84bc695c2ca325a97b4e79b83d9d9c5b9187fa42d6955c940"
+    },
+    {
+      "path": "server/flask_app/docs/IMAGE_INTEGRATION_2026-10-22.md",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "c5713501d1692c0aee11c75fd2abe650df5e8a730b7c80fe34a495b67e4b27aa"
+    },
+    {
+      "path": "server/flask_app/docs/LIVE_API_CHECK_2026-10-21.md",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "97c208f4bce59019de88b964180a646a03b2683b592bf4192f01b07068d1b0d3"
+    },
+    {
+      "path": "server/flask_app/docs/MERGE_HANDOFF_2026-10-22.md",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "0f545c7602bf3f3586fdf1a741d513a3e77f35ae4f6a26e70c050501ad4acf48"
+    },
+    {
+      "path": "server/flask_app/docs/OFFICE_UI_REVIEW_2026-10-22.md",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "1399eeb6ca07b5f15bca6179a1107549bc1866b5d30c30e70a314d6261322b61"
+    },
+    {
+      "path": "server/flask_app/docs/PERIOD_STATISTICS_2026-10-22.md",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "dad1f0dd4df76578b4741c62954972eb5cb4bb02f3c1947b63f7d69a9f1121d4"
+    },
+    {
+      "path": "server/flask_app/docs/PI_API_RECHECK_2026-10-21.md",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "4ca4df7e347ae688aae422431bd84642d73117b4719b2637d46d20ed6ddd9ebf"
+    },
+    {
+      "path": "server/flask_app/docs/PI_LATEST_UI_DEPLOYMENT_2026-10-21.md",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "a538471636fd80410767d76480d429c6c10b22244d12c588b5fcdc5a43b39bec"
+    },
+    {
+      "path": "server/flask_app/docs/READABILITY_UI_2026-10-22.md",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "c90259d78b58f860e804ed95f1dbbcb0a57677c4a69e41641b77f7a3bf4d990b"
+    },
+    {
+      "path": "server/flask_app/docs/REAL_RECORDS_UI_2026-10-22.md",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "3ef66adf5779c29efdf0ed6a218ebe956c237bbab516f35f38be5105a86385c1"
+    },
+    {
+      "path": "server/flask_app/docs/WORKSPACE_FUNCTIONS_2026-10-21.md",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "e99f7191795c5f7efd8b29a18071d3250077ccf252e9d21b5bb77c071a42109d"
+    },
+    {
+      "path": "server/flask_app/docs/WORK_SUMMARY_2026-10-21.md",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": "2a2eaacc1f287afeed8c0ea0bf7561a2310841e7e3741c98130536a889d1b48d",
+      "integration_sha256": "2a2eaacc1f287afeed8c0ea0bf7561a2310841e7e3741c98130536a889d1b48d",
+      "upstream_sha256": "f0a6cb32d4320be06cb8dc11f66dcae54f8b8fc0ee19f858a7ecd25667ae44a3"
+    },
+    {
+      "path": "server/flask_app/scripts/check_inspection_images.py",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "e829994d4ecd9f8e694e19d184ec5136c37817f60d92efc666600ae868b123c1"
+    },
+    {
+      "path": "server/flask_app/scripts/pi/build_office_release.py",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "75ec8e9bea8d5df25ea2c4d901f4da4e3ba750830a2d6983b2c2da91075d1076"
+    },
+    {
+      "path": "server/flask_app/scripts/pi/build_workspaces_release.py",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "1580c990b66334681a2f293ec59776374199fcc03ad15093f9d641ebf2f56215"
+    },
+    {
+      "path": "server/flask_app/scripts/pi/deploy_office_ui.py",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "4205d34c40fe33b1d85e2fe194c0d08a1994ae2d484ce57f951dd6291365d4de"
+    },
+    {
+      "path": "server/flask_app/tests_api/browser_image_harness.py",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "5c364cf6ade6ae1787699cbd3969e30be749c0ffec24e4fc78743a016a795280"
+    },
+    {
+      "path": "server/flask_app/tests_api/inspection_images.test.cjs",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "0d4682c7da1261655ffc06c7cff87db92ec64b96e19ed7e27621af22aa8ac6a3"
+    },
+    {
+      "path": "server/flask_app/tests_api/period_statistics.test.cjs",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "2b99291ba370f7fb3bbf76b61aa95eb71b1cf965c07a755125a078cb61daa5cb"
+    },
+    {
+      "path": "server/flask_app/tests_api/quality_chart.test.cjs",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "58b85812682373042bc8ee5ef69c232464943573e2a77371b16655f61a79d252"
+    },
+    {
+      "path": "server/flask_app/tests_api/test_gateway.py",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": "052bcf79f6b01aaccfcb0538b4d513fdd5ee26953e5a00b8d8efca2fa9d905e1",
+      "integration_sha256": "052bcf79f6b01aaccfcb0538b4d513fdd5ee26953e5a00b8d8efca2fa9d905e1",
+      "upstream_sha256": "e78930822bb905a34e98556b7e4d5422b77ad0eb014baedc56df1ea955cc1146"
+    },
+    {
+      "path": "server/flask_app/tests_api/test_history.py",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "aa92626ca864b151557c088de1da0c05dd291e00791feb845778b5a09ce04b0d"
+    },
+    {
+      "path": "server/flask_app/tests_api/test_image_integration.py",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "4ae139f3d5122d01b1af6256d26a490e9552c3273432f132e048c3dc47d84cfe"
+    },
+    {
+      "path": "server/flask_app/tests_api/test_statistics.py",
+      "owner": "flask",
+      "base_commit": "3f4ea44c18887dfe0b1c8acdf42aa5846003b175",
+      "upstream_ref": "feature/flask",
+      "kind": "upstream_only",
+      "base_sha256": null,
+      "integration_sha256": null,
+      "upstream_sha256": "848a2551e90c5fbdfed55d8b6a9048a85d948d27e8e8f497e2b9d4daec9c7ad9"
+    }
+  ],
+  "note": "Text merge proposals are isolated evidence only, not applied sources or Git merges."
+}

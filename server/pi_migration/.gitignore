@@ -1,0 +1,8 @@
+payload/
+wheels/
+manifest.json
+image-snapshot.json
+BUILD_INFO.json
+*.local.txt
+__pycache__/
+*.log

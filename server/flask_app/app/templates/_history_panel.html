@@ -1,0 +1,42 @@
+{% if not preview %}
+<div class="history-shortcuts" aria-label="조회 기간 바로 선택"><span>조회 기간</span><button type="button" class="button button-white" data-history-days="1">오늘</button><button type="button" class="button button-white" data-history-days="7">최근 7일</button></div>
+<details class="panel disclosure direct-lookup"><summary>회차 바로 찾기</summary><form class="filter-bar api-search" id="detail-lookup-form"><div class="filter-field"><label for="detail-passage-id">회차 번호</label><input id="detail-passage-id" type="number" min="1" max="2147483647" required placeholder="예: 1"></div><button class="button button-dark" type="submit">상세 조회</button><a class="button button-white" href="/overview">최신 회차 보기</a></form></details>
+{% endif %}
+<form class="panel history-filters" id="history-form">
+  <fieldset>
+    <legend class="sr-only">검사 이력 검색 조건</legend>
+    <div class="filter-field"><label for="history-from">시작일</label><input id="history-from" type="date"></div>
+    <div class="filter-field"><label for="history-to">종료일</label><input id="history-to" type="date"></div>
+    <div class="filter-field"><label for="history-component">품종</label><select id="history-component"><option value="">전체 품종</option><option value="MCP3008">MCP3008</option><option value="CAMERA_MODULE">Pi 카메라 모듈</option></select></div>
+    <div class="filter-field"><label for="history-judgment">판정·상태</label><select id="history-judgment"><option value="">전체 상태</option><option value="PASS">정상</option><option value="DEFECT">불량</option><option value="HOLD">보류</option><option value="PENDING">검사 대기</option>{% if preview %}<option value="FAULT">실행 오류</option>{% else %}<option value="COMPLETED">검사 완료</option>{% endif %}</select></div>
+    {% if not preview %}<div class="filter-field"><label for="history-source">출처</label><select id="history-source"><option value="VISION_PC">실제 검출 · VISION_PC</option><option value="all">전체 · 시험 기록 포함</option></select></div>{% endif %}
+    <div class="filter-field"><label for="history-id">회차 번호</label><input id="history-id" type="number" min="1" max="2147483647" step="1" placeholder="전체 회차"></div>
+    <div class="filter-actions"><button class="button button-dark" type="submit">검색</button><button class="button button-white" type="button" id="history-reset">초기화</button></div>
+  </fieldset>
+  <p class="api-hint">{{ '가상 예시 12건 · 날짜 양 끝 포함' if preview else '시험 회차는 출처를 변경하세요.' }}</p>
+  <p id="history-error" class="history-error" role="alert" hidden></p>
+  {% if not preview %}<details class="request-details" id="history-error-details" hidden><summary>오류 상세</summary><p id="history-error-detail"></p></details>{% endif %}
+  {% if not preview %}<button type="button" class="button button-white retry-button" id="history-retry" hidden>다시 불러오기</button>{% endif %}
+</form>
+<section class="panel history-panel" aria-label="검사 이력 목록">
+  <div class="panel-heading"><div><h2>{{ '가상 검사 이력' if preview else '검사 이력 목록' }}</h2><p id="history-count" aria-live="polite">{{ '가상 예시를 불러오는 중입니다.' if preview else '검사 이력 조회 중' }}</p></div><div class="history-panel-actions"><button class="button button-white csv-button" type="button" id="history-csv" aria-label="CSV 내보내기" aria-haspopup="dialog" {% if preview %}disabled{% endif %}>CSV</button><span class="api-chip">최신순</span></div></div>
+  <div class="table-scroll"><table class="inspection-table history-table"><caption class="sr-only">회차별 품종·판정·불량 요약과 상세 보기</caption><thead><tr><th scope="col">회차 / 검사 시각</th><th scope="col">품종</th><th scope="col">판정·상태</th><th scope="col">불량 요약</th><th scope="col">이미지</th><th scope="col">상세</th></tr></thead><tbody id="history-rows"><tr><td colspan="6" class="history-empty">{{ '가상 예시를 불러오는 중입니다.' if preview else '검사 목록을 불러옵니다.' }}</td></tr></tbody></table></div>
+  <div class="table-footer history-pagination">{% if preview %}<label for="history-size">페이지당 <select id="history-size"><option value="5" selected>5건</option><option value="10">10건</option></select></label>{% else %}<input id="history-size" type="hidden" value="10"><span>페이지당 10건</span>{% endif %}<span id="history-page" aria-live="polite">{{ '—' if preview else '조회 중' }}</span><div><button class="button button-white" type="button" id="history-prev" disabled>이전</button><button class="button button-white" type="button" id="history-next" disabled>다음</button></div></div>
+</section>
+
+<dialog class="csv-dialog{{ ' period-csv-dialog' if not preview else '' }}" id="csv-dialog" aria-labelledby="csv-title" aria-describedby="csv-scope">
+  <form method="get" action="{{ '/preview/inspections.csv' if preview else '/api/dashboard/export.csv' }}" id="csv-form">
+    <h2 id="csv-title">CSV 내보내기</h2>
+    {% if not preview %}
+    <div class="filter-field"><label for="csv-mode">내보내기 범위</label><select id="csv-mode"><option value="range">검색한 기간 전체</option><option value="day">선택일 전체</option></select></div>
+    <p id="csv-scope">검색을 완료한 기간과 조건의 전체 기록을 저장합니다. 현재 페이지와 무관합니다.</p>
+    <div id="csv-range-controls"><dl class="connection-rows" id="csv-range-summary"></dl><p class="api-hint">최대 31일 · 검색 후보 10,000회차 · 파일 20 MiB. 새 회차는 조회 상한으로 제외하며 기존 기록이 바뀌면 건수가 달라질 수 있습니다.</p></div>
+    {% else %}<p id="csv-scope">선택한 날짜의 전체 기록을 저장합니다. 검색 조건과 현재 페이지는 적용하지 않습니다.</p>{% endif %}
+    <div id="csv-day-controls" {% if not preview %}hidden{% endif %}>
+    <div class="filter-field"><label for="csv-date">기록 날짜</label><input type="date" name="date" id="csv-date" {% if preview %}required autofocus{% endif %}></div>
+    {% if preview %}<p class="api-hint">가상 예시입니다. 파일명과 출처 열에 UI_PREVIEW를 표시합니다.</p>{% else %}<div class="filter-field"><label for="csv-source">내보낼 출처</label><select id="csv-source" name="source"><option value="VISION_PC">실제 검출 · VISION_PC</option><option value="all">전체 · 시험 기록 포함</option></select></div><p class="api-hint">API가 만든 선택일 전체 CSV를 받습니다. 시험 자료가 필요하면 출처를 바꾸세요. 파일명에 선택 출처를 표시합니다.</p>{% endif %}
+    </div>
+    <p class="csv-count" id="csv-count" role="status" aria-live="polite"></p>
+    <div class="csv-actions"><button class="button button-white" type="button" id="csv-cancel">취소</button><button class="button button-dark" type="submit" id="csv-download" disabled>다운로드</button></div>
+  </form>
+</dialog>

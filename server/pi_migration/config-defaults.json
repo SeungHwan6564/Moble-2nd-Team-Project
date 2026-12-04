@@ -1,0 +1,16 @@
+{
+  "pi_ip": "192.168.0.204",
+  "quality_monitoring": {
+    "WarningPercent": 3,
+    "InspectionRequestPercent": 5,
+    "PolicyStatus": "TEMPORARY",
+    "WindowMinutes": 60,
+    "MinimumCount": 100,
+    "Enabled": true,
+    "AutoEvaluate": true,
+    "EvaluationIntervalSeconds": 5
+  },
+  "inspection_storage_enabled": true,
+  "flask_preview_enabled": false,
+  "mfc_demo_enabled": false
+}

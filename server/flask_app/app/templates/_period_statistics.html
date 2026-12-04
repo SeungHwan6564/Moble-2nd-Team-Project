@@ -1,0 +1,38 @@
+<section class="period-statistics workspace-section" data-period-statistics data-statistics-mode="{{ 'today' if page == 'overview' else 'period' }}" aria-label="{{ '오늘 검사 요약' if page == 'overview' else '기간 통계' }}">
+  {% if page == 'overview' %}<div class="statistics-heading"><h2>오늘 검사</h2></div>{% else %}<h2 class="sr-only">기간 통계</h2>{% endif %}
+  {% if page != 'overview' %}
+  <form class="panel history-filters statistics-filter" data-stats-form>
+    <div class="stats-quick"><button type="button" class="button button-white" data-stats-days="1">오늘</button><button type="button" class="button button-white" data-stats-days="7">7일</button></div>
+    <fieldset><legend class="sr-only">기간·품종·출처</legend>
+      <div class="filter-field"><label for="stats-from">시작일</label><input id="stats-from" data-stats-from type="date" required></div>
+      <div class="filter-field"><label for="stats-to">종료일</label><input id="stats-to" data-stats-to type="date" required></div>
+      <div class="filter-field"><label for="stats-component">품종</label><select id="stats-component" data-stats-component><option value="all">전체 품종</option><option value="MCP3008">MCP3008</option><option value="CAMERA_MODULE">카메라 모듈</option></select></div>
+      <div class="filter-field"><label for="stats-source">출처</label><select id="stats-source" data-stats-source><option value="VISION_PC">실제 검출</option><option value="all">전체 출처</option></select></div>
+      <button type="submit" class="button button-dark">조회</button>
+    </fieldset>
+  </form>
+  {% endif %}
+  <div class="statistics-status"><span class="api-hint" data-stats-range></span><span class="api-hint" data-stats-success>조회 전</span><p class="query-status" data-stats-message role="status" aria-live="polite"></p></div>
+  <div data-stats-results>
+    <div class="statistics-metrics" aria-label="검사 수량">
+      {% for key,label in [('inspected','검사 기록'),('normal','정상'),('defect','불량'),('hold','보류')] %}<article class="metric"><span class="metric-label">{{ label }}</span><strong class="statistics-value" data-stats-count="{{ key }}">—</strong></article>{% endfor %}
+    </div>
+    {% if page != 'overview' %}
+    <div class="statistics-upper">
+      <div class="statistics-donuts">
+        {% for device,label in [('MCP3008','MCP3008'),('CAMERA_MODULE','카메라 모듈')] %}
+        <figure class="panel statistics-donut-card" data-stats-device="{{ device }}"><figcaption>{{ label }}</figcaption><div class="statistics-donut" data-stats-donut><svg viewBox="0 0 120 120" role="img" aria-label="{{ label }} 통계 미수신"><circle cx="60" cy="60" r="46" fill="none" stroke="#e3e7ec" stroke-width="14"></circle></svg><span>미수신</span></div><div class="donut-legend"><span><i class="normal"></i>정상 <b data-stats-normal-percent>—</b></span><span><i class="defect"></i>불량 <b data-stats-defect-percent>—</b></span></div><p class="donut-counts" data-stats-device-counts>정상 — · 불량 — · 보류 —</p></figure>
+        {% endfor %}
+      </div>
+      <section class="panel type-summary"><div class="panel-heading"><h2>유형별 불량률</h2><span class="api-hint">불량 / 유효 제품</span></div><table class="inspection-table"><caption class="sr-only">유형별 불량 수·유효 수·제외 수·불량률</caption><thead><tr><th>품종 / 유형</th><th>불량</th><th>유효</th><th>제외</th><th>불량률</th></tr></thead><tbody data-stats-types><tr><td colspan="5" class="history-empty">통계 미수신</td></tr></tbody></table><p class="panel-note">보류 제외 · — 유효 검사 없음</p></section>
+    </div>
+    <section class="panel daily-panel">
+      <div class="panel-heading"><h2>날짜별 검사 기록</h2><button type="button" class="text-button" data-open-dialog="stats-day-dialog">수치 보기 ↗</button></div>
+      <div class="daily-graphs"><div><h3>날짜별 검사 수량</h3><div class="statistics-count-legend"><span class="normal">정상</span><span class="defect">불량</span><span class="hold">보류</span></div><div class="statistics-daily-chart" data-stats-daily-chart><p class="api-hint">미수신</p></div></div><section class="daily-rate-comparison" aria-label="선택 날짜의 불량 유형 비교"><div class="daily-rate-title"><h3>선택 날짜의 불량 유형 비교</h3><label class="sr-only" for="stats-day">비교 날짜</label><select id="stats-day" data-stats-day aria-label="비교 날짜"><option value="">조회 전</option></select></div><div class="statistics-rate-chart" data-stats-rate-chart aria-live="polite"><p class="api-hint">미수신</p></div><p class="daily-rate-note">불량률 = 해당 유형의 불량 건수 / 집계 대상 건수 · 보류 등 제외</p></section></div>
+      <dialog class="detail-dialog" id="stats-day-dialog" aria-labelledby="stats-day-title"><div class="dialog-heading"><div><h2 id="stats-day-title">날짜별 검사 수치</h2><p class="api-hint" data-stats-selectedday></p></div><button type="button" class="button button-white" data-close-dialog>닫기</button></div>
+      <table class="inspection-table daily-values"><caption class="sr-only">선택 날짜의 소자별 수량·비율</caption><thead><tr><th>품종</th><th>정상</th><th>불량</th><th>보류</th><th>유형별 불량률</th></tr></thead><tbody data-stats-daily><tr><td colspan="5" class="history-empty">통계 미수신</td></tr></tbody></table></dialog>
+    </section>
+    {% endif %}
+  </div>
+  <div class="statistics-bottom"><span class="sr-only" data-stats-generated>집계 시각: 미수신</span><details class="statistics-notes"><summary>집계 기준</summary><p>정상·불량·보류 판정 회차를 표시합니다. 도넛은 정상+불량, 유형별 비율은 해당 유형의 유효 제품이 분모입니다. 서로 다른 기준·모델 버전 및 별도 회차 재검사를 포함합니다. 최대 31일·1만 제품이며 기간 통계에는 최소 100개 조건을 적용하지 않습니다. 최근 공정 감시와 별도입니다.</p></details></div>
+</section>

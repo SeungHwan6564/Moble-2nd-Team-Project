@@ -1,0 +1,13 @@
+﻿bin/
+obj/
+.vs/
+*.user
+appsettings.Local.json
+
+
+# 서버 자체 빌드와 패키지 캐시
+build/
+
+# Python 시험 캐시
+__pycache__/
+*.pyc

@@ -1,0 +1,23 @@
+﻿@server = http://127.0.0.1:5000
+@workId = 1
+# 시작 요청 ID는 새 작업마다 새 소문자32자리 UUID로 변경. 재전송은 같은 값 유지.
+@startRequestId = 0123456789abcdef0123456789abcdef
+
+### 현재 작업 조회. 진행 중 작업이 없으면404
+GET {{server}}/api/v1/work-orders/current
+
+### 작업 생성·시작. 저장 활성·DB 쓰기 권한 필요
+POST {{server}}/api/v1/work-orders/start
+Content-Type: application/json
+
+{
+  "request_id": "{{startRequestId}}",
+  "name": "1차 연결 시험",
+  "recipe_version": "integration-test-v1"
+}
+
+### 위 응답 work_order.work_order_id로 workId를 바꾼 뒤 조회
+GET {{server}}/api/v1/work-orders/{{workId}}
+
+### 진행 중 검사·미전송 결과 처리 후에만 작업 종료
+POST {{server}}/api/v1/work-orders/{{workId}}/finish

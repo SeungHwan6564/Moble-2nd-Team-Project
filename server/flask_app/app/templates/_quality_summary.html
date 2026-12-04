@@ -1,0 +1,11 @@
+<section class="panel workspace-section" id="quality-summary">
+  <div class="panel-heading"><h2>최근 공정 품질</h2><button type="button" class="text-button" data-open-dialog="quality-detail-dialog">집계 상세 ↗</button></div>
+  <div class="query-status-row"><p class="query-status" id="quality-message" role="status" aria-live="polite">품질 조회 중</p><button type="button" class="button button-white status-retry" id="quality-retry" data-retry hidden>재시도</button></div>
+  <details class="request-details" id="quality-error-details" hidden><summary>오류 상세</summary><p id="quality-error-detail"></p></details>
+  <div id="quality-content" hidden><figure class="quality-chart" aria-labelledby="quality-chart-title"><figcaption class="sr-only" id="quality-chart-title">유형별 최근 불량률</figcaption><p class="api-hint" id="quality-chart-scale"></p><div id="quality-chart-bars"></div></figure></div>
+  <p class="api-hint quality-update" id="quality-generated">평가 시각: —</p><p class="sr-only" id="quality-last-success">마지막 성공 조회: 없음</p>
+  <dialog class="detail-dialog" id="quality-detail-dialog" aria-labelledby="quality-detail-title"><div class="dialog-heading"><h2 id="quality-detail-title">최근 품질 집계 상세</h2><button type="button" class="button button-white" data-close-dialog>닫기</button></div>
+    <p class="panel-note">기간 통계와 별도 · 서버 자동 평가 · 임시 시험 기준</p>
+    <table class="inspection-table"><thead><tr><th>품종 / 유형</th><th>상태</th><th>유효 / 최소</th><th>불량 / 제외</th><th>불량률</th><th>주의 / 점검</th><th>평가 구간 · 한국 시간</th></tr></thead><tbody id="quality-rows"></tbody></table>
+  </dialog>
+</section>

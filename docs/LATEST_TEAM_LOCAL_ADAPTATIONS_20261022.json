@@ -1,0 +1,34 @@
+{
+  "files": [
+    {
+      "path": "tests/integration/run_mixed_auto_checks.cmd",
+      "before_sha256": "b999022c68f44c8f80df3e24988329ed4829aa2eb4f92ccdfdb83cdc647a1db2",
+      "after_sha256": "f8b0efac151ef7c3f1c8b3acac0ab877e10bce5b66fb915ded5e6275a6a86bf5",
+      "scope": "test input/runner only; no product behavior change"
+    },
+    {
+      "path": "integration/pc/tests/run_storage_stack.py",
+      "before_sha256": "29f757225da5cce7a0e2fdde06bbc15a2edb7059e64c050afcb217500ae4f759",
+      "after_sha256": "819653778dd73a77b6675b0b4301c4a620b6e98ed8344c973454aa238f99648d",
+      "scope": "test input/runner only; no product behavior change"
+    },
+    {
+      "path": "integration/pc/tests/latest_team_storage_checks.py",
+      "before_sha256": null,
+      "after_sha256": "d9b0fa4579aa922b372951ab6797d267b0909c96a3c5912bb0d2442a40c5d967",
+      "scope": "test input/runner only; no product behavior change"
+    },
+    {
+      "path": "tests/fixtures/mixed_saved_frames/left.png",
+      "before_sha256": null,
+      "after_sha256": "8992fc5e49b84c310f0f8304fe0342813816765790a2be1a906ecaaef773f766",
+      "scope": "test input/runner only; no product behavior change"
+    },
+    {
+      "path": "tests/fixtures/mixed_saved_frames/right.png",
+      "before_sha256": null,
+      "after_sha256": "e339cd443bd9f2edcc8615bbd1411cb1a89bcff79ac8fdfa420d1ee508fb1c99",
+      "scope": "test input/runner only; no product behavior change"
+    }
+  ]
+}

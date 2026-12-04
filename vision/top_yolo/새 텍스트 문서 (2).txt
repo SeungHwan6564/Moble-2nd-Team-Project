@@ -1,0 +1,397 @@
+
+#include <opencv2/opencv.hpp>
+#include <opencv2/dnn.hpp>
+
+#include <iostream>
+#include <vector>
+#include <string>
+#include <algorithm>
+#include <stdexcept>
+
+using namespace std;
+using namespace cv;
+
+// ========================================
+// 1. 기본 설정
+// ========================================
+
+// USB에 있는 모델 경로
+const string MODEL_PATH = "D:/yolo/best.onnx";
+
+// 카메라 번호
+const int CAMERA_ID = 0;
+
+// YOLO 학습 및 ONNX 변환 이미지 크기
+const int INPUT_SIZE = 640;
+
+// 검출 및 NMS 임계값
+const float CONF_THRESHOLD = 0.35f;
+const float NMS_THRESHOLD = 0.45f;
+
+// 임시 판정 신뢰도 기준
+const float JUDGE_THRESHOLD = 0.60f;
+
+// 학습 시 사용한 클래스 순서
+const vector<string> CLASS_NAMES = {
+    "mcp_normal",
+    "mcp_missing",
+    "camera_normal",
+    "camera_lens_missing"
+};
+
+// 검출 결과 구조체
+struct Detection {
+    int classId;
+    float confidence;
+    Rect box;
+};
+
+// ========================================
+// 2. YOLO 검출 함수
+// ========================================
+vector<Detection> runYOLO(
+    dnn::Net& net,
+    const Mat& frame
+) {
+    vector<Detection> detections;
+
+    // 원본 비율 유지하며 640x640 변환
+    float scale = min(
+        (float)INPUT_SIZE / frame.cols,
+        (float)INPUT_SIZE / frame.rows
+    );
+
+    int newW = cvRound(frame.cols * scale);
+    int newH = cvRound(frame.rows * scale);
+
+    int padX = (INPUT_SIZE - newW) / 2;
+    int padY = (INPUT_SIZE - newH) / 2;
+
+    Mat resized;
+    resize(frame, resized, Size(newW, newH));
+
+    // 여백은 회색(114)
+    Mat input(
+        INPUT_SIZE,
+        INPUT_SIZE,
+        CV_8UC3,
+        Scalar(114, 114, 114)
+    );
+
+    resized.copyTo(
+        input(Rect(padX, padY, newW, newH))
+    );
+
+    // OpenCV BGR -> YOLO RGB
+    Mat blob = dnn::blobFromImage(
+        input,
+        1.0 / 255.0,
+        Size(INPUT_SIZE, INPUT_SIZE),
+        Scalar(),
+        true,
+        false
+    );
+
+    // 모델 추론
+    net.setInput(blob);
+    Mat output = net.forward();
+
+    // 기본 YOLO Detection 출력:
+    // [1, 4 + 클래스 수, 예측 개수]
+    const int channels = 4 + (int)CLASS_NAMES.size();
+
+    if (output.dims != 3 ||
+        output.size[0] != 1 ||
+        output.type() != CV_32F) {
+        throw runtime_error("YOLO 출력 형식 오류");
+    }
+
+    Mat predictions;
+
+    if (output.size[1] == channels) {
+        // [1, 8, N] -> [N, 8]
+        Mat raw(
+            channels,
+            output.size[2],
+            CV_32F,
+            output.ptr<float>()
+        );
+
+        transpose(raw, predictions);
+    }
+    else if (output.size[2] == channels) {
+        // [1, N, 8]
+        predictions = Mat(
+            output.size[1],
+            channels,
+            CV_32F,
+            output.ptr<float>()
+        ).clone();
+    }
+    else {
+        throw runtime_error(
+            "예상과 다른 ONNX 출력입니다."
+        );
+    }
+
+    vector<Rect> boxes;
+    vector<float> scores;
+    vector<int> classIds;
+
+    // ====================================
+    // 3. 예측 결과 해석
+    // ====================================
+    for (int i = 0; i < predictions.rows; i++) {
+        const float* row =
+            predictions.ptr<float>(i);
+
+        int bestClass = 0;
+        float bestScore = row[4];
+
+        for (int c = 1; c < (int)CLASS_NAMES.size(); c++) {
+            if (row[4 + c] > bestScore) {
+                bestScore = row[4 + c];
+                bestClass = c;
+            }
+        }
+
+        if (bestScore < CONF_THRESHOLD)
+            continue;
+
+        // 모델 출력 좌표 (중심 x,y, 너비, 높이)
+        float cx = row[0];
+        float cy = row[1];
+        float w = row[2];
+        float h = row[3];
+
+        // 원본 이미지 좌표로 복원
+        int x1 = cvRound(
+            (cx - w / 2 - padX) / scale
+        );
+
+        int y1 = cvRound(
+            (cy - h / 2 - padY) / scale
+        );
+
+        int x2 = cvRound(
+            (cx + w / 2 - padX) / scale
+        );
+
+        int y2 = cvRound(
+            (cy + h / 2 - padY) / scale
+        );
+
+        Rect box(
+            Point(x1, y1),
+            Point(x2, y2)
+        );
+
+        // 이미지 밖으로 벗어나는 부분 제거
+        box &= Rect(0, 0, frame.cols, frame.rows);
+
+        if (box.width <= 0 || box.height <= 0)
+            continue;
+
+        boxes.push_back(box);
+        scores.push_back(bestScore);
+        classIds.push_back(bestClass);
+    }
+
+    // ====================================
+    // 4. 중복된 검출 사각형 제거
+    // ====================================
+    vector<int> indices;
+
+    dnn::NMSBoxes(
+        boxes,
+        scores,
+        CONF_THRESHOLD,
+        NMS_THRESHOLD,
+        indices
+    );
+
+    for (int idx : indices) {
+        detections.push_back({
+            classIds[idx],
+            scores[idx],
+            boxes[idx]
+        });
+    }
+
+    return detections;
+}
+
+// ========================================
+// 5. 메인 함수
+// ========================================
+int main()
+{
+    try {
+        // YOLO 모델 불러오기
+        dnn::Net net =
+            dnn::readNetFromONNX(MODEL_PATH);
+
+        if (net.empty()) {
+            cerr << "모델 로딩 실패!" << endl;
+            return -1;
+        }
+
+        net.setPreferableBackend(
+            dnn::DNN_BACKEND_OPENCV
+        );
+
+        net.setPreferableTarget(
+            dnn::DNN_TARGET_CPU
+        );
+
+        cout << "YOLO 모델 로딩 완료!" << endl;
+
+        // USB 카메라
+        VideoCapture cap(CAMERA_ID, CAP_DSHOW);
+
+        if (!cap.isOpened()) {
+            cerr << "카메라 연결 실패!" << endl;
+            return -1;
+        }
+
+        cap.set(CAP_PROP_FRAME_WIDTH, 1280);
+        cap.set(CAP_PROP_FRAME_HEIGHT, 720);
+
+        cout << "========================" << endl;
+        cout << "S : 사진 촬영 및 YOLO 검사" << endl;
+        cout << "Q : 종료" << endl;
+        cout << "========================" << endl;
+
+        Mat frame;
+
+        while (true) {
+            cap >> frame;
+
+            if (frame.empty()) {
+                cerr << "카메라 영상 수신 실패" << endl;
+                break;
+            }
+
+            Mat preview = frame.clone();
+
+            putText(
+                preview,
+                "S: Inspect  Q: Quit",
+                Point(20, 40),
+                FONT_HERSHEY_SIMPLEX,
+                0.8,
+                Scalar(0, 255, 0),
+                2
+            );
+
+            imshow("YOLO CAMERA", preview);
+
+            int key = waitKey(1) & 0xFF;
+
+            if (key == 'q' || key == 'Q')
+                break;
+
+            if (key == 's' || key == 'S') {
+                cout << "\n===== YOLO INSPECTION =====\n";
+
+                // 촬영 원본 이미지 저장
+                imwrite("last_capture.jpg", frame);
+
+                // YOLO 검사
+                vector<Detection> results =
+                    runYOLO(net, frame);
+
+                Mat resultImage = frame.clone();
+
+                for (const auto& d : results) {
+                    string name = CLASS_NAMES[d.classId];
+
+                    // 검출 결과 표시 색상
+                    Scalar color;
+
+                    if (d.classId == 0 || d.classId == 2)
+                        color = Scalar(0, 255, 0);
+                    else
+                        color = Scalar(0, 0, 255);
+
+                    rectangle(
+                        resultImage,
+                        d.box,
+                        color,
+                        2
+                    );
+
+                    string label =
+                        name + " " +
+                        to_string(d.confidence).substr(0, 5);
+
+                    putText(
+                        resultImage,
+                        label,
+                        Point(
+                            d.box.x,
+                            max(20, d.box.y - 10)
+                        ),
+                        FONT_HERSHEY_SIMPLEX,
+                        0.6,
+                        color,
+                        2
+                    );
+
+                    cout << "Class: " << name << endl;
+                    cout << "Confidence: "
+                         << d.confidence << endl;
+                }
+
+                // 회차당 제품 1개라는 가정
+                string status = "HOLD";
+
+                if (results.size() == 1 &&
+                    results[0].confidence >= JUDGE_THRESHOLD) {
+
+                    int id = results[0].classId;
+
+                    if (id == 0 || id == 2)
+                        status = "NORMAL_CANDIDATE";
+                    else
+                        status = "DEFECT_CANDIDATE";
+                }
+
+                cout << "Status: " << status << endl;
+
+                putText(
+                    resultImage,
+                    "Status: " + status,
+                    Point(20, 40),
+                    FONT_HERSHEY_SIMPLEX,
+                    0.75,
+                    Scalar(255, 255, 0),
+                    2
+                );
+
+                // 검출 결과 저장
+                imwrite(
+                    "last_result.jpg",
+                    resultImage
+                );
+
+                imshow("YOLO RESULT", resultImage);
+
+                cout << "검사 사진 저장 완료" << endl;
+            }
+        }
+
+        cap.release();
+        destroyAllWindows();
+    }
+    catch (const cv::Exception& e) {
+        cerr << "OpenCV 오류: " << e.what() << endl;
+        return -1;
+    }
+    catch (const exception& e) {
+        cerr << "오류: " << e.what() << endl;
+        return -1;
+    }
+
+    return 0;
+}

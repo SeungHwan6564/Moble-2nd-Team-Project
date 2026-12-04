@@ -1,0 +1,30 @@
+// TEAM LEADER: illustrative code to integrate into the ONE Mega main sketch.
+// Do not paste a second setup() / loop() into an existing sketch.
+// Add AuxConveyor.h, the aux implementation, and the MAIN event bridge,
+// then call the following at the existing main's REAL event handlers:
+
+// MAIN receives final QC result for THIS single piece (one-shot edge):
+// if (mainAuxOnClassified(AUX_LEFT)) { keepMainProductBlocked(); }
+// else { stopMainFeedingAndRaiseBusyFault(); }
+
+// Every main loop cycle:
+// auxUpdate();
+// if (mainAuxReadyForHandoff()) { allowMainTransferWhenSafe(); }
+
+// On MAIN controller's actual release/transfer event (one-shot, not level):
+// if (!mainAuxOnHandoffEvent()) { stopMainFeedingAndRaiseFault(); }
+
+// Every main loop cycle:
+// if (mainAuxMotorFinished()) {
+//   inhibitNextMainPart();
+//   notifyOperatorToCheckEmpty();
+// }
+
+// Only after OPERATOR ACTUALLY CONFIRMS product has left belt/chute:
+// if (mainAuxOperatorConfirmedEmpty()) { allowNextMainPart(); }
+
+// On MAIN fault:
+// mainAuxEmergencyCancel();
+
+// DO NOT call mainAuxOperatorConfirmedEmpty() automatically after 8 seconds.
+// Without sensors, do not treat a timer as evidence of product exit.

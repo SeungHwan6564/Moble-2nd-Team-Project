@@ -1,0 +1,14 @@
+[
+  {
+    "bytes": 523501,
+    "source": "previous final integration saved-frame test input (build/mixed-fixtures/left.png)",
+    "path": "tests/fixtures/mixed_saved_frames/left.png",
+    "sha256": "8992fc5e49b84c310f0f8304fe0342813816765790a2be1a906ecaaef773f766"
+  },
+  {
+    "bytes": 360290,
+    "source": "previous final integration saved-frame test input (build/mixed-fixtures/right.png)",
+    "path": "tests/fixtures/mixed_saved_frames/right.png",
+    "sha256": "e339cd443bd9f2edcc8615bbd1411cb1a89bcff79ac8fdfa420d1ee508fb1c99"
+  }
+]

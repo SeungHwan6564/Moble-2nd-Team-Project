@@ -1,0 +1,361 @@
+{
+  "description": "임의 생성한 시험 데이터. 실제 검사·장비 값이 아님. 빈 시험 DB에만 적재.",
+  "schema_version": "nine-business-tables-v1",
+  "tables": {
+    "work_orders": [
+      {
+        "id": 1,
+        "name": "[가상] 팀 연동 확인용 3회차",
+        "recipe_version": "team-demo-v1",
+        "started_at": "2026-10-19T00:59:00Z",
+        "created_at": "2026-10-19T00:59:00Z",
+        "ended_at": null,
+        "status": "RUNNING",
+        "request_id": "team-demo-order",
+        "payload_hash": "a8c0c9236c85b728c68cf81a4bb670029f666cd8ca864eeaf8e5db24ba3f63b8"
+      }
+    ],
+    "passages": [
+      {
+        "id": 1,
+        "work_order_id": 1,
+        "component_type": "MCP3008",
+        "created_at": "2026-10-19T01:00:10Z",
+        "final_judgment": "OK",
+        "final_policy_version": "simulation-only-v1",
+        "finalization_source": "SIMULATOR",
+        "finalized_at": "2026-10-19T01:00:14Z",
+        "finalization_request_id": "team-demo-final-1",
+        "finalization_payload_hash": "f258e45ddac8129550d5b051ac258fb7caebf3a15396bc1e9dbc90859a39f929",
+        "request_id": "team-demo-passage-1",
+        "payload_hash": "f7367518babcc969192bf07154945b262c844a58e8739ad2bd8bc6a9d93782bb"
+      },
+      {
+        "id": 2,
+        "work_order_id": 1,
+        "component_type": "MCP3008",
+        "created_at": "2026-10-19T01:00:20Z",
+        "final_judgment": "NG",
+        "final_policy_version": "simulation-only-v1",
+        "finalization_source": "SIMULATOR",
+        "finalized_at": "2026-10-19T01:00:24Z",
+        "finalization_request_id": "team-demo-final-2",
+        "finalization_payload_hash": "d0d5784fde00099162a0d438118f0a83a9a68c15c43fbb3bf29e853d47dba513",
+        "request_id": "team-demo-passage-2",
+        "payload_hash": "57b40f7afe7edb2d80d5f11bd9c756b9e83174d39158e3d80c8dddd0f591198c"
+      },
+      {
+        "id": 3,
+        "work_order_id": 1,
+        "component_type": "RASPBERRY_PI_CAMERA_MODULE",
+        "created_at": "2026-10-19T01:00:30Z",
+        "final_judgment": "UNDECIDABLE",
+        "final_policy_version": "simulation-only-v1",
+        "finalization_source": "SIMULATOR",
+        "finalized_at": "2026-10-19T01:00:34Z",
+        "finalization_request_id": "team-demo-final-3",
+        "finalization_payload_hash": "adf7bc32140eaeaa280bd04499a909a1fd5cbe3b04cd7cc9090b506be210556d",
+        "request_id": "team-demo-passage-3",
+        "payload_hash": "a8920c06765dfaab8bafdbce15e1c710b6494613e77c156c65811b4a717ecc27"
+      }
+    ],
+    "inspection_results": [
+      {
+        "id": 1,
+        "passage_id": 1,
+        "position": "TOP",
+        "inspection_item": "COMPONENT_CLASSIFICATION",
+        "judgment": "OK",
+        "criteria_version": "simulation-only-v1",
+        "source": "SIMULATOR",
+        "confidence": null,
+        "measurements": {
+          "simulated": true,
+          "planned_method": "YOLO",
+          "predicted_component": "MCP3008"
+        },
+        "image_path": null,
+        "inspected_at": "2026-10-19T01:00:11Z",
+        "received_at": "2026-10-19T01:00:11Z",
+        "request_id": "team-demo-inspection-1",
+        "payload_hash": "002b41b3cab1ba46fbc0d9a121f6790e49bc3599be7ab8b82ec4769a0711abfa"
+      },
+      {
+        "id": 2,
+        "passage_id": 1,
+        "position": "LEFT",
+        "inspection_item": "MISSING_CHECK",
+        "judgment": "OK",
+        "criteria_version": "simulation-only-v1",
+        "source": "SIMULATOR",
+        "confidence": null,
+        "measurements": {
+          "simulated": true,
+          "planned_method": "OpenCV"
+        },
+        "image_path": null,
+        "inspected_at": "2026-10-19T01:00:12Z",
+        "received_at": "2026-10-19T01:00:12Z",
+        "request_id": "team-demo-inspection-2",
+        "payload_hash": "ee9037afe2cb8d79fe9ce9e3916550f6fe9a5b543ac2acc815532816923b8e54"
+      },
+      {
+        "id": 3,
+        "passage_id": 1,
+        "position": "RIGHT",
+        "inspection_item": "MISSING_CHECK",
+        "judgment": "OK",
+        "criteria_version": "simulation-only-v1",
+        "source": "SIMULATOR",
+        "confidence": null,
+        "measurements": {
+          "simulated": true,
+          "planned_method": "OpenCV"
+        },
+        "image_path": null,
+        "inspected_at": "2026-10-19T01:00:13Z",
+        "received_at": "2026-10-19T01:00:13Z",
+        "request_id": "team-demo-inspection-3",
+        "payload_hash": "8881c1588e6a2d4dfb39e0358e61a846a18dac6782c8659a8245497fa7c274c4"
+      },
+      {
+        "id": 4,
+        "passage_id": 2,
+        "position": "TOP",
+        "inspection_item": "COMPONENT_CLASSIFICATION",
+        "judgment": "OK",
+        "criteria_version": "simulation-only-v1",
+        "source": "SIMULATOR",
+        "confidence": null,
+        "measurements": {
+          "simulated": true,
+          "planned_method": "YOLO",
+          "predicted_component": "MCP3008"
+        },
+        "image_path": null,
+        "inspected_at": "2026-10-19T01:00:21Z",
+        "received_at": "2026-10-19T01:00:21Z",
+        "request_id": "team-demo-inspection-4",
+        "payload_hash": "d52ac297da269b538ab30ac0e2d3d776b9f69051f52aec118abfa76c9966bfc6"
+      },
+      {
+        "id": 5,
+        "passage_id": 2,
+        "position": "LEFT",
+        "inspection_item": "MISSING_CHECK",
+        "judgment": "NG",
+        "criteria_version": "simulation-only-v1",
+        "source": "SIMULATOR",
+        "confidence": null,
+        "measurements": {
+          "simulated": true,
+          "planned_method": "OpenCV"
+        },
+        "image_path": null,
+        "inspected_at": "2026-10-19T01:00:22Z",
+        "received_at": "2026-10-19T01:00:22Z",
+        "request_id": "team-demo-inspection-5",
+        "payload_hash": "19383d58930734f8f426b3b6cc3884d15264472d48c9bfc4f0c1856195201bad"
+      },
+      {
+        "id": 6,
+        "passage_id": 2,
+        "position": "RIGHT",
+        "inspection_item": "MISSING_CHECK",
+        "judgment": "OK",
+        "criteria_version": "simulation-only-v1",
+        "source": "SIMULATOR",
+        "confidence": null,
+        "measurements": {
+          "simulated": true,
+          "planned_method": "OpenCV"
+        },
+        "image_path": null,
+        "inspected_at": "2026-10-19T01:00:23Z",
+        "received_at": "2026-10-19T01:00:23Z",
+        "request_id": "team-demo-inspection-6",
+        "payload_hash": "146e5dcf1d3d8e83060e68a214e2a51e99723e98c490c1b2fb0527ac6323a8e3"
+      },
+      {
+        "id": 7,
+        "passage_id": 3,
+        "position": "TOP",
+        "inspection_item": "COMPONENT_CLASSIFICATION",
+        "judgment": "UNDECIDABLE",
+        "criteria_version": "simulation-only-v1",
+        "source": "SIMULATOR",
+        "confidence": null,
+        "measurements": {
+          "simulated": true,
+          "planned_method": "YOLO",
+          "predicted_component": "RASPBERRY_PI_CAMERA_MODULE",
+          "note": "[가상] 품질 확인 불충분 예시. 측면은 검사하지 않음."
+        },
+        "image_path": null,
+        "inspected_at": "2026-10-19T01:00:31Z",
+        "received_at": "2026-10-19T01:00:31Z",
+        "request_id": "team-demo-inspection-7",
+        "payload_hash": "a87702c9da188e6833c0d5b17709de2a434911decc8ee7ff2d832249000ffc21"
+      }
+    ],
+    "defect_details": [
+      {
+        "id": 1,
+        "inspection_result_id": 5,
+        "defect_type": "PIN_MISSING",
+        "location": "[가상] LEFT",
+        "pin_number": 3,
+        "measurements": {
+          "simulated": true
+        }
+      },
+      {
+        "id": 2,
+        "inspection_result_id": 5,
+        "defect_type": "PIN_MISSING",
+        "location": "[가상] LEFT",
+        "pin_number": 6,
+        "measurements": {
+          "simulated": true
+        }
+      }
+    ],
+    "sort_results": [
+      {
+        "id": 1,
+        "passage_id": 1,
+        "target_route": "A",
+        "actual_route": "A",
+        "discharge_confirmed": true,
+        "completed_at": "2026-10-19T01:00:16Z",
+        "source": "SIMULATOR",
+        "request_id": "team-demo-sort-1",
+        "payload_hash": "77df4e81a4660d2e882b5e54369d6332735db514a643c676b4bb5311d2af891a"
+      },
+      {
+        "id": 2,
+        "passage_id": 2,
+        "target_route": "REJECT",
+        "actual_route": "REJECT",
+        "discharge_confirmed": true,
+        "completed_at": "2026-10-19T01:00:26Z",
+        "source": "SIMULATOR",
+        "request_id": "team-demo-sort-2",
+        "payload_hash": "82e933954c0cc3bb488337b1c418ff8a39751d190307dee96b79ce7bfe0f49c5"
+      },
+      {
+        "id": 3,
+        "passage_id": 3,
+        "target_route": "HOLD",
+        "actual_route": null,
+        "discharge_confirmed": false,
+        "completed_at": "2026-10-19T01:00:36Z",
+        "source": "SIMULATOR",
+        "request_id": "team-demo-sort-3",
+        "payload_hash": "e5e4a2bb1bf403caa2c031eaa0fe4114056473a11633b8d7a728bc5f51e66c21"
+      }
+    ],
+    "equipment_events": [
+      {
+        "id": 1,
+        "device": "[가상] 시험 장치",
+        "event_type": "TELEMETRY",
+        "level": "INFO",
+        "message": "[가상] 데이터 연결 확인용 상태",
+        "process_stage": "검사 대기",
+        "sensor_state": {
+          "simulated": true,
+          "temperature_c": 26.0,
+          "humidity_percent": 50.0,
+          "entry_sensor": false,
+          "inspection_sensor": false,
+          "discharge_sensor": false,
+          "fault_active": false
+        },
+        "motor_state": {
+          "main": {
+            "state": "STOP",
+            "rpm": 0,
+            "current_a": 0.0
+          }
+        },
+        "servo_state": {
+          "b_angle": 90,
+          "c_angle": 0
+        },
+        "error_code": null,
+        "occurred_at": "2026-10-19T01:00:50Z",
+        "source": "SIMULATOR",
+        "request_id": "team-demo-equipment",
+        "payload_hash": "560bcaa0bd81804123db8f8ea873f44e69c0b7837b8f44b48befbadbfd00ca2e"
+      }
+    ],
+    "alert_rules": [
+      {
+        "id": 1,
+        "code": "TEAM_DEMO_PIN",
+        "name": "[가상] 핀 누락 경고 예시",
+        "component_type": "MCP3008",
+        "defect_type": "PIN_MISSING",
+        "window_minutes": 60,
+        "minimum_count": 2,
+        "threshold_percent": 10.0,
+        "undecidable_policy": "exclude",
+        "enabled": false,
+        "inspection_item": "MISSING_CHECK",
+        "position": "LEFT",
+        "request_id": "team-demo-rule",
+        "payload_hash": "4fafd55adb76d403f251f2bfcb3d991bc75a928c5667ac8d27ab12457cb89bf1"
+      }
+    ],
+    "alerts": [
+      {
+        "id": 1,
+        "rule_id": 1,
+        "title": "[가상] 핀 누락 경고 예시",
+        "message": "[가상] 실제 평가로 발생한 경고가 아닙니다.",
+        "check_guide": "[가상] 표시 확인용",
+        "defect_count": 1,
+        "valid_count": 2,
+        "defect_rate_percent": 50.0,
+        "threshold_percent": 10.0,
+        "status": "OPEN",
+        "severity": "WARNING",
+        "window_start": "2026-10-19T00:59:00Z",
+        "window_end": "2026-10-19T01:00:50Z",
+        "occurred_at": "2026-10-19T01:00:50Z",
+        "source": "SIMULATOR",
+        "active_rule_key": "rule:1",
+        "rule_snapshot": {
+          "id": 1,
+          "code": "TEAM_DEMO_PIN",
+          "name": "[가상] 핀 누락 경고 예시",
+          "component_type": "MCP3008",
+          "defect_type": "PIN_MISSING",
+          "window_minutes": 60,
+          "minimum_count": 2,
+          "threshold_percent": 10.0,
+          "undecidable_policy": "exclude",
+          "enabled": false,
+          "inspection_item": "MISSING_CHECK",
+          "position": "LEFT",
+          "request_id": "team-demo-rule"
+        },
+        "acknowledged_at": null,
+        "resolved_at": null
+      }
+    ],
+    "alert_actions": [
+      {
+        "id": 1,
+        "alert_id": 1,
+        "action_type": "NOTE",
+        "actor": "SIMULATOR",
+        "note": "[가상] 웹의 조치 이력 표시 확인용",
+        "created_at": "2026-10-19T01:00:51Z",
+        "request_id": "team-demo-action",
+        "payload_hash": "bc4cc378a09e0eac1d45a8d78f845819a7d7c79e591e441fe0040985524a8308"
+      }
+    ]
+  }
+}

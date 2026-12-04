@@ -1,0 +1,118 @@
+# Secrets / machine configuration; keep shareable examples.
+.env
+.env.*
+!.env.example
+!.env.sample
+secrets.*
+!secrets.example.*
+credentials.*
+!credentials.example.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Personal IDE state
+.vs/
+.vscode/
+.idea/
+.theia/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build and runtime output
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+dist/
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.elf
+*.hex
+*.eep
+*.map
+*.log
+logs/
+node_modules/
+
+# Local DB and backups; SQL schemas and migrations remain shareable.
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+server/database/local/
+backups/
+
+# Training / bulk capture / generated media
+models/
+weights/
+runs/
+data/raw/
+data/captures/
+datasets/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.engine
+*.tflite
+*.h5
+*.mp4
+*.avi
+*.mov
+*.zip
+*.7z
+
+# Originals and scratch remain local.
+참고자료/
+검토자료/
+tmp/
+.setup-local/
+.DS_Store
+Thumbs.db
+
+# C++ camera captures and ASP.NET local runtime (feature/opencv 2026-10-19)
+**/bin/
+**/obj/
+**/appsettings.Local.json
+vision/side_opencv/MCP3008_현장검사/
+vision/side_opencv/MCP3008_측면데이터/
+vision/side_opencv/TOP_촬영/
+vision/side_opencv/*_기록*.csv
+
+
+# Local PC integration settings
+integration/pc/config/*.local.ini
+
+# Reuse the already-reviewed inference artifact, without replacing TOP training assets.
+!integration/pc/assets/top_yolo_46fd595.onnx
+
+# Explicit inactive YOLO comparison artifacts; default model is unchanged.
+!integration/pc/assets/candidates/yolo_d8a7332_20261023/best.onnx
+!integration/pc/assets/candidates/yolo_d8a7332_20261023/best.pt
+
+# 원본 ZIP에 포함된 TOP 학습 결과를 포트폴리오 사본에서도 보존
+!vision/top_yolo/best.onnx
+!vision/top_yolo/best.pt

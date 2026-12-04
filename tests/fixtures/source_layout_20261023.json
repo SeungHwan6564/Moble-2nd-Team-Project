@@ -1,0 +1,632 @@
+{
+  "schema_version": 1,
+  "base_commit": "d8e7fa648e24d8337664c6375912cfec47693fea",
+  "scope": "Canonical execution paths; no algorithm, model, MCU settings or protocol changes",
+  "moves": [
+    {
+      "from": "arduino/bench/main_sorting_test/README.md",
+      "to": "archive/standalone/arduino/bench/main_sorting_test/README.md",
+      "before_sha256": "87fbff4cb774263f9acf72b35d731fbc4b500192e79c1d3d9a27ae3935c42029",
+      "sha256": "87fbff4cb774263f9acf72b35d731fbc4b500192e79c1d3d9a27ae3935c42029",
+      "content_unchanged": true,
+      "before_normalized_sha256": "87fbff4cb774263f9acf72b35d731fbc4b500192e79c1d3d9a27ae3935c42029",
+      "normalized_sha256": "87fbff4cb774263f9acf72b35d731fbc4b500192e79c1d3d9a27ae3935c42029"
+    },
+    {
+      "from": "arduino/bench/main_sorting_test/main_sorting_test.ino",
+      "to": "archive/standalone/arduino/bench/main_sorting_test/main_sorting_test.ino",
+      "before_sha256": "9552f2fefa6a64f246dbaa68d514fcad65d64f39225f75834293fdcde05d8491",
+      "sha256": "9552f2fefa6a64f246dbaa68d514fcad65d64f39225f75834293fdcde05d8491",
+      "content_unchanged": true,
+      "before_normalized_sha256": "9552f2fefa6a64f246dbaa68d514fcad65d64f39225f75834293fdcde05d8491",
+      "normalized_sha256": "9552f2fefa6a64f246dbaa68d514fcad65d64f39225f75834293fdcde05d8491"
+    },
+    {
+      "from": "arduino/manual_v03_20261023/README.md",
+      "to": "archive/standalone/arduino/manual_v03_20261023/README.md",
+      "before_sha256": "2d4a3b9d3cb0c79c889a36bdc5bea5ae075175ab8fda6748a9e16a794a5fd3c4",
+      "sha256": "2d4a3b9d3cb0c79c889a36bdc5bea5ae075175ab8fda6748a9e16a794a5fd3c4",
+      "content_unchanged": true,
+      "before_normalized_sha256": "2d4a3b9d3cb0c79c889a36bdc5bea5ae075175ab8fda6748a9e16a794a5fd3c4",
+      "normalized_sha256": "2d4a3b9d3cb0c79c889a36bdc5bea5ae075175ab8fda6748a9e16a794a5fd3c4"
+    },
+    {
+      "from": "arduino/manual_v03_20261023/arduino/bench/main_sorting_test/main_sorting_test.ino",
+      "to": "arduino/bench/main_sorting_test/main_sorting_test.ino",
+      "before_sha256": "26eb24220579f84cfbba1ed3c5106067f3ce6104626b73b7a2727e0d68d018b0",
+      "sha256": "26eb24220579f84cfbba1ed3c5106067f3ce6104626b73b7a2727e0d68d018b0",
+      "content_unchanged": true,
+      "before_normalized_sha256": "26eb24220579f84cfbba1ed3c5106067f3ce6104626b73b7a2727e0d68d018b0",
+      "normalized_sha256": "26eb24220579f84cfbba1ed3c5106067f3ce6104626b73b7a2727e0d68d018b0"
+    },
+    {
+      "from": "arduino/manual_v03_20261023/arduino/integration/main_aux_sorting/MainAuxController.cpp",
+      "to": "arduino/integration/main_aux_sorting/MainAuxController.cpp",
+      "before_sha256": "a7ea8a8abcfe07a4797671d17fb06473a8258724d28d68d63ea53ea6833a538a",
+      "sha256": "a7ea8a8abcfe07a4797671d17fb06473a8258724d28d68d63ea53ea6833a538a",
+      "content_unchanged": true,
+      "before_normalized_sha256": "939000ed2542551b8769213a75851ec338075780555cb38af2083765915c1b0c",
+      "normalized_sha256": "939000ed2542551b8769213a75851ec338075780555cb38af2083765915c1b0c",
+      "current_sha256": "44b2e50fb770968f78099b6429a4e045209df88a490a9b063f453c38b85a51cf",
+      "current_normalized_sha256": "982634a17bb61178cc1364e970bea4a04f98945ed05421f8c1e8f38d1881bbf2",
+      "current_change_record": "docs/MAIN_RELEASE_20261024.md"
+    },
+    {
+      "from": "arduino/manual_v03_20261023/arduino/integration/main_aux_sorting/MainAuxController.h",
+      "to": "arduino/integration/main_aux_sorting/MainAuxController.h",
+      "before_sha256": "bb517629802a5841e00809b64459edd20261951cab9ee1c2fc960f161af860fd",
+      "sha256": "bb517629802a5841e00809b64459edd20261951cab9ee1c2fc960f161af860fd",
+      "content_unchanged": true,
+      "before_normalized_sha256": "bb517629802a5841e00809b64459edd20261951cab9ee1c2fc960f161af860fd",
+      "normalized_sha256": "bb517629802a5841e00809b64459edd20261951cab9ee1c2fc960f161af860fd"
+    },
+    {
+      "from": "arduino/manual_v03_20261023/arduino/integration/main_aux_sorting/ManualControl.inc",
+      "to": "arduino/integration/main_aux_sorting/ManualControl.inc",
+      "before_sha256": "a14215c8aadc57cb38bab103d2e3c5bb168334ff4b78afa5de0e12dbabed16a8",
+      "sha256": "a14215c8aadc57cb38bab103d2e3c5bb168334ff4b78afa5de0e12dbabed16a8",
+      "content_unchanged": true,
+      "before_normalized_sha256": "a14215c8aadc57cb38bab103d2e3c5bb168334ff4b78afa5de0e12dbabed16a8",
+      "normalized_sha256": "a14215c8aadc57cb38bab103d2e3c5bb168334ff4b78afa5de0e12dbabed16a8"
+    },
+    {
+      "from": "arduino/manual_v03_20261023/arduino/integration/main_aux_sorting/Settings.h",
+      "to": "arduino/integration/main_aux_sorting/Settings.h",
+      "before_sha256": "b20a398fc9effb6d847ae6c84af8fdfe3085ed6433070b187306d4641417a418",
+      "sha256": "b20a398fc9effb6d847ae6c84af8fdfe3085ed6433070b187306d4641417a418",
+      "content_unchanged": true,
+      "before_normalized_sha256": "b20a398fc9effb6d847ae6c84af8fdfe3085ed6433070b187306d4641417a418",
+      "normalized_sha256": "b20a398fc9effb6d847ae6c84af8fdfe3085ed6433070b187306d4641417a418",
+      "current_sha256": "56adac9a93b1643b4486f5e9af643127793fe2c3d6cf8e00875e457c9e4a176b",
+      "current_normalized_sha256": "56adac9a93b1643b4486f5e9af643127793fe2c3d6cf8e00875e457c9e4a176b",
+      "current_change_record": "docs/MAIN_RELEASE_20261024.md"
+    },
+    {
+      "from": "arduino/manual_v03_20261023/arduino/integration/main_aux_sorting/compile.ps1",
+      "to": "arduino/integration/main_aux_sorting/compile.ps1",
+      "before_sha256": "4ac56b93c4fcbe2bff7d9637b71ce0adc9994e437e6c86ac8f4b274b2e9fbe78",
+      "sha256": "4ac56b93c4fcbe2bff7d9637b71ce0adc9994e437e6c86ac8f4b274b2e9fbe78",
+      "content_unchanged": true,
+      "before_normalized_sha256": "4ac56b93c4fcbe2bff7d9637b71ce0adc9994e437e6c86ac8f4b274b2e9fbe78",
+      "normalized_sha256": "4ac56b93c4fcbe2bff7d9637b71ce0adc9994e437e6c86ac8f4b274b2e9fbe78",
+      "current_sha256": "27d178b6a410b203f6d38b9144c28dc0bd6de7f78c234c9b25b9b19b81db5d03",
+      "current_normalized_sha256": "27d178b6a410b203f6d38b9144c28dc0bd6de7f78c234c9b25b9b19b81db5d03",
+      "current_change_record": "docs/MAIN_RELEASE_20261024.md"
+    },
+    {
+      "from": "arduino/manual_v03_20261023/arduino/integration/main_aux_sorting/main_aux_sorting.ino",
+      "to": "arduino/integration/main_aux_sorting/main_aux_sorting.ino",
+      "before_sha256": "4db577353339e4c47d6490d1a8b3a6e2a01b12c3f0fec856ed9a50d4eca68953",
+      "sha256": "4db577353339e4c47d6490d1a8b3a6e2a01b12c3f0fec856ed9a50d4eca68953",
+      "content_unchanged": true,
+      "before_normalized_sha256": "4db577353339e4c47d6490d1a8b3a6e2a01b12c3f0fec856ed9a50d4eca68953",
+      "normalized_sha256": "4db577353339e4c47d6490d1a8b3a6e2a01b12c3f0fec856ed9a50d4eca68953"
+    },
+    {
+      "from": "arduino/manual_v03_20261023/sorting/bench/aux_sensorless_main_bridge_D11/AuxConveyor.h",
+      "to": "sorting/bench/aux_sensorless_main_bridge_D11/AuxConveyor.h",
+      "before_sha256": "6390a6b5859bb03fca48fa7ea1e6934a162c357f45d6aa91ade1b030dba9bd36",
+      "sha256": "6390a6b5859bb03fca48fa7ea1e6934a162c357f45d6aa91ade1b030dba9bd36",
+      "content_unchanged": true,
+      "before_normalized_sha256": "6390a6b5859bb03fca48fa7ea1e6934a162c357f45d6aa91ade1b030dba9bd36",
+      "normalized_sha256": "6390a6b5859bb03fca48fa7ea1e6934a162c357f45d6aa91ade1b030dba9bd36"
+    },
+    {
+      "from": "arduino/manual_v03_20261023/sorting/bench/aux_sensorless_main_bridge_D11/aux_sensorless_main_bridge_D11.ino",
+      "to": "sorting/bench/aux_sensorless_main_bridge_D11/aux_sensorless_main_bridge_D11.ino",
+      "before_sha256": "73d6233b09202a3db1796334550d33ada1e28e0c1d17467df370ff291b663fe7",
+      "sha256": "73d6233b09202a3db1796334550d33ada1e28e0c1d17467df370ff291b663fe7",
+      "content_unchanged": true,
+      "before_normalized_sha256": "73d6233b09202a3db1796334550d33ada1e28e0c1d17467df370ff291b663fe7",
+      "normalized_sha256": "73d6233b09202a3db1796334550d33ada1e28e0c1d17467df370ff291b663fe7",
+      "current_sha256": "07890891cca2a1df219592ec50972d785fe77ac3930cf9a1db591556f3e632c7",
+      "current_normalized_sha256": "07890891cca2a1df219592ec50972d785fe77ac3930cf9a1db591556f3e632c7",
+      "current_change_record": "docs/MAIN_RELEASE_20261024.md"
+    },
+    {
+      "from": "arduino/manual_v03_20261023/tests/bench/main_sorting/stubs/Arduino.h",
+      "to": "tests/bench/main_sorting/stubs/Arduino.h",
+      "before_sha256": "f87494941f6058e14d10fc39d82538bf7443ca5619b1163fbed4919b11ed8399",
+      "sha256": "f87494941f6058e14d10fc39d82538bf7443ca5619b1163fbed4919b11ed8399",
+      "content_unchanged": true,
+      "before_normalized_sha256": "f87494941f6058e14d10fc39d82538bf7443ca5619b1163fbed4919b11ed8399",
+      "normalized_sha256": "f87494941f6058e14d10fc39d82538bf7443ca5619b1163fbed4919b11ed8399"
+    },
+    {
+      "from": "arduino/manual_v03_20261023/tests/bench/main_sorting/stubs/Servo.h",
+      "to": "tests/bench/main_sorting/stubs/Servo.h",
+      "before_sha256": "8e08f3a5158b44cf4a2b2c664c15c54436c4e50e494914e6624307db1e3a340a",
+      "sha256": "8e08f3a5158b44cf4a2b2c664c15c54436c4e50e494914e6624307db1e3a340a",
+      "content_unchanged": true,
+      "before_normalized_sha256": "8e08f3a5158b44cf4a2b2c664c15c54436c4e50e494914e6624307db1e3a340a",
+      "normalized_sha256": "8e08f3a5158b44cf4a2b2c664c15c54436c4e50e494914e6624307db1e3a340a"
+    },
+    {
+      "from": "arduino/manual_v03_20261023/tests/bench/main_sorting/stubs/avr/pgmspace.h",
+      "to": "tests/bench/main_sorting/stubs/avr/pgmspace.h",
+      "before_sha256": "c4393d01945a4374673e04993db2ddc76b4fd27f345904d795a7f353fb993ebb",
+      "sha256": "c4393d01945a4374673e04993db2ddc76b4fd27f345904d795a7f353fb993ebb",
+      "content_unchanged": true,
+      "before_normalized_sha256": "c4393d01945a4374673e04993db2ddc76b4fd27f345904d795a7f353fb993ebb",
+      "normalized_sha256": "c4393d01945a4374673e04993db2ddc76b4fd27f345904d795a7f353fb993ebb"
+    },
+    {
+      "from": "arduino/manual_v03_20261023/tests/bench/main_sorting/test.cpp",
+      "to": "tests/bench/main_sorting/test.cpp",
+      "before_sha256": "8c5503136c5b8ce5acd2413123a6ba0e1b803319565694b5bdacf6d2d7ae2b90",
+      "sha256": "8c5503136c5b8ce5acd2413123a6ba0e1b803319565694b5bdacf6d2d7ae2b90",
+      "content_unchanged": true,
+      "before_normalized_sha256": "8c5503136c5b8ce5acd2413123a6ba0e1b803319565694b5bdacf6d2d7ae2b90",
+      "normalized_sha256": "8c5503136c5b8ce5acd2413123a6ba0e1b803319565694b5bdacf6d2d7ae2b90"
+    },
+    {
+      "from": "arduino/manual_v03_20261023/tests/final_handoff/README.md",
+      "to": "tests/final_handoff/README.md",
+      "before_sha256": "c68f0a67da73b870d0d81ed51f1cd090aed66be42f15871d45c404058d312c08",
+      "sha256": "765a23277a5221673eaffc99bcf8b08131f34024b919471d1b714c7d210aa58c",
+      "content_unchanged": false,
+      "reason": "Test runner working-directory independence / current documentation only",
+      "before_normalized_sha256": "c68f0a67da73b870d0d81ed51f1cd090aed66be42f15871d45c404058d312c08",
+      "normalized_sha256": "765a23277a5221673eaffc99bcf8b08131f34024b919471d1b714c7d210aa58c"
+    },
+    {
+      "from": "arduino/manual_v03_20261023/tests/final_handoff/label_side.cpp",
+      "to": "tests/final_handoff/label_side.cpp",
+      "before_sha256": "54d37660d4c7657080acf83b1700398a1cd0c1b6ea5aa668908f469704aa4321",
+      "sha256": "54d37660d4c7657080acf83b1700398a1cd0c1b6ea5aa668908f469704aa4321",
+      "content_unchanged": true,
+      "before_normalized_sha256": "54d37660d4c7657080acf83b1700398a1cd0c1b6ea5aa668908f469704aa4321",
+      "normalized_sha256": "54d37660d4c7657080acf83b1700398a1cd0c1b6ea5aa668908f469704aa4321",
+      "current_sha256": "08a7ebba4aabf365d798717ee9572d91722f6afbace84334f2edfb37ecfe0052",
+      "current_normalized_sha256": "08a7ebba4aabf365d798717ee9572d91722f6afbace84334f2edfb37ecfe0052",
+      "current_change_record": "docs/MAIN_RELEASE_20261024.md"
+    },
+    {
+      "from": "arduino/manual_v03_20261023/tests/final_handoff/manual.cpp",
+      "to": "tests/final_handoff/manual.cpp",
+      "before_sha256": "ffcae665c8175c40875896af77188328f0399aaa8ebda64c27018320132f66ab",
+      "sha256": "ffcae665c8175c40875896af77188328f0399aaa8ebda64c27018320132f66ab",
+      "content_unchanged": true,
+      "before_normalized_sha256": "ffcae665c8175c40875896af77188328f0399aaa8ebda64c27018320132f66ab",
+      "normalized_sha256": "ffcae665c8175c40875896af77188328f0399aaa8ebda64c27018320132f66ab"
+    },
+    {
+      "from": "arduino/manual_v03_20261023/tests/final_handoff/run_checks.cmd",
+      "to": "tests/final_handoff/run_checks.cmd",
+      "before_sha256": "f266d2cbef07d6e6d5b9de70b9b36aab2b9c1e81751c1c2efc707cbadb688c77",
+      "sha256": "b4677625bca896e776f5200c054cfe562efcc56853341950992162941d00a6c2",
+      "content_unchanged": false,
+      "reason": "Test runner working-directory independence / current documentation only",
+      "before_normalized_sha256": "7e36773a876fc623c5bf225b8c79ec9e5025502e614e93502a696a0d202bc833",
+      "normalized_sha256": "a0865084f3b4049a62d75861ba30fecbb5443547565b71397bb68368d7966787"
+    },
+    {
+      "from": "arduino/manual_v03_20261023/tests/final_handoff/smoke.cpp",
+      "to": "tests/final_handoff/smoke.cpp",
+      "before_sha256": "bb823e6fb7be4bf0f639cf70256cfa1c82fc37a721c6cf34bfdc7a3bac2b8709",
+      "sha256": "bb823e6fb7be4bf0f639cf70256cfa1c82fc37a721c6cf34bfdc7a3bac2b8709",
+      "content_unchanged": true,
+      "before_normalized_sha256": "bb823e6fb7be4bf0f639cf70256cfa1c82fc37a721c6cf34bfdc7a3bac2b8709",
+      "normalized_sha256": "bb823e6fb7be4bf0f639cf70256cfa1c82fc37a721c6cf34bfdc7a3bac2b8709",
+      "current_sha256": "3641a7ecbd0b97955c8982e9ac70aeb42150fcdb2c29e2d9bc664d87243fe2ec",
+      "current_normalized_sha256": "3641a7ecbd0b97955c8982e9ac70aeb42150fcdb2c29e2d9bc664d87243fe2ec",
+      "current_change_record": "docs/MAIN_RELEASE_20261024.md"
+    },
+    {
+      "from": "arduino/manual_v03_20261023/tests/integration/main_aux_sorting/repro_sensor_servo_guard.cpp",
+      "to": "tests/integration/main_aux_sorting/repro_sensor_servo_guard.cpp",
+      "before_sha256": "836a421241be6b9aa77a12a4cc0d2aec8ab55f6f0702eddf2de42cf5bc1ca269",
+      "sha256": "836a421241be6b9aa77a12a4cc0d2aec8ab55f6f0702eddf2de42cf5bc1ca269",
+      "content_unchanged": true,
+      "before_normalized_sha256": "836a421241be6b9aa77a12a4cc0d2aec8ab55f6f0702eddf2de42cf5bc1ca269",
+      "normalized_sha256": "836a421241be6b9aa77a12a4cc0d2aec8ab55f6f0702eddf2de42cf5bc1ca269"
+    },
+    {
+      "from": "arduino/manual_v03_20261023/tests/integration/main_aux_sorting/test.cpp",
+      "to": "tests/integration/main_aux_sorting/test.cpp",
+      "before_sha256": "a82b0d69ceef556294d1bb924662a873a5a53ef48a85d17a8dd6913c53513197",
+      "sha256": "a82b0d69ceef556294d1bb924662a873a5a53ef48a85d17a8dd6913c53513197",
+      "content_unchanged": true,
+      "before_normalized_sha256": "a82b0d69ceef556294d1bb924662a873a5a53ef48a85d17a8dd6913c53513197",
+      "normalized_sha256": "a82b0d69ceef556294d1bb924662a873a5a53ef48a85d17a8dd6913c53513197",
+      "current_sha256": "3c45913aca9674392ad37f1b144051a5acd3f36b74eb152454bccf739cd14bee",
+      "current_normalized_sha256": "3c45913aca9674392ad37f1b144051a5acd3f36b74eb152454bccf739cd14bee",
+      "current_change_record": "docs/MAIN_RELEASE_20261024.md"
+    },
+    {
+      "from": "arduino/manual_v03_20261023/tests/integration/main_aux_sorting/test_s1_beam_guard.cpp",
+      "to": "tests/integration/main_aux_sorting/test_s1_beam_guard.cpp",
+      "before_sha256": "6d5ce58ae8cb2f55706c5b327200f04bf616f3f656fe7339e0224bb72e99b259",
+      "sha256": "6d5ce58ae8cb2f55706c5b327200f04bf616f3f656fe7339e0224bb72e99b259",
+      "content_unchanged": true,
+      "before_normalized_sha256": "6d5ce58ae8cb2f55706c5b327200f04bf616f3f656fe7339e0224bb72e99b259",
+      "normalized_sha256": "6d5ce58ae8cb2f55706c5b327200f04bf616f3f656fe7339e0224bb72e99b259"
+    },
+    {
+      "from": "sorting/bench/aux_sensorless_main_bridge_D11/AuxConveyor.h",
+      "to": "archive/standalone/sorting/bench/aux_sensorless_main_bridge_D11/AuxConveyor.h",
+      "before_sha256": "f39ec79ce5703218b9a04c40aa1c50a6ac0a444964eed9ef60f35f73436b5897",
+      "sha256": "f39ec79ce5703218b9a04c40aa1c50a6ac0a444964eed9ef60f35f73436b5897",
+      "content_unchanged": true,
+      "before_normalized_sha256": "6390a6b5859bb03fca48fa7ea1e6934a162c357f45d6aa91ade1b030dba9bd36",
+      "normalized_sha256": "6390a6b5859bb03fca48fa7ea1e6934a162c357f45d6aa91ade1b030dba9bd36"
+    },
+    {
+      "from": "sorting/bench/aux_sensorless_main_bridge_D11/MAIN_INTEGRATION_EXAMPLE.cpp.txt",
+      "to": "archive/standalone/sorting/bench/aux_sensorless_main_bridge_D11/MAIN_INTEGRATION_EXAMPLE.cpp.txt",
+      "before_sha256": "715218330ba972f0b9d8c0f121a67c0d97d6922cff99e115075c5cf7cd810e0f",
+      "sha256": "715218330ba972f0b9d8c0f121a67c0d97d6922cff99e115075c5cf7cd810e0f",
+      "content_unchanged": true,
+      "before_normalized_sha256": "204f9cc3b1936f1df2d541a97f49f3296de79f66b040e30eb505243fabe7884f",
+      "normalized_sha256": "204f9cc3b1936f1df2d541a97f49f3296de79f66b040e30eb505243fabe7884f"
+    },
+    {
+      "from": "sorting/bench/aux_sensorless_main_bridge_D11/README_FIRST_한국어.md",
+      "to": "archive/standalone/sorting/bench/aux_sensorless_main_bridge_D11/README_FIRST_한국어.md",
+      "before_sha256": "e8600a378677de500b4545be4038f312699c4e3a25b323db5f3543d64d36543f",
+      "sha256": "e8600a378677de500b4545be4038f312699c4e3a25b323db5f3543d64d36543f",
+      "content_unchanged": true,
+      "before_normalized_sha256": "e8600a378677de500b4545be4038f312699c4e3a25b323db5f3543d64d36543f",
+      "normalized_sha256": "e8600a378677de500b4545be4038f312699c4e3a25b323db5f3543d64d36543f"
+    },
+    {
+      "from": "sorting/bench/aux_sensorless_main_bridge_D11/aux_sensorless_main_bridge_D11.ino",
+      "to": "archive/standalone/sorting/bench/aux_sensorless_main_bridge_D11/aux_sensorless_main_bridge_D11.ino",
+      "before_sha256": "1f0cf8531e3f1ce09423c97a96bb107a93f9fc5b649401f57a3c27aefd643d91",
+      "sha256": "1f0cf8531e3f1ce09423c97a96bb107a93f9fc5b649401f57a3c27aefd643d91",
+      "content_unchanged": true,
+      "before_normalized_sha256": "1f0cf8531e3f1ce09423c97a96bb107a93f9fc5b649401f57a3c27aefd643d91",
+      "normalized_sha256": "1f0cf8531e3f1ce09423c97a96bb107a93f9fc5b649401f57a3c27aefd643d91"
+    },
+    {
+      "from": "tests/bench/main_sorting/README.md",
+      "to": "archive/standalone/tests/bench/main_sorting/README.md",
+      "before_sha256": "6e7f70ec764ba88e7fab3d6e975e99845143ed877daae2a2bd800a6fd012cc76",
+      "sha256": "6e7f70ec764ba88e7fab3d6e975e99845143ed877daae2a2bd800a6fd012cc76",
+      "content_unchanged": true,
+      "before_normalized_sha256": "6e7f70ec764ba88e7fab3d6e975e99845143ed877daae2a2bd800a6fd012cc76",
+      "normalized_sha256": "6e7f70ec764ba88e7fab3d6e975e99845143ed877daae2a2bd800a6fd012cc76"
+    },
+    {
+      "from": "tests/bench/main_sorting/stubs/Arduino.h",
+      "to": "archive/standalone/tests/bench/main_sorting/stubs/Arduino.h",
+      "before_sha256": "d4f687bbaafcea1fb2dd46433c4d7f39174c408cb04aedc18db0816d1772eb7a",
+      "sha256": "d4f687bbaafcea1fb2dd46433c4d7f39174c408cb04aedc18db0816d1772eb7a",
+      "content_unchanged": true,
+      "before_normalized_sha256": "f87494941f6058e14d10fc39d82538bf7443ca5619b1163fbed4919b11ed8399",
+      "normalized_sha256": "f87494941f6058e14d10fc39d82538bf7443ca5619b1163fbed4919b11ed8399"
+    },
+    {
+      "from": "tests/bench/main_sorting/stubs/Servo.h",
+      "to": "archive/standalone/tests/bench/main_sorting/stubs/Servo.h",
+      "before_sha256": "e3fd904dff5cad92379f2e486655572ec74618ef0aeb8bd8ad7da8cb15f552e2",
+      "sha256": "e3fd904dff5cad92379f2e486655572ec74618ef0aeb8bd8ad7da8cb15f552e2",
+      "content_unchanged": true,
+      "before_normalized_sha256": "8e08f3a5158b44cf4a2b2c664c15c54436c4e50e494914e6624307db1e3a340a",
+      "normalized_sha256": "8e08f3a5158b44cf4a2b2c664c15c54436c4e50e494914e6624307db1e3a340a"
+    },
+    {
+      "from": "tests/bench/main_sorting/stubs/avr/pgmspace.h",
+      "to": "archive/standalone/tests/bench/main_sorting/stubs/avr/pgmspace.h",
+      "before_sha256": "4661c66d07b9d4c1d2f364fc096ec4ede8f0593cd0644d14205f42910c1b6127",
+      "sha256": "4661c66d07b9d4c1d2f364fc096ec4ede8f0593cd0644d14205f42910c1b6127",
+      "content_unchanged": true,
+      "before_normalized_sha256": "c4393d01945a4374673e04993db2ddc76b4fd27f345904d795a7f353fb993ebb",
+      "normalized_sha256": "c4393d01945a4374673e04993db2ddc76b4fd27f345904d795a7f353fb993ebb"
+    },
+    {
+      "from": "tests/bench/main_sorting/test.cpp",
+      "to": "archive/standalone/tests/bench/main_sorting/test.cpp",
+      "before_sha256": "3777b4f218840dcd014958b11bed4792b7c57a773bcd66f204feacf870b5d329",
+      "sha256": "3777b4f218840dcd014958b11bed4792b7c57a773bcd66f204feacf870b5d329",
+      "content_unchanged": true,
+      "before_normalized_sha256": "8c5503136c5b8ce5acd2413123a6ba0e1b803319565694b5bdacf6d2d7ae2b90",
+      "normalized_sha256": "8c5503136c5b8ce5acd2413123a6ba0e1b803319565694b5bdacf6d2d7ae2b90"
+    },
+    {
+      "from": "vision/camera/README.md",
+      "to": "archive/standalone/vision/camera/README.md",
+      "before_sha256": "400dd9dec19e0b4c9b3f433bf1eb89e1958b8261785ed49ac619bed74faf163b",
+      "sha256": "400dd9dec19e0b4c9b3f433bf1eb89e1958b8261785ed49ac619bed74faf163b",
+      "content_unchanged": true,
+      "before_normalized_sha256": "400dd9dec19e0b4c9b3f433bf1eb89e1958b8261785ed49ac619bed74faf163b",
+      "normalized_sha256": "400dd9dec19e0b4c9b3f433bf1eb89e1958b8261785ed49ac619bed74faf163b"
+    },
+    {
+      "from": "vision/camera/top_camera.cpp",
+      "to": "archive/standalone/vision/camera/top_camera.cpp",
+      "before_sha256": "cca4fe6e3bdc39c157c187d049f1f811ba09c7df4349b9345bcfac2a4a0216b2",
+      "sha256": "cca4fe6e3bdc39c157c187d049f1f811ba09c7df4349b9345bcfac2a4a0216b2",
+      "content_unchanged": true,
+      "before_normalized_sha256": "cd08af27c74b7dcd9a50b0c85c3e091c555b3afe218ed5b76a90e5a5765395fe",
+      "normalized_sha256": "cd08af27c74b7dcd9a50b0c85c3e091c555b3afe218ed5b76a90e5a5765395fe"
+    },
+    {
+      "from": "vision/camera/top_capture.h",
+      "to": "archive/standalone/vision/camera/top_capture.h",
+      "before_sha256": "48f07f84e3ee73c8555fa9ecc6a3cc8a2ad7e171c880d1c1b100ca2240a546c4",
+      "sha256": "48f07f84e3ee73c8555fa9ecc6a3cc8a2ad7e171c880d1c1b100ca2240a546c4",
+      "content_unchanged": true,
+      "before_normalized_sha256": "31fa8e937bd147ee6830d9ded8caaa1e733a342624f58051eb51ccfed2541556",
+      "normalized_sha256": "31fa8e937bd147ee6830d9ded8caaa1e733a342624f58051eb51ccfed2541556"
+    },
+    {
+      "from": "vision/camera/top_delivery.cpp",
+      "to": "archive/standalone/vision/camera/top_delivery.cpp",
+      "before_sha256": "129635df6df37fdec8de041e3b5d04360af6a506a2dd752d3245c95e40d9c5d8",
+      "sha256": "129635df6df37fdec8de041e3b5d04360af6a506a2dd752d3245c95e40d9c5d8",
+      "content_unchanged": true,
+      "before_normalized_sha256": "fc879169433e2a5e8d453b029f704bf2e51edec879c8c8fb44c6b48f5d0770bb",
+      "normalized_sha256": "fc879169433e2a5e8d453b029f704bf2e51edec879c8c8fb44c6b48f5d0770bb"
+    },
+    {
+      "from": "vision/side_opencv/CMakeLists.txt",
+      "to": "archive/standalone/vision/side_opencv/CMakeLists.txt",
+      "before_sha256": "c81797bd07b718886dc97c6aac69d58677f4aa0c2f743d9a1349bf3f2772c92c",
+      "sha256": "c81797bd07b718886dc97c6aac69d58677f4aa0c2f743d9a1349bf3f2772c92c",
+      "content_unchanged": true,
+      "before_normalized_sha256": "a41accc25f0d1eb0dee91e178e0aebc79b3793c7f2edd5033700c4f257c6cdf3",
+      "normalized_sha256": "a41accc25f0d1eb0dee91e178e0aebc79b3793c7f2edd5033700c4f257c6cdf3"
+    },
+    {
+      "from": "vision/side_opencv/README.md",
+      "to": "archive/standalone/vision/side_opencv/README.md",
+      "before_sha256": "a850a317c9958970508f5b0d1c62287d253c107a66a7edf042780ab7fdf64051",
+      "sha256": "a850a317c9958970508f5b0d1c62287d253c107a66a7edf042780ab7fdf64051",
+      "content_unchanged": true,
+      "before_normalized_sha256": "a850a317c9958970508f5b0d1c62287d253c107a66a7edf042780ab7fdf64051",
+      "normalized_sha256": "a850a317c9958970508f5b0d1c62287d253c107a66a7edf042780ab7fdf64051"
+    },
+    {
+      "from": "vision/side_opencv/camera_config.ini",
+      "to": "archive/standalone/vision/side_opencv/camera_config.ini",
+      "before_sha256": "bc8fb4a46f727320adc788b097663ad3320cac8bbe90223692733627d99222bb",
+      "sha256": "bc8fb4a46f727320adc788b097663ad3320cac8bbe90223692733627d99222bb",
+      "content_unchanged": true,
+      "before_normalized_sha256": "1ff9f8290854ceba8e4c8c4c89319d90a3217b8942857ad910fd7a640b94bce8",
+      "normalized_sha256": "1ff9f8290854ceba8e4c8c4c89319d90a3217b8942857ad910fd7a640b94bce8"
+    },
+    {
+      "from": "vision/side_opencv/inspect_images.cpp",
+      "to": "archive/standalone/vision/side_opencv/inspect_images.cpp",
+      "before_sha256": "fbb90baf35150d05cbfc3d6dc6f8b7102e7b6f8a1f9e8b5843799baf76605d61",
+      "sha256": "fbb90baf35150d05cbfc3d6dc6f8b7102e7b6f8a1f9e8b5843799baf76605d61",
+      "content_unchanged": true,
+      "before_normalized_sha256": "7add31dc3c506e612538a05b1b90ca4a451c3937b0ecd0c3b1ab07cbf84d50e5",
+      "normalized_sha256": "7add31dc3c506e612538a05b1b90ca4a451c3937b0ecd0c3b1ab07cbf84d50e5"
+    },
+    {
+      "from": "vision/side_opencv/side_inspection/app.h",
+      "to": "archive/standalone/vision/side_opencv/side_inspection/app.h",
+      "before_sha256": "b50cf585f0b6747999950d4442eebeb150564bf6a13a2065d86d0e4f3fe8097d",
+      "sha256": "b50cf585f0b6747999950d4442eebeb150564bf6a13a2065d86d0e4f3fe8097d",
+      "content_unchanged": true,
+      "before_normalized_sha256": "98b84cbd0cb95b19ac52b5485007e558301c4b2b39e50f58e5a7963080b53206",
+      "normalized_sha256": "98b84cbd0cb95b19ac52b5485007e558301c4b2b39e50f58e5a7963080b53206"
+    },
+    {
+      "from": "vision/side_opencv/side_inspection/camera.cpp",
+      "to": "archive/standalone/vision/side_opencv/side_inspection/camera.cpp",
+      "before_sha256": "5ad463eaec91bc7538b2e15644dc3bded74dce5dbdd3d1e3a6d5f009982ab36c",
+      "sha256": "5ad463eaec91bc7538b2e15644dc3bded74dce5dbdd3d1e3a6d5f009982ab36c",
+      "content_unchanged": true,
+      "before_normalized_sha256": "a9a6542b2c18e56c639a11b2630bf26e359b74e376c22853a13eb4ff982beec6",
+      "normalized_sha256": "a9a6542b2c18e56c639a11b2630bf26e359b74e376c22853a13eb4ff982beec6"
+    },
+    {
+      "from": "vision/side_opencv/side_inspection/image_tools.cpp",
+      "to": "archive/standalone/vision/side_opencv/side_inspection/image_tools.cpp",
+      "before_sha256": "080adf5dd6ea3750e9f769fcf37cc1ccbb7962fb23f407c6ff733bc503ae66dc",
+      "sha256": "080adf5dd6ea3750e9f769fcf37cc1ccbb7962fb23f407c6ff733bc503ae66dc",
+      "content_unchanged": true,
+      "before_normalized_sha256": "1798a1e244e4e23f2d1ed96d620683db0d24674988fbacd73afa2d3f26005571",
+      "normalized_sha256": "1798a1e244e4e23f2d1ed96d620683db0d24674988fbacd73afa2d3f26005571"
+    },
+    {
+      "from": "vision/side_opencv/side_inspection/inspection.cpp",
+      "to": "archive/standalone/vision/side_opencv/side_inspection/inspection.cpp",
+      "before_sha256": "208e8090d9f45e91715f8d3b080e89d0f7ea65ceeb5ac0a8798d22e13c712627",
+      "sha256": "208e8090d9f45e91715f8d3b080e89d0f7ea65ceeb5ac0a8798d22e13c712627",
+      "content_unchanged": true,
+      "before_normalized_sha256": "c5ea071b21540b274b2e4c7a44397c53966bd8fe99209b8b20a31c9ddbb9d479",
+      "normalized_sha256": "c5ea071b21540b274b2e4c7a44397c53966bd8fe99209b8b20a31c9ddbb9d479"
+    },
+    {
+      "from": "vision/side_opencv/side_inspection/storage.cpp",
+      "to": "archive/standalone/vision/side_opencv/side_inspection/storage.cpp",
+      "before_sha256": "9b9d292768804a5d9a6936ad9330d45b0a727faf4d313e63adf14a6979e83f35",
+      "sha256": "9b9d292768804a5d9a6936ad9330d45b0a727faf4d313e63adf14a6979e83f35",
+      "content_unchanged": true,
+      "before_normalized_sha256": "6d05e2598534b71902a8499438041a5cc6fd007c87682be56a6e5bdf7e1e8d86",
+      "normalized_sha256": "6d05e2598534b71902a8499438041a5cc6fd007c87682be56a6e5bdf7e1e8d86"
+    },
+    {
+      "from": "vision/top_yolo/opencv_memory_api/README.md",
+      "to": "vision/runtime/README.md",
+      "before_sha256": "ada8c7486e0dc318230b51f5f866b5a4a0ab480e7ceeffe7ac2ba306bae3ec69",
+      "sha256": "ada8c7486e0dc318230b51f5f866b5a4a0ab480e7ceeffe7ac2ba306bae3ec69",
+      "content_unchanged": true,
+      "before_normalized_sha256": "ada8c7486e0dc318230b51f5f866b5a4a0ab480e7ceeffe7ac2ba306bae3ec69",
+      "normalized_sha256": "ada8c7486e0dc318230b51f5f866b5a4a0ab480e7ceeffe7ac2ba306bae3ec69"
+    },
+    {
+      "from": "vision/top_yolo/opencv_memory_api/automatic/camera_frames.cpp",
+      "to": "vision/runtime/automatic/camera_frames.cpp",
+      "before_sha256": "d6980080bccdfe1c9cf0fe576b05960b3c585111a2e5c44a0e04825e6dd33d4f",
+      "sha256": "d6980080bccdfe1c9cf0fe576b05960b3c585111a2e5c44a0e04825e6dd33d4f",
+      "content_unchanged": true,
+      "before_normalized_sha256": "cebaceaaec1aa74110f4b21c662e0a35d47ec8700ad6ff1a0723544c5333fc2a",
+      "normalized_sha256": "cebaceaaec1aa74110f4b21c662e0a35d47ec8700ad6ff1a0723544c5333fc2a"
+    },
+    {
+      "from": "vision/top_yolo/opencv_memory_api/automatic/camera_frames.h",
+      "to": "vision/runtime/automatic/camera_frames.h",
+      "before_sha256": "c85921eae55d584eb83930d3a7f9f10549f39f863380bf6dbafb691862142686",
+      "sha256": "c85921eae55d584eb83930d3a7f9f10549f39f863380bf6dbafb691862142686",
+      "content_unchanged": true,
+      "before_normalized_sha256": "6a5b995785ed79ecfcf3730f3cec512e6debab1282037dce01e0e1c77049ddda",
+      "normalized_sha256": "6a5b995785ed79ecfcf3730f3cec512e6debab1282037dce01e0e1c77049ddda"
+    },
+    {
+      "from": "vision/top_yolo/opencv_memory_api/automatic/http_result_client.cpp",
+      "to": "vision/runtime/automatic/http_result_client.cpp",
+      "before_sha256": "e61805c59974fad1885282d79fcf8d6e7e12a366c8708708042f3593d732417f",
+      "sha256": "e61805c59974fad1885282d79fcf8d6e7e12a366c8708708042f3593d732417f",
+      "content_unchanged": true,
+      "before_normalized_sha256": "3da8898270144dde635575405b143e6ebb27e32f2ebd22037bdebdf1344814b8",
+      "normalized_sha256": "3da8898270144dde635575405b143e6ebb27e32f2ebd22037bdebdf1344814b8",
+      "current_sha256": "8775bf7cab400ba2c6e1e1f541c8c3cac74e9bf1e705d2ba79cf695673d5a29a",
+      "current_normalized_sha256": "9c7c9c74503be3320bf465866d2975a78e2e1f3d17ab5ea7669b56feb07c9887",
+      "current_change_record": "docs/MAIN_RELEASE_20261024.md"
+    },
+    {
+      "from": "vision/top_yolo/opencv_memory_api/automatic/http_result_client.h",
+      "to": "vision/runtime/automatic/http_result_client.h",
+      "before_sha256": "5a09bb3755dd69ecc383e5cc4f888b7f3b5fd8c6b381a9a7e5b94f16e295306d",
+      "sha256": "5a09bb3755dd69ecc383e5cc4f888b7f3b5fd8c6b381a9a7e5b94f16e295306d",
+      "content_unchanged": true,
+      "before_normalized_sha256": "ac0fd86e5538470f4df4eb2795cddfd3d51082ac58ea2498c78a332cc9b480e8",
+      "normalized_sha256": "ac0fd86e5538470f4df4eb2795cddfd3d51082ac58ea2498c78a332cc9b480e8"
+    },
+    {
+      "from": "vision/top_yolo/opencv_memory_api/automatic/inspection_controller.h",
+      "to": "vision/runtime/automatic/inspection_controller.h",
+      "before_sha256": "8b847882a6038ff41a8a64de922efe4cb275b6f5799a561ac579f4e631e7472b",
+      "sha256": "8b847882a6038ff41a8a64de922efe4cb275b6f5799a561ac579f4e631e7472b",
+      "content_unchanged": true,
+      "before_normalized_sha256": "27bd19a355ef2afe6bc8ec06724334a464eced73ea79745b322c49b6026d870a",
+      "normalized_sha256": "27bd19a355ef2afe6bc8ec06724334a464eced73ea79745b322c49b6026d870a"
+    },
+    {
+      "from": "vision/top_yolo/opencv_memory_api/automatic/outbox.cpp",
+      "to": "vision/runtime/automatic/outbox.cpp",
+      "before_sha256": "d755938c425d5fa57aaa499a724ffb61c95521399c8c80bb115de0b2b6748dbb",
+      "sha256": "d755938c425d5fa57aaa499a724ffb61c95521399c8c80bb115de0b2b6748dbb",
+      "content_unchanged": true,
+      "before_normalized_sha256": "a6d076f3a8c73b20de1c88a1f02602de80740cd45c976c959ed448bd22b012d1",
+      "normalized_sha256": "a6d076f3a8c73b20de1c88a1f02602de80740cd45c976c959ed448bd22b012d1",
+      "current_sha256": "8ab87084d35212f05ebea98febce28aea33d27e56585bada170e149cafb5a643",
+      "current_normalized_sha256": "0195ff70bca84708ba37250de6e11f70e63045d27e2baedfb55a9f6a2a80dd6a",
+      "current_change_record": "docs/MAIN_RELEASE_20261024.md"
+    },
+    {
+      "from": "vision/top_yolo/opencv_memory_api/automatic/outbox.h",
+      "to": "vision/runtime/automatic/outbox.h",
+      "before_sha256": "0a53903ecd4199572f7dcdaef17d627e9c065ba5dbe76ec0199b3f2331031c4f",
+      "sha256": "0a53903ecd4199572f7dcdaef17d627e9c065ba5dbe76ec0199b3f2331031c4f",
+      "content_unchanged": true,
+      "before_normalized_sha256": "9f2c3409560b60355dfb27a088be9c7ca0734d5e267b19bb14c878ba76090284",
+      "normalized_sha256": "9f2c3409560b60355dfb27a088be9c7ca0734d5e267b19bb14c878ba76090284"
+    },
+    {
+      "from": "vision/top_yolo/opencv_memory_api/automatic/payload.cpp",
+      "to": "vision/runtime/automatic/payload.cpp",
+      "before_sha256": "e4c158245b3ff3d0cf0e2e214f9df93d8e3ae4c71d947efdd2a53d6452c890cf",
+      "sha256": "e4c158245b3ff3d0cf0e2e214f9df93d8e3ae4c71d947efdd2a53d6452c890cf",
+      "content_unchanged": true,
+      "before_normalized_sha256": "12dc3a375878827f3b7f678587864cca2aaac91de5b362a292bf67ee345351a9",
+      "normalized_sha256": "12dc3a375878827f3b7f678587864cca2aaac91de5b362a292bf67ee345351a9"
+    },
+    {
+      "from": "vision/top_yolo/opencv_memory_api/automatic/payload.h",
+      "to": "vision/runtime/automatic/payload.h",
+      "before_sha256": "c11f406cc3e262a2a5bea0b92684bf063da13db0616c1259c6ad631b5a3a45a5",
+      "sha256": "c11f406cc3e262a2a5bea0b92684bf063da13db0616c1259c6ad631b5a3a45a5",
+      "content_unchanged": true,
+      "before_normalized_sha256": "5952a9a6dde5dec7d55dd7463fa44d438411c4545080ef792eaa5effbfbd3ee4",
+      "normalized_sha256": "5952a9a6dde5dec7d55dd7463fa44d438411c4545080ef792eaa5effbfbd3ee4"
+    },
+    {
+      "from": "vision/top_yolo/opencv_memory_api/automatic/submission.cpp",
+      "to": "vision/runtime/automatic/submission.cpp",
+      "before_sha256": "7afc81e54ea577382d991c225fdad0f7e14ed69a7f6727cbb65c8c891de3d813",
+      "sha256": "7afc81e54ea577382d991c225fdad0f7e14ed69a7f6727cbb65c8c891de3d813",
+      "content_unchanged": true,
+      "before_normalized_sha256": "4af5ee7e76a7acf1719f40813f2c55dcc8c9a90dd04a6677a880a6546471458f",
+      "normalized_sha256": "4af5ee7e76a7acf1719f40813f2c55dcc8c9a90dd04a6677a880a6546471458f"
+    },
+    {
+      "from": "vision/top_yolo/opencv_memory_api/automatic/submission.h",
+      "to": "vision/runtime/automatic/submission.h",
+      "before_sha256": "914eae5bf0e66ad2afbae499c8633a44daa073d2df5fc44db96cb6efcacff5ac",
+      "sha256": "914eae5bf0e66ad2afbae499c8633a44daa073d2df5fc44db96cb6efcacff5ac",
+      "content_unchanged": true,
+      "before_normalized_sha256": "29a1d99bcbbf8da0c754497d5e92845a65f62899924a28332cc6d3d0bf5a451c",
+      "normalized_sha256": "29a1d99bcbbf8da0c754497d5e92845a65f62899924a28332cc6d3d0bf5a451c"
+    },
+    {
+      "from": "vision/top_yolo/opencv_memory_api/automatic/yolo_top_inspector.cpp",
+      "to": "vision/runtime/automatic/yolo_top_inspector.cpp",
+      "before_sha256": "b6da96a94525a7f707bdb95574ce11e6839842b4deabc965ccbdfaaa18d80ca8",
+      "sha256": "b6da96a94525a7f707bdb95574ce11e6839842b4deabc965ccbdfaaa18d80ca8",
+      "content_unchanged": true,
+      "before_normalized_sha256": "a523911d94d00b92ba5d6c3ea491257787a9ef8fa3e38fbd3ed2f170c076f7d7",
+      "normalized_sha256": "a523911d94d00b92ba5d6c3ea491257787a9ef8fa3e38fbd3ed2f170c076f7d7"
+    },
+    {
+      "from": "vision/top_yolo/opencv_memory_api/automatic/yolo_top_inspector.h",
+      "to": "vision/runtime/automatic/yolo_top_inspector.h",
+      "before_sha256": "fc0c440db12398f069e27060e2432d2b0f38db7905ba7e49cc20316f2d492c39",
+      "sha256": "fc0c440db12398f069e27060e2432d2b0f38db7905ba7e49cc20316f2d492c39",
+      "content_unchanged": true,
+      "before_normalized_sha256": "c7a60d6507a83228f95105fab0b31582cfd05f342abdd23360072705c461489c",
+      "normalized_sha256": "c7a60d6507a83228f95105fab0b31582cfd05f342abdd23360072705c461489c"
+    },
+    {
+      "from": "vision/top_yolo/opencv_memory_api/camera_capture/top_capture.h",
+      "to": "vision/runtime/camera_capture/top_capture.h",
+      "before_sha256": "fc4800d0853f4d4b4cd3bb1797657c086e2fdb06c1c5a6c7c98607aac809740c",
+      "sha256": "fc4800d0853f4d4b4cd3bb1797657c086e2fdb06c1c5a6c7c98607aac809740c",
+      "content_unchanged": true,
+      "before_normalized_sha256": "3f8a86fd267869c978adb41474c2d88e839909af963fd626d37741998a35c780",
+      "normalized_sha256": "3f8a86fd267869c978adb41474c2d88e839909af963fd626d37741998a35c780"
+    },
+    {
+      "from": "vision/top_yolo/opencv_memory_api/camera_capture/top_inspection_result.h",
+      "to": "vision/runtime/camera_capture/top_inspection_result.h",
+      "before_sha256": "5f372c1cfb40911a4e8062d81324c8260ea3b9550a8016936903bbfb9b2530a5",
+      "sha256": "5f372c1cfb40911a4e8062d81324c8260ea3b9550a8016936903bbfb9b2530a5",
+      "content_unchanged": true,
+      "before_normalized_sha256": "85da0b01edcf504149e1f12b0de325cc5e4410de18c6d30c8d8878649dea4d70",
+      "normalized_sha256": "85da0b01edcf504149e1f12b0de325cc5e4410de18c6d30c8d8878649dea4d70"
+    },
+    {
+      "from": "vision/top_yolo/opencv_memory_api/side_inspection/app.h",
+      "to": "vision/runtime/side_inspection/app.h",
+      "before_sha256": "b50cf585f0b6747999950d4442eebeb150564bf6a13a2065d86d0e4f3fe8097d",
+      "sha256": "b50cf585f0b6747999950d4442eebeb150564bf6a13a2065d86d0e4f3fe8097d",
+      "content_unchanged": true,
+      "before_normalized_sha256": "98b84cbd0cb95b19ac52b5485007e558301c4b2b39e50f58e5a7963080b53206",
+      "normalized_sha256": "98b84cbd0cb95b19ac52b5485007e558301c4b2b39e50f58e5a7963080b53206"
+    },
+    {
+      "from": "vision/top_yolo/opencv_memory_api/side_inspection/image_tools.cpp",
+      "to": "vision/runtime/side_inspection/image_tools.cpp",
+      "before_sha256": "080adf5dd6ea3750e9f769fcf37cc1ccbb7962fb23f407c6ff733bc503ae66dc",
+      "sha256": "080adf5dd6ea3750e9f769fcf37cc1ccbb7962fb23f407c6ff733bc503ae66dc",
+      "content_unchanged": true,
+      "before_normalized_sha256": "1798a1e244e4e23f2d1ed96d620683db0d24674988fbacd73afa2d3f26005571",
+      "normalized_sha256": "1798a1e244e4e23f2d1ed96d620683db0d24674988fbacd73afa2d3f26005571"
+    },
+    {
+      "from": "vision/top_yolo/opencv_memory_api/side_inspection/inspection.cpp",
+      "to": "vision/runtime/side_inspection/inspection.cpp",
+      "before_sha256": "208e8090d9f45e91715f8d3b080e89d0f7ea65ceeb5ac0a8798d22e13c712627",
+      "sha256": "208e8090d9f45e91715f8d3b080e89d0f7ea65ceeb5ac0a8798d22e13c712627",
+      "content_unchanged": true,
+      "before_normalized_sha256": "c5ea071b21540b274b2e4c7a44397c53966bd8fe99209b8b20a31c9ddbb9d479",
+      "normalized_sha256": "c5ea071b21540b274b2e4c7a44397c53966bd8fe99209b8b20a31c9ddbb9d479"
+    },
+    {
+      "from": "vision/top_yolo/opencv_memory_api/side_inspection/storage.cpp",
+      "to": "vision/runtime/side_inspection/storage.cpp",
+      "before_sha256": "9b9d292768804a5d9a6936ad9330d45b0a727faf4d313e63adf14a6979e83f35",
+      "sha256": "9b9d292768804a5d9a6936ad9330d45b0a727faf4d313e63adf14a6979e83f35",
+      "content_unchanged": true,
+      "before_normalized_sha256": "6d05e2598534b71902a8499438041a5cc6fd007c87682be56a6e5bdf7e1e8d86",
+      "normalized_sha256": "6d05e2598534b71902a8499438041a5cc6fd007c87682be56a6e5bdf7e1e8d86"
+    }
+  ],
+  "line_endings": "Raw hashes record byte-identical moves on this PC; normalized SHA256 permits Git CRLF/LF checkout conversion only.",
+  "current_revision": "2026-10-24 main release; original relocation hashes retained"
+}

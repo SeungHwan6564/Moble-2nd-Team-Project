@@ -1,0 +1,11 @@
+﻿<Project>
+  <PropertyGroup Condition="'$(MSBuildProjectName)' == 'Manufacturing.Server'">
+    <!-- 서버 산출물은 서버 폴더 안에서만 관리한다. -->
+    <BaseOutputPath>$(MSBuildThisFileDirectory)build\bin\</BaseOutputPath>
+    <BaseIntermediateOutputPath>$(MSBuildThisFileDirectory)build\obj\</BaseIntermediateOutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(MSBuildProjectName)' != 'Manufacturing.Server'">
+    <BaseOutputPath>$(MSBuildThisFileDirectory)build\tests\$(MSBuildProjectName)\bin\</BaseOutputPath>
+    <BaseIntermediateOutputPath>$(MSBuildThisFileDirectory)build\tests\$(MSBuildProjectName)\obj\</BaseIntermediateOutputPath>
+  </PropertyGroup>
+</Project>

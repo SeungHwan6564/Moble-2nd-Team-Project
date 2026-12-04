@@ -1,0 +1,102 @@
+{
+  "at": "2026-10-23T03:36:13.036787+09:00",
+  "authorization": "User approved MFC+Mega manual commands and device-free validation, no upload/COM/actuation",
+  "deployment_20261023": {
+    "authorization": "User subsequently instructed preserving previous firmware and applying manual firmware; explicitly selected AUX 9500ms and kept external power connected",
+    "backup_relative": "../mega-firmware-backup-20261023-044251",
+    "final_upload_sha256": "c46bb35eadcef95c0517e40c4e9abe5967e1073b4b38c67f3ffade55210cd009",
+    "verified_device_response": "v0.4 MANUAL_V1; MANUAL_STATUS V=1; AUX_RUN_MS=9500; IDLE/BENCH; motor outputs zero",
+    "actuator_commands_sent": false,
+    "additional_copy_change": "compile.ps1 source-tree dependency guard only"
+  },
+  "source_relative": "../conveyor-label-side-fix-20261022",
+  "candidate": "arduino/manual_v03_20261023",
+  "source_files": [
+    {
+      "path": "arduino/bench/main_sorting_test/main_sorting_test.ino",
+      "sha256": "26eb24220579f84cfbba1ed3c5106067f3ce6104626b73b7a2727e0d68d018b0"
+    },
+    {
+      "path": "arduino/integration/main_aux_sorting/compile.ps1",
+      "sha256": "5ab71dd00b2029553d4d003a55c07f7d39f9e2a067dc79f81a00cfac2fa8abd6"
+    },
+    {
+      "path": "arduino/integration/main_aux_sorting/main_aux_sorting.ino",
+      "sha256": "4db577353339e4c47d6490d1a8b3a6e2a01b12c3f0fec856ed9a50d4eca68953"
+    },
+    {
+      "path": "arduino/integration/main_aux_sorting/MainAuxController.cpp",
+      "sha256": "2252760ab9391c3af1b5df622122f6d8b9d985b42e7aa5f20d2c2ec6ad41e055"
+    },
+    {
+      "path": "arduino/integration/main_aux_sorting/MainAuxController.h",
+      "sha256": "bb517629802a5841e00809b64459edd20261951cab9ee1c2fc960f161af860fd"
+    },
+    {
+      "path": "arduino/integration/main_aux_sorting/Settings.h",
+      "sha256": "b20a398fc9effb6d847ae6c84af8fdfe3085ed6433070b187306d4641417a418"
+    },
+    {
+      "path": "sorting/bench/aux_sensorless_main_bridge_D11/aux_sensorless_main_bridge_D11.ino",
+      "sha256": "73d6233b09202a3db1796334550d33ada1e28e0c1d17467df370ff291b663fe7"
+    },
+    {
+      "path": "sorting/bench/aux_sensorless_main_bridge_D11/AuxConveyor.h",
+      "sha256": "6390a6b5859bb03fca48fa7ea1e6934a162c357f45d6aa91ade1b030dba9bd36"
+    },
+    {
+      "path": "tests/bench/main_sorting/stubs/Arduino.h",
+      "sha256": "f87494941f6058e14d10fc39d82538bf7443ca5619b1163fbed4919b11ed8399"
+    },
+    {
+      "path": "tests/bench/main_sorting/stubs/avr/pgmspace.h",
+      "sha256": "c4393d01945a4374673e04993db2ddc76b4fd27f345904d795a7f353fb993ebb"
+    },
+    {
+      "path": "tests/bench/main_sorting/stubs/Servo.h",
+      "sha256": "8e08f3a5158b44cf4a2b2c664c15c54436c4e50e494914e6624307db1e3a340a"
+    },
+    {
+      "path": "tests/bench/main_sorting/test.cpp",
+      "sha256": "8c5503136c5b8ce5acd2413123a6ba0e1b803319565694b5bdacf6d2d7ae2b90"
+    },
+    {
+      "path": "tests/final_handoff/label_side.cpp",
+      "sha256": "54d37660d4c7657080acf83b1700398a1cd0c1b6ea5aa668908f469704aa4321"
+    },
+    {
+      "path": "tests/final_handoff/README.md",
+      "sha256": "c68f0a67da73b870d0d81ed51f1cd090aed66be42f15871d45c404058d312c08"
+    },
+    {
+      "path": "tests/final_handoff/run_checks.cmd",
+      "sha256": "e900186f03e314f838ad92b1e7ec442d56dc082c5bd4b998e7ee6ab6ab6a617a"
+    },
+    {
+      "path": "tests/final_handoff/smoke.cpp",
+      "sha256": "bb823e6fb7be4bf0f639cf70256cfa1c82fc37a721c6cf34bfdc7a3bac2b8709"
+    },
+    {
+      "path": "tests/integration/main_aux_sorting/repro_sensor_servo_guard.cpp",
+      "sha256": "836a421241be6b9aa77a12a4cc0d2aec8ab55f6f0702eddf2de42cf5bc1ca269"
+    },
+    {
+      "path": "tests/integration/main_aux_sorting/test.cpp",
+      "sha256": "a82b0d69ceef556294d1bb924662a873a5a53ef48a85d17a8dd6913c53513197"
+    },
+    {
+      "path": "tests/integration/main_aux_sorting/test_s1_beam_guard.cpp",
+      "sha256": "6d5ce58ae8cb2f55706c5b327200f04bf616f3f656fe7339e0224bb72e99b259"
+    }
+  ],
+  "approved_existing_changes": [
+    {
+      "path": "mfc/ManufacturingHMI/Communication/CSerialManager.cpp",
+      "before_sha256": "b397af7375aba1bf3e1941b5a55cf33cfdcc495efb8971edb41db0de27c4be9f"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Communication/CSerialManager.h",
+      "before_sha256": "837be610731284a99ac68b1b4ab7632dffbf1effbf71fea1b2d4cd59a2d20885"
+    }
+  ]
+}

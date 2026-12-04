@@ -1,0 +1,14 @@
+path: C:/Users/moble/windows_v1.8.1/dataset
+
+train: images/train
+val: images/val
+test: images/test
+
+nc: 4
+
+names:
+  0: mcp_normal
+  1: mcp_missing
+  2: camera_normal
+  3: camera_lens_missing
+  

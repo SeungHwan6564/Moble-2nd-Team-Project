@@ -1,0 +1,37 @@
+@server = http://127.0.0.1:5000
+
+### 실제 DB 최신 제품 — DB 미설정이면 503, 빈 DB면 404
+GET {{server}}/api/v1/mfc/inspections/latest
+
+### 실제 검출 최근50회차 — 날짜 제한 없음, 회차 내림차순, 빈 목록은200·items=[]
+GET {{server}}/api/v1/mfc/inspections/recent?limit=50
+
+### limit 생략은50, 허용 범위1~50
+GET {{server}}/api/v1/mfc/inspections/recent
+
+### 입력 오류400 INVALID_RECENT_FILTER
+GET {{server}}/api/v1/mfc/inspections/recent?limit=51
+
+### 실제 DB의 회차 ID로 조회
+GET {{server}}/api/v1/mfc/inspections/1
+
+### 이미지 URL은 위 응답의 image_url을 사용
+GET {{server}}/api/v1/mfc/images/1
+
+### 화면 시험 — 실행_MFC연결시험.cmd로 실행할 때만 활성화
+GET {{server}}/api/v1/mfc/demo/inspections/defect
+
+### 정상 / 보류 / 검사 중 / 오류 / 카메라 모듈
+GET {{server}}/api/v1/mfc/demo/inspections/pass
+
+### 보류
+GET {{server}}/api/v1/mfc/demo/inspections/hold
+
+### 검사 중
+GET {{server}}/api/v1/mfc/demo/inspections/pending
+
+### 오류
+GET {{server}}/api/v1/mfc/demo/inspections/error
+
+### 카메라 모듈
+GET {{server}}/api/v1/mfc/demo/inspections/module

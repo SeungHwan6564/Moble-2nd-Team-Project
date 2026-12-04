@@ -1,0 +1,144 @@
+{
+  "decision_date": "2026-10-23",
+  "completion_date": "2026-10-24",
+  "capture_profile": "TOP/LEFT/RIGHT:1600x1200,MJPEG,30fps requested",
+  "transmission": "one4:3 PNG per required channel",
+  "server_api_changed": true,
+  "physical_camera_tested": false,
+  "files": [
+    {
+      "path": "vision/runtime/automatic/camera_modes.h",
+      "change": "added",
+      "original_sha256": null,
+      "sha256": "19D09E2FF0E735A386A671126809E4D0ED6160F8832E6515D93E4D1E43C8928D"
+    },
+    {
+      "path": "vision/runtime/automatic/camera_modes.cpp",
+      "change": "added",
+      "original_sha256": null,
+      "sha256": "64EA47C3492E9D7A0920DCA9B36CD61D5197D14DB4542F45D1246EF28E74BCC1"
+    },
+    {
+      "path": "vision/runtime/automatic/camera_frames.cpp",
+      "change": "modified",
+      "original_sha256": "CEBACEAAEC1AA74110F4B21C662E0A35D47EC8700AD6FF1A0723544C5333FC2A",
+      "sha256": "CEFD9C3AB6BF13F783D40440A1D6913BB696703A3B9DACDFE4C6007BD199B4E2"
+    },
+    {
+      "path": "vision/runtime/automatic/transfer_images.h",
+      "change": "added",
+      "original_sha256": null,
+      "sha256": "658EA32F773F4F69088FB00F87DAE5D159B44F078A5A09F8EFCF659B24EFDD4A"
+    },
+    {
+      "path": "vision/runtime/automatic/transfer_images.cpp",
+      "change": "added",
+      "original_sha256": null,
+      "sha256": "1F3EAFDF0D7893CE6C2AC305A4EB49A110F9B1B5C7A458B015F8C4DF511A778C"
+    },
+    {
+      "path": "vision/runtime/automatic/submission.cpp",
+      "change": "modified",
+      "original_sha256": "4AF5EE7E76A7ACF1719F40813F2C55DCC8C9A90DD04A6677A880A6546471458F",
+      "sha256": "03A310ECFF934A6240BA440E501285D9857F0B58E419ECCFF2EE30E31683C6E3"
+    },
+    {
+      "path": "vision/runtime/automatic/yolo_top_inspector.cpp",
+      "change": "modified",
+      "original_sha256": "A523911D94D00B92BA5D6C3EA491257787A9EF8FA3E38FBD3ED2F170C076F7D7",
+      "sha256": "A1F22BB4C5BCDC48B9D9333E11DA9C3469814219473EE10E07710101DF8CA799"
+    },
+    {
+      "path": "vision/runtime/automatic/outbox.cpp",
+      "change": "modified",
+      "original_sha256": "A6D076F3A8C73B20DE1C88A1F02602DE80740CD45C976C959ED448BD22B012D1",
+      "sha256": "0195FF70BCA84708BA37250DE6E11F70E63045D27E2BAEDFB55A9F6A2A80DD6A"
+    },
+    {
+      "path": "vision/runtime/camera_capture/top_inspection_result.h",
+      "change": "modified",
+      "original_sha256": "85DA0B01EDCF504149E1F12B0DE325CC5E4410DE18C6D30C8D8878649DEA4D70",
+      "sha256": "6376FB5F1D4E793905CF76E492ACE125FF945B8B61F2AC09F437F8240D376F59"
+    },
+    {
+      "path": "vision/runtime/side_inspection/app.h",
+      "change": "modified",
+      "original_sha256": "98B84CBD0CB95B19AC52B5485007E558301C4B2B39E50F58E5A7963080B53206",
+      "sha256": "D711926308202A05331522754D92D62308125795351AAAA54FA62E9A9190FEA9"
+    },
+    {
+      "path": "integration/pc/src/IntegrationPipeline.cpp",
+      "change": "modified",
+      "original_sha256": "447DBAEC425C620B21F1950AD4E228605E3773F0DD3729A4AF8062025D992BA5",
+      "sha256": "6204409099412E774F79A80B5FBB182BD43FE8C538E56E2489FD23E3685D0C0D"
+    },
+    {
+      "path": "integration/pc/CMakeLists.txt",
+      "change": "modified",
+      "original_sha256": "B4F6295F54F454F4E22D26468AD7F21DC907F05C5F52B0C7A1EB6090833AC2C4",
+      "sha256": "22E5FD2EA68C62B74B8FD284AC056A82ABCBB17CE224F72112E64BCF241CB411"
+    },
+    {
+      "path": "integration/pc/tests/transfer_image_checks.cpp",
+      "change": "added",
+      "original_sha256": null,
+      "sha256": "7752151465DB17F204FD2DD3D04D9C70178A06434628D109208BEF03281731EC"
+    },
+    {
+      "path": "integration/pc/tests/outbox_move_checks.cpp",
+      "change": "added",
+      "original_sha256": null,
+      "sha256": "587B3F09B7DD71B782D0312FE10FBB44D6C63F8D6C594FB78D3420E557CE12F3"
+    },
+    {
+      "path": "integration/pc/tests/pipeline_checks.cpp",
+      "change": "modified",
+      "original_sha256": "77C30E1CCF108744E35CF6AC343AE267A75FD961FE4DF98310F872CEBE3E555C",
+      "sha256": "424F417D654011F64E07314E243CE41346C3829F4E4AD4A18F377B3E09615B91"
+    },
+    {
+      "path": "integration/pc/tests/run_server_handoff_checks.py",
+      "change": "added",
+      "original_sha256": null,
+      "sha256": "7B2A3D13B2F3C7DB28531DFF761A1BCCC288C6BE285AC0A078BB38610F7A0DA4"
+    },
+    {
+      "path": "integration/pc/tools/camera_resolution_report.cpp",
+      "change": "added",
+      "original_sha256": null,
+      "sha256": "ACA5665CA5FBA1360A81E19AA137B1081D50F7F6FCE335B99C245D3859805066"
+    },
+    {
+      "path": "integration/pc/tools/camera_side_check.cpp",
+      "change": "modified",
+      "original_sha256": "057B40236E6C104FA52AAAC4E3B3B7BBEDF4A064D3B88162EB4B6A49ADB0F64E",
+      "sha256": "057B40236E6C104FA52AAAC4E3B3B7BBEDF4A064D3B88162EB4B6A49ADB0F64E"
+    },
+    {
+      "path": "integration/pc/tests/server_handoff_checks.cpp",
+      "change": "added",
+      "original_sha256": null,
+      "sha256": "07F843C2E00CAA08867D69C2CB15ADD157DE0DD43C1B76B110A62CA752742B77"
+    }
+  ],
+  "checks": {
+    "transfer_images": 74,
+    "windows_outbox_move": 14,
+    "actual_server": 31,
+    "pc_pipeline_with_server": 48,
+    "mfc_pipeline_with_server": 123,
+    "counts_overlap": true,
+    "builds": [
+      "Release x64",
+      "Debug x64"
+    ]
+  },
+  "latest_evidence": "build/server-handoff/7c85d3c8d73a4fd594012a1956c12347/result.json",
+  "published_branch": "feature/opencv",
+  "line_endings": "Published UTF-8 LF; hashes below describe published bytes",
+  "integration_scope": "existing feature/opencv image pipeline combined with latest main and changes 3/4",
+  "base_feature_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+  "base_main_commit": "2610adc47daebb3d1d3cf3877c6dc1675e65d40e",
+  "server_change_reason": "UNKNOWN HOLD support; image channel count/PNG contract unchanged",
+  "original_image_implementation_published": true
+}

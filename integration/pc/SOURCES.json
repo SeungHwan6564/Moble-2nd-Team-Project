@@ -1,0 +1,167 @@
+{
+  "mfc_base": "417589f7b254270bb2117ef6d9cea2781b1c05c0",
+  "pc_integration": "preserved local integration-vision-api, no server/MCU import",
+  "top_model_sha256": "df02da395c9999cc0e1a981318ed96474059c93885712da283b8c6b9336f62a0",
+  "runtime_files": [
+    {
+      "file": "vision/runtime/automatic/yolo_top_inspector.cpp",
+      "sha256": "b6da96a94525a7f707bdb95574ce11e6839842b4deabc965ccbdfaaa18d80ca8",
+      "source": "feature/yolo 46fd5950256342554a413726f8d44ff1d4965cd7",
+      "approved_local_adjustment": true,
+      "original_source_path": "vision/top_yolo/opencv_memory_api/automatic/yolo_top_inspector.cpp",
+      "original_source_sha256": "a523911d94d00b92ba5d6c3ea491257787a9ef8fa3e38fbd3ed2f170c076f7d7"
+    },
+    {
+      "file": "vision/runtime/automatic/yolo_top_inspector.h",
+      "sha256": "fc0c440db12398f069e27060e2432d2b0f38db7905ba7e49cc20316f2d492c39",
+      "source": "feature/yolo 46fd5950256342554a413726f8d44ff1d4965cd7",
+      "approved_local_adjustment": false,
+      "original_source_path": "vision/top_yolo/opencv_memory_api/automatic/yolo_top_inspector.h",
+      "original_source_sha256": "c7a60d6507a83228f95105fab0b31582cfd05f342abdd23360072705c461489c"
+    },
+    {
+      "file": "vision/runtime/automatic/payload.cpp",
+      "sha256": "e4c158245b3ff3d0cf0e2e214f9df93d8e3ae4c71d947efdd2a53d6452c890cf",
+      "source": "feature/yolo 46fd5950256342554a413726f8d44ff1d4965cd7",
+      "approved_local_adjustment": false,
+      "original_source_path": "vision/top_yolo/opencv_memory_api/automatic/payload.cpp",
+      "original_source_sha256": "12dc3a375878827f3b7f678587864cca2aaac91de5b362a292bf67ee345351a9"
+    },
+    {
+      "file": "vision/runtime/automatic/payload.h",
+      "sha256": "c11f406cc3e262a2a5bea0b92684bf063da13db0616c1259c6ad631b5a3a45a5",
+      "source": "feature/yolo 46fd5950256342554a413726f8d44ff1d4965cd7",
+      "approved_local_adjustment": false,
+      "original_source_path": "vision/top_yolo/opencv_memory_api/automatic/payload.h",
+      "original_source_sha256": "5952a9a6dde5dec7d55dd7463fa44d438411c4545080ef792eaa5effbfbd3ee4"
+    },
+    {
+      "file": "vision/runtime/automatic/submission.cpp",
+      "sha256": "7afc81e54ea577382d991c225fdad0f7e14ed69a7f6727cbb65c8c891de3d813",
+      "source": "feature/yolo 46fd5950256342554a413726f8d44ff1d4965cd7",
+      "approved_local_adjustment": false,
+      "original_source_path": "vision/top_yolo/opencv_memory_api/automatic/submission.cpp",
+      "original_source_sha256": "4af5ee7e76a7acf1719f40813f2c55dcc8c9a90dd04a6677a880a6546471458f"
+    },
+    {
+      "file": "vision/runtime/automatic/submission.h",
+      "sha256": "914eae5bf0e66ad2afbae499c8633a44daa073d2df5fc44db96cb6efcacff5ac",
+      "source": "feature/yolo 46fd5950256342554a413726f8d44ff1d4965cd7",
+      "approved_local_adjustment": false,
+      "original_source_path": "vision/top_yolo/opencv_memory_api/automatic/submission.h",
+      "original_source_sha256": "29a1d99bcbbf8da0c754497d5e92845a65f62899924a28332cc6d3d0bf5a451c"
+    },
+    {
+      "file": "vision/runtime/automatic/http_result_client.cpp",
+      "sha256": "e61805c59974fad1885282d79fcf8d6e7e12a366c8708708042f3593d732417f",
+      "source": "feature/yolo 46fd5950256342554a413726f8d44ff1d4965cd7",
+      "approved_local_adjustment": false,
+      "original_source_path": "vision/top_yolo/opencv_memory_api/automatic/http_result_client.cpp",
+      "original_source_sha256": "3da8898270144dde635575405b143e6ebb27e32f2ebd22037bdebdf1344814b8"
+    },
+    {
+      "file": "vision/runtime/automatic/http_result_client.h",
+      "sha256": "5a09bb3755dd69ecc383e5cc4f888b7f3b5fd8c6b381a9a7e5b94f16e295306d",
+      "source": "feature/yolo 46fd5950256342554a413726f8d44ff1d4965cd7",
+      "approved_local_adjustment": false,
+      "original_source_path": "vision/top_yolo/opencv_memory_api/automatic/http_result_client.h",
+      "original_source_sha256": "ac0fd86e5538470f4df4eb2795cddfd3d51082ac58ea2498c78a332cc9b480e8"
+    },
+    {
+      "file": "vision/runtime/automatic/outbox.cpp",
+      "sha256": "d755938c425d5fa57aaa499a724ffb61c95521399c8c80bb115de0b2b6748dbb",
+      "source": "feature/yolo 46fd5950256342554a413726f8d44ff1d4965cd7",
+      "approved_local_adjustment": false,
+      "original_source_path": "vision/top_yolo/opencv_memory_api/automatic/outbox.cpp",
+      "original_source_sha256": "a6d076f3a8c73b20de1c88a1f02602de80740cd45c976c959ed448bd22b012d1"
+    },
+    {
+      "file": "vision/runtime/automatic/outbox.h",
+      "sha256": "0a53903ecd4199572f7dcdaef17d627e9c065ba5dbe76ec0199b3f2331031c4f",
+      "source": "feature/yolo 46fd5950256342554a413726f8d44ff1d4965cd7",
+      "approved_local_adjustment": false,
+      "original_source_path": "vision/top_yolo/opencv_memory_api/automatic/outbox.h",
+      "original_source_sha256": "9f2c3409560b60355dfb27a088be9c7ca0734d5e267b19bb14c878ba76090284"
+    },
+    {
+      "file": "vision/runtime/automatic/camera_frames.cpp",
+      "sha256": "d6980080bccdfe1c9cf0fe576b05960b3c585111a2e5c44a0e04825e6dd33d4f",
+      "source": "feature/yolo 46fd5950256342554a413726f8d44ff1d4965cd7",
+      "approved_local_adjustment": false,
+      "original_source_path": "vision/top_yolo/opencv_memory_api/automatic/camera_frames.cpp",
+      "original_source_sha256": "2f6ec8de622af46af9c391ad67e9524900ac1bb60a45a277c584135bf05ae7a1"
+    },
+    {
+      "file": "vision/runtime/automatic/camera_frames.h",
+      "sha256": "c85921eae55d584eb83930d3a7f9f10549f39f863380bf6dbafb691862142686",
+      "source": "feature/yolo 46fd5950256342554a413726f8d44ff1d4965cd7",
+      "approved_local_adjustment": false,
+      "original_source_path": "vision/top_yolo/opencv_memory_api/automatic/camera_frames.h",
+      "original_source_sha256": "88c144d85ec6094dd2e20a2d516c7761986af8070fd3f12b9786caa325be1074"
+    },
+    {
+      "file": "vision/runtime/automatic/inspection_controller.h",
+      "sha256": "8b847882a6038ff41a8a64de922efe4cb275b6f5799a561ac579f4e631e7472b",
+      "source": "feature/yolo 46fd5950256342554a413726f8d44ff1d4965cd7",
+      "approved_local_adjustment": false,
+      "original_source_path": "vision/top_yolo/opencv_memory_api/automatic/inspection_controller.h",
+      "original_source_sha256": "27bd19a355ef2afe6bc8ec06724334a464eced73ea79745b322c49b6026d870a"
+    },
+    {
+      "file": "vision/runtime/camera_capture/top_capture.h",
+      "sha256": "fc4800d0853f4d4b4cd3bb1797657c086e2fdb06c1c5a6c7c98607aac809740c",
+      "source": "feature/yolo 46fd5950256342554a413726f8d44ff1d4965cd7",
+      "approved_local_adjustment": false,
+      "original_source_path": "vision/top_yolo/opencv_memory_api/camera_capture/top_capture.h",
+      "original_source_sha256": "3f8a86fd267869c978adb41474c2d88e839909af963fd626d37741998a35c780"
+    },
+    {
+      "file": "vision/runtime/camera_capture/top_inspection_result.h",
+      "sha256": "5f372c1cfb40911a4e8062d81324c8260ea3b9550a8016936903bbfb9b2530a5",
+      "source": "feature/yolo 46fd5950256342554a413726f8d44ff1d4965cd7",
+      "approved_local_adjustment": false,
+      "original_source_path": "vision/top_yolo/opencv_memory_api/camera_capture/top_inspection_result.h",
+      "original_source_sha256": "85da0b01edcf504149e1f12b0de325cc5e4410de18c6d30c8d8878649dea4d70"
+    },
+    {
+      "file": "vision/runtime/side_inspection/app.h",
+      "sha256": "b50cf585f0b6747999950d4442eebeb150564bf6a13a2065d86d0e4f3fe8097d",
+      "source": "feature/yolo 46fd5950256342554a413726f8d44ff1d4965cd7",
+      "approved_local_adjustment": false,
+      "original_source_path": "vision/top_yolo/opencv_memory_api/side_inspection/app.h",
+      "original_source_sha256": "98b84cbd0cb95b19ac52b5485007e558301c4b2b39e50f58e5a7963080b53206"
+    },
+    {
+      "file": "vision/runtime/side_inspection/inspection.cpp",
+      "sha256": "208e8090d9f45e91715f8d3b080e89d0f7ea65ceeb5ac0a8798d22e13c712627",
+      "source": "feature/yolo 46fd5950256342554a413726f8d44ff1d4965cd7",
+      "approved_local_adjustment": false,
+      "original_source_path": "vision/top_yolo/opencv_memory_api/side_inspection/inspection.cpp",
+      "original_source_sha256": "c5ea071b21540b274b2e4c7a44397c53966bd8fe99209b8b20a31c9ddbb9d479"
+    },
+    {
+      "file": "vision/runtime/side_inspection/image_tools.cpp",
+      "sha256": "080adf5dd6ea3750e9f769fcf37cc1ccbb7962fb23f407c6ff733bc503ae66dc",
+      "source": "feature/yolo 46fd5950256342554a413726f8d44ff1d4965cd7",
+      "approved_local_adjustment": false,
+      "original_source_path": "vision/top_yolo/opencv_memory_api/side_inspection/image_tools.cpp",
+      "original_source_sha256": "1798a1e244e4e23f2d1ed96d620683db0d24674988fbacd73afa2d3f26005571"
+    },
+    {
+      "file": "vision/runtime/side_inspection/storage.cpp",
+      "sha256": "9b9d292768804a5d9a6936ad9330d45b0a727faf4d313e63adf14a6979e83f35",
+      "source": "feature/yolo 46fd5950256342554a413726f8d44ff1d4965cd7",
+      "approved_local_adjustment": false,
+      "original_source_path": "vision/top_yolo/opencv_memory_api/side_inspection/storage.cpp",
+      "original_source_sha256": "6d05e2598534b71902a8499438041a5cc6fd007c87682be56a6e5bdf7e1e8d86"
+    }
+  ],
+  "top_model_file": "integration/pc/assets/top_yolo_46fd595.onnx",
+  "layout_update": {
+    "date": "2026-10-23",
+    "reason": "Canonical current runtime directory; source file bytes unchanged by relocation",
+    "sha256_scope": "Current working-tree file bytes",
+    "original_source_sha256_scope": "Value preserved from the earlier SOURCES.json snapshot; may describe a prior revision or line-ending representation",
+    "standalone_archive": "archive/standalone/vision"
+  }
+}

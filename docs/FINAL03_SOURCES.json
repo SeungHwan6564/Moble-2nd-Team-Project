@@ -1,0 +1,78 @@
+{
+  "phase": "FINAL-03 minimum camera-readiness bridge",
+  "at": "2026-10-22T14:07:08.767390+09:00",
+  "branch": "codex/final-integration",
+  "head": "4758be3c22d664cb00632578b6616f0066e1a565",
+  "baseline": "build/verification/final03-before.json",
+  "baseline_files": 621,
+  "changed_files": [
+    {
+      "path": "AGENTS.md",
+      "before_sha256": "b96598634e5c8b8a260e205b662ad3d54b8b09794db034d5e7f35ea0741c4e36",
+      "after_sha256": "385ea02a5d430a9b5cc1627cc33d470de3108b5df0e5f2188b1aea0e2e94f81d"
+    },
+    {
+      "path": "docs/FINAL03_REPORT_20261022.md",
+      "before_sha256": "c73a03b9c415867e7072b4f5155967fe22a423c11e26687bb5c4d209ce619416",
+      "after_sha256": "ff6990e11301e8eef63d3f293e41321638adddc14f714a39f9ca24669ed96582"
+    },
+    {
+      "path": "docs/HANDOFF.md",
+      "before_sha256": "34b356050d72751e8da3a095d70ccd18a65e8b28d60adc3fc1c866f6e53620b9",
+      "after_sha256": "70b00cc8dba95995046cb7942918d3b02b9708e520aa4c56b1df23f5ad55fc46"
+    },
+    {
+      "path": "docs/INTEGRATION_CHANGELOG.md",
+      "before_sha256": "079108bb1e7b71e91f63a4a3f5c59ee2777d4ea699626909d799459069c5fa0c",
+      "after_sha256": "1bf30183c189ffd353a2d0ca5a2e51f9195f24db834ec94ee14aa4776ace1d51"
+    },
+    {
+      "path": "integration/pc/include/IntegrationPipeline.h",
+      "before_sha256": "05b0ef3a0d3f32ddf25e8018e5078f4c368ac10d760ce706304a312d4b91528a",
+      "after_sha256": "b3aabc37a53c644a768d6f47e6cca0b95da9f427808da108ceff373838c0b694"
+    },
+    {
+      "path": "integration/pc/src/IntegrationPipeline.cpp",
+      "before_sha256": "e196a8ef2cc8bf80d53128e03b8c240bbc6db9585aebe02e37934950392a9bfc",
+      "after_sha256": "aa748e0354004a8cc335af3adfe11f8e2047d586ca6a5a3776fa7dd672680fa4"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Core/CVisionIntegration.cpp",
+      "before_sha256": "cd10874a22d290b74ca9ffe690de069e9986ca3def6d54db0ec9ad1a55e7c355",
+      "after_sha256": "1e4f6991a2211bd6911a618b3ab832d5ae2b656ed8c2844b2bb4b60f171e2f2d"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Core/CVisionIntegration.h",
+      "before_sha256": "6397deb9334d702283d5601efcdacb0cd8c84204b3114bc2b2a8874ecdf75fab",
+      "after_sha256": "80826a481fca4632f3d2e3b483fd33c4b3d5a2aae6fe7136ba5417e0e8399d02"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "before_sha256": "21fd391b8fe6e33cdffb9362ff85263d66d4789e0fdc30c4ef94aae7a9ccd10b",
+      "after_sha256": "026d665d3c851929a13eb417a471da5a0661e45d280702e0dc5558d24d73f8e8"
+    },
+    {
+      "path": "vision/top_yolo/opencv_memory_api/automatic/camera_frames.cpp",
+      "before_sha256": "e4f5ad6cd4a1a11cd740b8ffaff54c7ca1014c690e68f0bfd65f41e4c69afd34",
+      "after_sha256": "d6980080bccdfe1c9cf0fe576b05960b3c585111a2e5c44a0e04825e6dd33d4f"
+    },
+    {
+      "path": "vision/top_yolo/opencv_memory_api/automatic/camera_frames.h",
+      "before_sha256": "ff6563de7ca12cabb59fd720f7b84040947626360df8d801f92996c8a2ce5d5c",
+      "after_sha256": "c85921eae55d584eb83930d3a7f9f10549f39f863380bf6dbafb691862142686"
+    }
+  ],
+  "added_files": [
+    {
+      "path": "tests/integration/final03_camera_check.cpp",
+      "sha256": "57a2c5e86e7166b7233787b377857703eb661ca353b6d446004b746bedd5646c"
+    },
+    {
+      "path": "tests/integration/run_final03_camera_checks.cmd",
+      "sha256": "703be1157800cbb7fc961dbf512ad3b4e9c74af085bb0ee760a9c719992479f8"
+    }
+  ],
+  "self": "docs/FINAL03_SOURCES.json (self hash omitted)",
+  "source_files_changed": 6,
+  "model_algorithm_api_schema_firmware_unchanged": true
+}

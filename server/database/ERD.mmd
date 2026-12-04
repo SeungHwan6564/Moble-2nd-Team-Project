@@ -1,0 +1,15 @@
+erDiagram
+    work_orders ||--o{ passages : contains
+    passages ||--o{ inspection_results : has
+    inspection_results ||--o{ defect_details : describes
+    passages ||--o{ sort_results : tracks
+    alert_rules ||--o{ alerts : triggers
+    alerts ||--o{ alert_actions : records
+    equipment_events {
+        int id PK
+        string device
+        json sensor_state
+        json motor_state
+        json servo_state
+        datetime occurred_at
+    }

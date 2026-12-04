@@ -1,0 +1,34 @@
+{
+  "source_area": "previous final-integration-20261022",
+  "artifacts_read_only": [
+    {
+      "path": "mfc/x64/Release/ManufacturingHMI.exe",
+      "bytes": 871936,
+      "sha256": "92ceddf9ac256b65ec076365d443f75be00cb77487eed01c81af3262abf22d37"
+    },
+    {
+      "path": "mfc/x64/Debug/ManufacturingHMI.exe",
+      "bytes": 3389952,
+      "sha256": "2787b6b590dbff3441f2b9aabd76002537643bacb24192942367eea3ca002a16"
+    },
+    {
+      "path": "server/api/build/bin/Release/net8.0/Manufacturing.Server.dll",
+      "bytes": 174592,
+      "sha256": "0acff068e7b7255579e13daf87354bfa17b1296eb5a05c790ef2ceef0ef45e01"
+    }
+  ],
+  "ignored_paths_not_bulk_copied": 4894,
+  "environment": {
+    "dotnet_sdk_used": "10.0.301",
+    "installed_sdks": [
+      "9.0.315",
+      "10.0.301"
+    ],
+    "msvc": "VS2022 Community v143 x64",
+    "opencv": "4.13.0 C:/opencv/build",
+    "python": "3.12.14",
+    "node": "24.19.0",
+    "mysql": "existing MySQL 8.2",
+    "python_dependencies": "existing pc_integration_20261021/python-deps; no install"
+  }
+}

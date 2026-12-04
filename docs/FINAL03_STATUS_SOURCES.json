@@ -1,0 +1,103 @@
+{
+  "recorded_at": "2026-10-22T15:05:10.319076+09:00",
+  "phase": "FINAL-03 STATUS assembly correction",
+  "head": "4758be3c22d664cb00632578b6616f0066e1a565",
+  "branch": "codex/final-integration",
+  "production_source_files": 2,
+  "test_files": 3,
+  "files": [
+    {
+      "path": "mfc/ManufacturingHMI/Core/CDataManager.h",
+      "before_sha256": "2d841bfffd02f7905cab315ab2ed92afef92a3b5ce05e631b50d1ec5bada9c21",
+      "after_sha256": "772d325a8d4be4e3842b3871c9d80d628d7624c52734fd37f89dd6043a68a13d",
+      "action": "modify"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Core/CDataManager.cpp",
+      "before_sha256": "35b0df1fdb1c89c4e6c61aca47e55e4766ed269eb742c6d68b78f768596baaa0",
+      "after_sha256": "56af8b6db0f7b652214b9831ca2fd82999f5e0f666e805749b45e091140324cd",
+      "action": "modify"
+    },
+    {
+      "path": "tests/integration/final02_control_check.cpp",
+      "before_sha256": "4eac376eeb436f578587a0c735d3b60044cb6bffdaa69b0a4b6147563a652eef",
+      "after_sha256": "9386b0362cc33a4e005b587c2d7575df7eec79d545c89d6485866b2465f6f426",
+      "action": "modify"
+    },
+    {
+      "path": "tests/integration/final03_status_check.cpp",
+      "before_sha256": null,
+      "after_sha256": "65509dce4268ce36d934d6ca0a0db7930ae81bf9a45ca1d1a9f6fee2ea58c380",
+      "action": "add"
+    },
+    {
+      "path": "tests/integration/run_final03_status_checks.cmd",
+      "before_sha256": null,
+      "after_sha256": "f3b56ee665cc2bb86bd365b876e1be90204b730afb1f22b4fb33f1df545b3995",
+      "action": "add"
+    },
+    {
+      "path": "AGENTS.md",
+      "before_sha256": "8df458e0711a01a7baa067c66d005d4f9544ddcc39b86cec7502d20145825988",
+      "after_sha256": "16dc478bdcc6c8daa55d428867a0ae2837351846cafff20448aee83baf22961c",
+      "action": "modify"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "before_sha256": "7eceec779db781738af435d79fcf2186819c96bb87b0f6181d4220ca14313628",
+      "after_sha256": "9e89bd09b1f58a25a7bf75de01c88a8b16ff9a60f0e820ceee980fe9da630534",
+      "action": "modify"
+    },
+    {
+      "path": "docs/HANDOFF.md",
+      "before_sha256": "da9b770f8855331379c5be35ba982f3174563d1eb184e59205d4b7e124c95851",
+      "after_sha256": "1293fd29318f84af732b7af0b59904e3583ac10ae4440962db0506a3ebca54a1",
+      "action": "modify"
+    },
+    {
+      "path": "docs/INTEGRATION_CHANGELOG.md",
+      "before_sha256": "485ab08384d9eef409fed9dd2d2b244733fed976c31d53e702ad704ffd3c9400",
+      "after_sha256": "2daa552bcc34737e7543ff5f9be14719c2efadbe3147691d39d7d8c37d669c5d",
+      "action": "modify"
+    },
+    {
+      "path": "docs/DECISIONS.md",
+      "before_sha256": "644d5e4175889702c590cce77cd8c457bf268f1551d1db725e84fe3c6e64a24c",
+      "after_sha256": "23d42405c11e30c2346ac3f97f3c0b9493ccc1de23c871b809db94d5a4331a69",
+      "action": "modify"
+    },
+    {
+      "path": "docs/FINAL03_REPORT_20261022.md",
+      "before_sha256": "65655ad827360dfe3379b0ec3661d675d49d43d0cc85d9d00358b55834018925",
+      "after_sha256": "0e8e6935e51daee8ec62c5d8683f9062e9af8a92e3ae0b473e7b9cd1b8d9fb0b",
+      "action": "modify"
+    },
+    {
+      "path": "docs/FINAL03_STATUS_REVIEW_DRAFT.md",
+      "before_sha256": null,
+      "after_sha256": "5c15884dee2d9339ef913c294d3522762b9d0d7d8f731d58e5aa7b2f860e2d9c",
+      "action": "add"
+    }
+  ],
+  "original_repositories": 5,
+  "original_files": 2219,
+  "arduino_v03_files": 39,
+  "errors": [],
+  "passed": true,
+  "actual_device_after_fix": "NOT RUN",
+  "git_published": false,
+  "verification": {
+    "build": [
+      "MFC integrated Debug x64",
+      "MFC integrated Release x64"
+    ],
+    "status_assertions": 401,
+    "control_assertions": 113,
+    "work_assertions": 46,
+    "camera_handoff_assertions": 44,
+    "pc_assertions_per_configuration": 43,
+    "mfc_assertions_including_94_base": 111,
+    "hidden_ui_checks": 41,
+    "hidden_ui_failures": 0
+  }
+}

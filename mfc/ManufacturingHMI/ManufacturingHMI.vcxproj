@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <ProjectGuid>{E7FD76B0-AFEB-EEC4-CE55-A0D5F3D0D67F}</ProjectGuid>
+    <Keyword>MFCProj</Keyword>
+    <RootNamespace>ManufacturingHMI</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_WINDOWS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <AdditionalIncludeDirectories>$(ProjectDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <AdditionalIncludeDirectories>$(ProjectDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <AdditionalIncludeDirectories>$(ProjectDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <AdditionalIncludeDirectories>$(ProjectDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="Dialogs\CConfigDlg.h" />
+    <ClInclude Include="Dialogs\CJobRecipeDlg.h" />
+    <ClInclude Include="Dialogs\CAlarmDlg.h" />
+    <ClInclude Include="Models\CurrentInspection.h" />
+    <ClInclude Include="Core\CInspectionWorker.h" />
+    <ClInclude Include="Core\COperatorManagement.h" />
+    <ClInclude Include="Core\CStartupConfiguration.h" />
+    <ClInclude Include="Dialogs\CManualDlg.h" />
+    <ClInclude Include="Dialogs\CMonitoringDlg.h" />
+    <ClInclude Include="framework.h" />
+    <ClInclude Include="ManufacturingHMI.h" />
+    <ClInclude Include="ManufacturingHMIDlg.h" />
+    <ClInclude Include="pch.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="targetver.h" />
+    <ClInclude Include="Dialogs\HmiTheme.h" />
+    <ClInclude Include="Models\InspectionResult.h" />
+    <ClInclude Include="Models\CameraFrame.h" />
+    <ClInclude Include="Models\ApiInspection.h" />
+    <ClInclude Include="Communication\CInspectionParser.h" />
+    <ClInclude Include="Communication\CInspectionReader.h" />
+    <ClInclude Include="Models\JobRecipe.h" />
+    <ClInclude Include="Models\MachineStatus.h" />
+    <ClInclude Include="Models\ManualControlProtocol.h" />
+    <ClInclude Include="Models\QualityAlert.h" />
+    <ClInclude Include="Core\CCommandManager.h" />
+    <ClInclude Include="Core\CDataManager.h" />
+    <ClInclude Include="Communication\CApiClient.h" />
+    <ClInclude Include="Communication\CCameraFrameInbox.h" />
+    <ClInclude Include="Communication\CSerialManager.h" />
+    <ClInclude Include="Communication\CMegaBenchProtocol.h" />
+    <ClInclude Include="Dialogs\CCameraPreviewDlg.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Dialogs\CConfigDlg.cpp" />
+    <ClCompile Include="Dialogs\CJobRecipeDlg.cpp" />
+    <ClCompile Include="Dialogs\CAlarmDlg.cpp" />
+    <ClCompile Include="Core\CInspectionWorker.cpp" />
+    <ClCompile Include="Core\COperatorManagement.cpp" />
+    <ClCompile Include="Dialogs\CManualDlg.cpp" />
+    <ClCompile Include="Dialogs\CMonitoringDlg.cpp" />
+    <ClCompile Include="ManufacturingHMI.cpp" />
+    <ClCompile Include="ManufacturingHMIDlg.cpp" />
+    <ClCompile Include="pch.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="Dialogs\HmiTheme.cpp" />
+    <ClCompile Include="Core\CCommandManager.cpp" />
+    <ClCompile Include="Core\CDataManager.cpp" />
+    <ClCompile Include="Communication\CApiClient.cpp" />
+    <ClCompile Include="Communication\CWorkOrderClient.cpp" />
+    <ClCompile Include="Communication\CInspectionParser.cpp" />
+    <ClCompile Include="Communication\CInspectionReader.cpp" />
+    <ClCompile Include="Communication\CSerialManager.cpp" />
+    <ClCompile Include="Communication\CMegaBenchProtocol.cpp" />
+    <ClCompile Include="Dialogs\CCameraPreviewDlg.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="ManufacturingHMI.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="res\ManufacturingHMI.rc2" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="res\ManufacturingHMI.ico" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(EnablePcIntegration)'=='true' And '$(Platform)'=='x64'">
+    <ClCompile Include="Core\CVisionIntegration.cpp" />
+    <ClInclude Include="Core\CVisionIntegration.h" />
+  </ItemGroup>
+  <Import Project="..\..\integration\pc\MfcIntegration.props" Condition="'$(EnablePcIntegration)'=='true' And '$(Platform)'=='x64'" />
+  <ItemGroup><ClCompile Include="Core\CQualityMonitor.cpp" /></ItemGroup>
+  <ItemGroup><ClInclude Include="Core\CQualityMonitor.h" /></ItemGroup>
+  <ItemGroup><ClCompile Include="Dialogs\COperatorWidgets.cpp" /></ItemGroup>
+  <ItemGroup><ClInclude Include="Dialogs\COperatorWidgets.h" /></ItemGroup>
+  <ItemGroup><ClCompile Include="Dialogs\CQualityAlertDlg.cpp" /></ItemGroup>
+  <ItemGroup><ClInclude Include="Dialogs\CQualityAlertDlg.h" /></ItemGroup>
+  <ItemGroup><ClCompile Include="EnvironmentMonitoring\CEnvironmentData.cpp" /></ItemGroup>
+  <ItemGroup><ClInclude Include="EnvironmentMonitoring\CEnvironmentData.h" /></ItemGroup>
+  <ItemGroup><ClCompile Include="EnvironmentMonitoring\CEnvironmentDlg.cpp" /></ItemGroup>
+  <ItemGroup><ClInclude Include="EnvironmentMonitoring\CEnvironmentDlg.h" /></ItemGroup>
+  <ItemGroup><ClCompile Include="EnvironmentMonitoring\CEnvironmentGraph.cpp" /></ItemGroup>
+  <ItemGroup><ClInclude Include="EnvironmentMonitoring\CEnvironmentGraph.h" /></ItemGroup>
+  <ItemGroup><ClInclude Include="Models\QualityStatus.h" /></ItemGroup>
+  <ItemGroup><ClCompile Include="Core\COperatorSequence.cpp" /></ItemGroup>
+  <ItemGroup><ClCompile Include="Dialogs\CAdvancedMcuDlg.cpp" /></ItemGroup>
+  <ItemGroup><ClInclude Include="Dialogs\CAdvancedMcuDlg.h" /></ItemGroup>
+  <ItemGroup><ClCompile Include="Communication\CQualityParser.cpp" /></ItemGroup>
+  <ItemGroup><ClInclude Include="Communication\CQualityParser.h" /></ItemGroup>
+  <ItemGroup><ClCompile Include="Communication\CQualityReader.cpp" /></ItemGroup>
+  <ItemGroup><ClInclude Include="Communication\CQualityReader.h" /></ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+<ItemGroup><ClCompile Include="Communication\CRecentInspectionReader.cpp"></ClCompile><ClInclude Include="Communication\CRecentInspectionReader.h"></ClInclude></ItemGroup>
+</Project>

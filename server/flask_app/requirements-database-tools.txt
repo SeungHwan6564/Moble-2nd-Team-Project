@@ -1,0 +1,5 @@
+# Optional offline DB administrator tools / historical DB regression suite only.
+-r requirements.txt
+Flask-SQLAlchemy>=3.1,<4
+SQLAlchemy>=2.0,<2.1
+PyMySQL[rsa]>=1.1,<2

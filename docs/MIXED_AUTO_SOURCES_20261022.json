@@ -1,0 +1,278 @@
+{
+  "recorded_at": "2026-10-22 17:47 KST",
+  "phase": "MIXED_AUTO_RESTORE",
+  "base_head": "4758be3c22d664cb00632578b6616f0066e1a565",
+  "branch": "codex/final-integration",
+  "before_snapshot": "build/verification/mixed-auto-before.json",
+  "original_backups": "build/verification/mixed-auto-originals",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "kind": "documentation",
+      "action": "modify",
+      "sha256_before": "16dc478bdcc6c8daa55d428867a0ae2837351846cafff20448aee83baf22961c",
+      "sha256_after": "9b4d1440b04f75f205e9d6a99c3186a1b9e780a4c7c8070c1dafc86e3efc623a",
+      "source": "Preserved FINAL-01..03 working tree; approved mixed automatic connection correction"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "kind": "documentation",
+      "action": "modify",
+      "sha256_before": "7476834cafe27744dd0a273abac38c3a87d5e80e55a7b99a23ce3a031d39893d",
+      "sha256_after": "6c9e6a60a4861626da1dac478768e2aefbd549af9df4d8cabcd4b7fffed2b26c",
+      "source": "Preserved FINAL-01..03 working tree; approved mixed automatic connection correction"
+    },
+    {
+      "path": "README.md",
+      "kind": "documentation",
+      "action": "modify",
+      "sha256_before": "d458ea5b744422779c49dd0622e91a5ae0f6efa4040d4543f1a5dc54ed1ea39e",
+      "sha256_after": "5a8abac2e97a5afdf4e5d43ef4a1c46088eba3196d6268ba06896e67d29af1b7",
+      "source": "Preserved FINAL-01..03 working tree; approved mixed automatic connection correction"
+    },
+    {
+      "path": "docs/DECISIONS.md",
+      "kind": "documentation",
+      "action": "modify",
+      "sha256_before": "23d42405c11e30c2346ac3f97f3c0b9493ccc1de23c871b809db94d5a4331a69",
+      "sha256_after": "321a688df7b16cef5d9c20c520fd986d32f8e26a17c6f01f09b3447fe8095462",
+      "source": "Preserved FINAL-01..03 working tree; approved mixed automatic connection correction"
+    },
+    {
+      "path": "docs/HANDOFF.md",
+      "kind": "documentation",
+      "action": "modify",
+      "sha256_before": "3ae951cc61da8f479d1d00a04c34f7ba3450c95dc5e7ad3e47bd0c7b7bfaaf56",
+      "sha256_after": "93dc761d25b46f46a0ccde5843dcf757aaa77862261bffb392c9c707326ea913",
+      "source": "Preserved FINAL-01..03 working tree; approved mixed automatic connection correction"
+    },
+    {
+      "path": "docs/INTEGRATION_CHANGELOG.md",
+      "kind": "documentation",
+      "action": "modify",
+      "sha256_before": "aa4842f4cc5c64e442e38f0774e393204467057b35d646519ff704cb4b51f64d",
+      "sha256_after": "4db7f4d7dbb70b3e18751924b1b17a95282458859ac7083ad42ce916d6618130",
+      "source": "Preserved FINAL-01..03 working tree; approved mixed automatic connection correction"
+    },
+    {
+      "path": "docs/MIXED_AUTO_RESTORE_20261022.md",
+      "kind": "documentation",
+      "action": "add",
+      "sha256_before": null,
+      "sha256_after": "1963c55d567afd386028b240d7c6e31dbc6f626a6ac73b0530f1fbf39ae9bafc",
+      "source": "New mixed automatic test/report; no teammate source replacement"
+    },
+    {
+      "path": "docs/PROJECT_CONTEXT.md",
+      "kind": "documentation",
+      "action": "modify",
+      "sha256_before": "077c6d892b39e3bb785f832ae0008889ce5b2444655dcf12672fdc16df765b60",
+      "sha256_after": "36491e4af3c65ff8203321a996820a8782880db8539cfcc2e894db41de8bf89c",
+      "source": "Preserved FINAL-01..03 working tree; approved mixed automatic connection correction"
+    },
+    {
+      "path": "docs/PROJECT_PLAN.md",
+      "kind": "documentation",
+      "action": "modify",
+      "sha256_before": "85b95c5a80f6edf3cc7b44413b2f6036e86cf26352efb673fcf7bfe2db86bfb6",
+      "sha256_after": "a674524265d000fa4ab86ffcb8ddb79112a37466116d4b4b7345aefc94825436",
+      "source": "Preserved FINAL-01..03 working tree; approved mixed automatic connection correction"
+    },
+    {
+      "path": "integration/pc/config/work_recipes.ini",
+      "kind": "production/config",
+      "action": "modify",
+      "sha256_before": "dd1da8a05100f5f4ccabf63bb56ed60fdef94455c11756cb6da486250494e7da",
+      "sha256_after": "27a76cfb2a406f6bc04489590dc4eca3da82d67b3d443ebf5ff0c3435248bd17",
+      "source": "Preserved FINAL-01..03 working tree; approved mixed automatic connection correction"
+    },
+    {
+      "path": "integration/pc/include/IntegrationPipeline.h",
+      "kind": "production/config",
+      "action": "modify",
+      "sha256_before": "b3aabc37a53c644a768d6f47e6cca0b95da9f427808da108ceff373838c0b694",
+      "sha256_after": "4f0389ccacf939fe106e12c656ede0e4205aa7014cc0f223c26b79e1a9b7b283",
+      "source": "Preserved FINAL-01..03 working tree; approved mixed automatic connection correction"
+    },
+    {
+      "path": "integration/pc/src/IntegrationPipeline.cpp",
+      "kind": "production/config",
+      "action": "modify",
+      "sha256_before": "aa748e0354004a8cc335af3adfe11f8e2047d586ca6a5a3776fa7dd672680fa4",
+      "sha256_after": "da49c86436ae5ec169e0153e3d14814373054660b83b5ab08ed8df01cb1e5df7",
+      "source": "Preserved FINAL-01..03 working tree; approved mixed automatic connection correction"
+    },
+    {
+      "path": "integration/pc/tests/run_storage_stack.py",
+      "kind": "test",
+      "action": "modify",
+      "sha256_before": "b740a44c8884840ff939b290fece6d00f1e3b47c8979b7facad86be3de1fe74f",
+      "sha256_after": "29f757225da5cce7a0e2fdde06bbc15a2edb7059e64c050afcb217500ae4f759",
+      "source": "Preserved FINAL-01..03 working tree; approved mixed automatic connection correction"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Core/CDataManager.cpp",
+      "kind": "production/config",
+      "action": "modify",
+      "sha256_before": "56af8b6db0f7b652214b9831ca2fd82999f5e0f666e805749b45e091140324cd",
+      "sha256_after": "edf8c6daccd24e1f63490ec76ee3fd63a1a84a72e0915da92c60d443d0f80e4d",
+      "source": "Preserved FINAL-01..03 working tree; approved mixed automatic connection correction"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Core/CDataManager.h",
+      "kind": "production/config",
+      "action": "modify",
+      "sha256_before": "772d325a8d4be4e3842b3871c9d80d628d7624c52734fd37f89dd6043a68a13d",
+      "sha256_after": "466e19d0fbe3bec48bdb25374266521c79e3c5eb21e89553e6568ef2b9545d76",
+      "source": "Preserved FINAL-01..03 working tree; approved mixed automatic connection correction"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Core/COperatorManagement.cpp",
+      "kind": "production/config",
+      "action": "modify",
+      "sha256_before": "29cd03f11f8207933a4583fac8c7350756081bac2d35ca86fae5cf1cb13446c1",
+      "sha256_after": "fae8efa77ac0126de38543177f5b65556bd58ec59b95eae6e543c4763cac21d4",
+      "source": "Preserved FINAL-01..03 working tree; approved mixed automatic connection correction"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Core/COperatorManagement.h",
+      "kind": "production/config",
+      "action": "modify",
+      "sha256_before": "7232cd245d453f19698aa90e8177d62f27183ac3a2c9c73a982dea0207448e7b",
+      "sha256_after": "87e4040840eab03ed0eba0c9955f332722f020e4719c996d3c7942e6826ca98b",
+      "source": "Preserved FINAL-01..03 working tree; approved mixed automatic connection correction"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Core/CVisionIntegration.cpp",
+      "kind": "production/config",
+      "action": "modify",
+      "sha256_before": "1e4f6991a2211bd6911a618b3ab832d5ae2b656ed8c2844b2bb4b60f171e2f2d",
+      "sha256_after": "630962cae098ea491e88c7dc2e27c75b4df438365423e697a5950426dbb36dbe",
+      "source": "Preserved FINAL-01..03 working tree; approved mixed automatic connection correction"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Core/CVisionIntegration.h",
+      "kind": "production/config",
+      "action": "modify",
+      "sha256_before": "80826a481fca4632f3d2e3b483fd33c4b3d5a2aae6fe7136ba5417e0e8399d02",
+      "sha256_after": "4fcfbc5d0c24575893244129406bdc316f8b2bbf61007c89e450945bca4d6600",
+      "source": "Preserved FINAL-01..03 working tree; approved mixed automatic connection correction"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CJobRecipeDlg.cpp",
+      "kind": "production/config",
+      "action": "modify",
+      "sha256_before": "f4cafa6cfe97bd1435ff636645258bd25010365a30ee53e7ef650d65960dab4d",
+      "sha256_after": "0ff994ab41894582ee7ac7b3fc302cecef7ff5ab9b83809a10bac47f6db05594",
+      "source": "Preserved FINAL-01..03 working tree; approved mixed automatic connection correction"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CJobRecipeDlg.h",
+      "kind": "production/config",
+      "action": "modify",
+      "sha256_before": "b6d2d758377463c9ea45361ea044acc75004bd0614360770d199463a73aa3cb0",
+      "sha256_after": "47493c345abbc7d8fe4c1373173ba5eab43181a4ba5ea730be21d6992c7f44a0",
+      "source": "Preserved FINAL-01..03 working tree; approved mixed automatic connection correction"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/ManufacturingHMI.rc",
+      "kind": "production/config",
+      "action": "modify",
+      "sha256_before": "691363c3e0b7d614056bc181832853bb7c9214b68860e214e91887aba2e8133a",
+      "sha256_after": "d308d2834abbcb10da03250dfdb71c2a51a42255454530f4fb50afaedc2a8ed0",
+      "source": "Preserved FINAL-01..03 working tree; approved mixed automatic connection correction"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Models/CurrentInspection.h",
+      "kind": "production/config",
+      "action": "modify",
+      "sha256_before": "28c51625915ca9263aa395284488b7cfe587f8379a40e2b395a62d71a650377c",
+      "sha256_after": "3db910472cc6d052ec41cdbecb28eae9378f80019d675e77687941d1761fe2ab",
+      "source": "Preserved FINAL-01..03 working tree; approved mixed automatic connection correction"
+    },
+    {
+      "path": "tests/integration/final025_work_check.cpp",
+      "kind": "test",
+      "action": "modify",
+      "sha256_before": "96978194391295cac9c0b6fdc60a1565e1fc8f0b8e8a8ee026fd911df33865eb",
+      "sha256_after": "e7cd192072bf8e372f4d92204447f30faefba78ff5bc61a88159d7fb852e6b88",
+      "source": "Preserved FINAL-01..03 working tree; approved mixed automatic connection correction"
+    },
+    {
+      "path": "tests/integration/final02_control_check.cpp",
+      "kind": "test",
+      "action": "modify",
+      "sha256_before": "9386b0362cc33a4e005b587c2d7575df7eec79d545c89d6485866b2465f6f426",
+      "sha256_after": "0dfd48c0aba4e062e3e074b29b4ea5953efc69d6fa691afcc63bd285831bada1",
+      "source": "Preserved FINAL-01..03 working tree; approved mixed automatic connection correction"
+    },
+    {
+      "path": "tests/integration/final03_camera_check.cpp",
+      "kind": "test",
+      "action": "modify",
+      "sha256_before": "57a2c5e86e7166b7233787b377857703eb661ca353b6d446004b746bedd5646c",
+      "sha256_after": "1305821cefb65a5a2e7ad2f26ef4a457e9294e4b3b81236cef29b10a6b634fc3",
+      "source": "Preserved FINAL-01..03 working tree; approved mixed automatic connection correction"
+    },
+    {
+      "path": "tests/integration/mfc_ui_integration_check.cpp",
+      "kind": "test",
+      "action": "modify",
+      "sha256_before": "3f13ee0f6b3399bad2f8d6beeff4e2eba4dd32a69cca60f84b1a8115589cca68",
+      "sha256_after": "f100b7ab4307d61a83a2f32f8b8f55a0e16973516394ea997b1100919091e9cd",
+      "source": "Preserved FINAL-01..03 working tree; approved mixed automatic connection correction"
+    },
+    {
+      "path": "tests/integration/mixed_auto_check.cpp",
+      "kind": "test",
+      "action": "add",
+      "sha256_before": null,
+      "sha256_after": "32357c8fc037ec81011bc6e77c33305df6565e74b4d33f787fe335dbbeb18d0b",
+      "source": "New mixed automatic test/report; no teammate source replacement"
+    },
+    {
+      "path": "tests/integration/mixed_mcu_check.cpp",
+      "kind": "test",
+      "action": "add",
+      "sha256_before": null,
+      "sha256_after": "f28608f46ebf9a299585d9d185ffe0c72578078a5115210aceef6a863ba3aa71",
+      "source": "New mixed automatic test/report; no teammate source replacement"
+    },
+    {
+      "path": "tests/integration/run_mixed_auto_checks.cmd",
+      "kind": "test",
+      "action": "add",
+      "sha256_before": null,
+      "sha256_after": "b999022c68f44c8f80df3e24988329ed4829aa2eb4f92ccdfdb83cdc647a1db2",
+      "source": "New mixed automatic test/report; no teammate source replacement"
+    },
+    {
+      "path": "tests/integration/run_mixed_mcu_checks.ps1",
+      "kind": "test",
+      "action": "add",
+      "sha256_before": null,
+      "sha256_after": "5289716e1d3c27006f11d31f8cea04564872379d781f9cb1eb261d7bd3897001",
+      "source": "New mixed automatic test/report; no teammate source replacement"
+    },
+    {
+      "path": "tests/integration/work_fixture.h",
+      "kind": "test",
+      "action": "modify",
+      "sha256_before": "d814a4fcd27c7313eda0d2dad762d6ac0497024e9b4f81f8d73ceca0eeb5fc24",
+      "sha256_after": "90c9adffedcb8dcd85bb89bb1bcab0dad8835dc53296783aaf36ebc4b7c0db53",
+      "source": "Preserved FINAL-01..03 working tree; approved mixed automatic connection correction"
+    }
+  ],
+  "self_excluded_from_hash": "docs/MIXED_AUTO_SOURCES_20261022.json",
+  "model_sha256": "df02da395c9999cc0e1a981318ed96474059c93885712da283b8c6b9336f62a0",
+  "preservation": {
+    "original_repositories": 5,
+    "original_files": 2219,
+    "v03_files": 39,
+    "protected_final_files": 463,
+    "errors": []
+  },
+  "hardware_executed": false,
+  "operating_writes": false,
+  "git_publication": false
+}

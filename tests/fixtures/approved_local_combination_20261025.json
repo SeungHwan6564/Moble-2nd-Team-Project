@@ -1,0 +1,63 @@
+{
+  "arduino/bench/main_sorting_test/main_sorting_test.ino": {
+    "original_sha256": "26eb24220579f84cfbba1ed3c5106067f3ce6104626b73b7a2727e0d68d018b0",
+    "original_normalized_sha256": "26eb24220579f84cfbba1ed3c5106067f3ce6104626b73b7a2727e0d68d018b0",
+    "sha256": "2aab26f6da626827e7dea1b0e81f9a7d2e84dc33e303cef6a18cdfef97cc42ba",
+    "upstream_commit": "ad16f98af2b5700c91f23ca9b099dfad584bc3de",
+    "local_sha256": "2aab26f6da626827e7dea1b0e81f9a7d2e84dc33e303cef6a18cdfef97cc42ba",
+    "combination_method": "preserved-local-1-5",
+    "reason": "Preserve previously approved continuous-run/environment implementation while combining upstream 2/3/4; original relocation evidence unchanged"
+  },
+  "arduino/integration/main_aux_sorting/MainAuxController.cpp": {
+    "original_sha256": "a7ea8a8abcfe07a4797671d17fb06473a8258724d28d68d63ea53ea6833a538a",
+    "original_normalized_sha256": "939000ed2542551b8769213a75851ec338075780555cb38af2083765915c1b0c",
+    "sha256": "03870d638f9e0a5bbd5ad3fd5c493a6620bb4fd20e1b53117c84c4022ad06270",
+    "upstream_commit": "ad16f98af2b5700c91f23ca9b099dfad584bc3de",
+    "local_sha256": "03870d638f9e0a5bbd5ad3fd5c493a6620bb4fd20e1b53117c84c4022ad06270",
+    "combination_method": "preserved-local-1-5",
+    "reason": "Preserve previously approved continuous-run/environment implementation while combining upstream 2/3/4; original relocation evidence unchanged"
+  },
+  "arduino/integration/main_aux_sorting/Settings.h": {
+    "original_sha256": "b20a398fc9effb6d847ae6c84af8fdfe3085ed6433070b187306d4641417a418",
+    "original_normalized_sha256": "b20a398fc9effb6d847ae6c84af8fdfe3085ed6433070b187306d4641417a418",
+    "sha256": "141cb9beb68e3b498e4a730d5a714a0d96716d84f1619a539b8507611c3f3f19",
+    "upstream_commit": "ad16f98af2b5700c91f23ca9b099dfad584bc3de",
+    "local_sha256": "141cb9beb68e3b498e4a730d5a714a0d96716d84f1619a539b8507611c3f3f19",
+    "combination_method": "preserved-local-1-5",
+    "reason": "Preserve previously approved continuous-run/environment implementation while combining upstream 2/3/4; original relocation evidence unchanged"
+  },
+  "arduino/integration/main_aux_sorting/compile.ps1": {
+    "original_sha256": "4ac56b93c4fcbe2bff7d9637b71ce0adc9994e437e6c86ac8f4b274b2e9fbe78",
+    "original_normalized_sha256": "4ac56b93c4fcbe2bff7d9637b71ce0adc9994e437e6c86ac8f4b274b2e9fbe78",
+    "sha256": "aa8b4f2a1a09cde3bde2957f17b01f0a6534971fbafde5ccab6b2f52ab587d19",
+    "upstream_commit": "ad16f98af2b5700c91f23ca9b099dfad584bc3de",
+    "local_sha256": "aa8b4f2a1a09cde3bde2957f17b01f0a6534971fbafde5ccab6b2f52ab587d19",
+    "combination_method": "preserved-local-1-5",
+    "reason": "Preserve previously approved continuous-run/environment implementation while combining upstream 2/3/4; original relocation evidence unchanged"
+  },
+  "sorting/bench/aux_sensorless_main_bridge_D11/aux_sensorless_main_bridge_D11.ino": {
+    "original_sha256": "73d6233b09202a3db1796334550d33ada1e28e0c1d17467df370ff291b663fe7",
+    "original_normalized_sha256": "73d6233b09202a3db1796334550d33ada1e28e0c1d17467df370ff291b663fe7",
+    "sha256": "6a52627e1a7d377d9d8815e5467bdd17fdcbab3e1efc4adfd6265cdfc502168d",
+    "upstream_commit": "ad16f98af2b5700c91f23ca9b099dfad584bc3de",
+    "local_sha256": "6a52627e1a7d377d9d8815e5467bdd17fdcbab3e1efc4adfd6265cdfc502168d",
+    "combination_method": "preserved-local-1-5",
+    "reason": "Preserve previously approved continuous-run/environment implementation while combining upstream 2/3/4; original relocation evidence unchanged"
+  },
+  "vision/runtime/automatic/camera_frames.cpp": {
+    "original_sha256": "d6980080bccdfe1c9cf0fe576b05960b3c585111a2e5c44a0e04825e6dd33d4f",
+    "original_normalized_sha256": "cebaceaaec1aa74110f4b21c662e0a35d47ec8700ad6ff1a0723544c5333fc2a",
+    "sha256": "62dee4da9c3bb1f94847b21adb9a27a54dabedb5a2055c47560e810256c02573",
+    "previous_candidate_sha256": null,
+    "upstream_commit": "ad16f98af2b5700c91f23ca9b099dfad584bc3de",
+    "reason": "2026-10-25 explicit user approval: LEFT1280x960 only; TOP/RIGHT1600x1200, analysis640x480, 4:3, model and judgments unchanged"
+  },
+  "vision/runtime/side_inspection/app.h": {
+    "original_sha256": "b50cf585f0b6747999950d4442eebeb150564bf6a13a2065d86d0e4f3fe8097d",
+    "original_normalized_sha256": "98b84cbd0cb95b19ac52b5485007e558301c4b2b39e50f58e5a7963080b53206",
+    "sha256": "535cba7cff3510a2d4efff7f58a246998f380a373d569ef61468d00359486ca6",
+    "previous_candidate_sha256": null,
+    "upstream_commit": "ad16f98af2b5700c91f23ca9b099dfad584bc3de",
+    "reason": "2026-10-25 explicit user approval: LEFT1280x960 only; TOP/RIGHT1600x1200, analysis640x480, 4:3, model and judgments unchanged"
+  }
+}

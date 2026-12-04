@@ -1,0 +1,217 @@
+{
+  "phase": "FINAL-02",
+  "recorded_at": "2026-10-22T11:08:39.366143+09:00",
+  "branch": "codex/final-integration",
+  "head_unchanged": "4758be3c22d664cb00632578b6616f0066e1a565",
+  "baseline": "FINAL-01 completed snapshot; local build/verification/final02-before.json",
+  "baseline_files": 600,
+  "changed_count": 24,
+  "added_count": 8,
+  "changed_files": [
+    {
+      "path": "AGENTS.md",
+      "before_sha256": "8035c04e49ad09cb6757a674c3151db174724f48a147f7fc93e19c4d75322c6d",
+      "after_sha256": "984ae7d8a23d029cd8fd89b266087aa6051eb34850a7b88d9c45c233be8b0e0e"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "before_sha256": "919569e5f044b6dcef6c6ca17e1e69a27458c870ad4cd5ba31623c28a022d0cf",
+      "after_sha256": "8a46e77028221541c209ad021b84936435ad7e9961f78da652a7cc0181203722"
+    },
+    {
+      "path": "README.md",
+      "before_sha256": "c4a58f077f58672bab53767d3b56d5672454ae58a88590fbcb9b82854833c75a",
+      "after_sha256": "dd23909cc7fab201af150e96c028672a0b3b1eaded2a973b75aa80acfda7ecb9"
+    },
+    {
+      "path": "docs/DECISIONS.md",
+      "before_sha256": "488b1da7bf082c8094482e2e1af41872faafc1376a944e43566501510cbb8cd8",
+      "after_sha256": "dc9aea1bd8f095bf45541e9bc922ed06ee78c2b309480df96de30864c18c71d9"
+    },
+    {
+      "path": "docs/HANDOFF.md",
+      "before_sha256": "10044d7485d48539b95d5c67c5ce9f11b3157251698cef4449982da0696a51bb",
+      "after_sha256": "d9b307de60c00d20159ebb3988632f0868b2117c9775ad14e96196a06b7cba40"
+    },
+    {
+      "path": "docs/INTEGRATION_CHANGELOG.md",
+      "before_sha256": "7e310053386474884cb2aa5169f1f6d16c15f631732294b3fd8c2ee1400c3e33",
+      "after_sha256": "e73fe9bdade641ead0a33b4a903909b53216c6d24c7c8325bf7950bbd1a26215"
+    },
+    {
+      "path": "docs/PROJECT_CONTEXT.md",
+      "before_sha256": "cbca02745bc9c4cb29ec7fa8d7c1be145747d708e05db28057a569c67cec6776",
+      "after_sha256": "9222e7bdc6fa542d8e6846b102b83122e0cf743c87b03164f250c89dad06be6c"
+    },
+    {
+      "path": "docs/PROJECT_PLAN.md",
+      "before_sha256": "f9c78fba63e1411cbf217e62bde2c6c22add27ab50007d60ef0140f5cc2b91ff",
+      "after_sha256": "d80290f742e3c43c3c54887fc540af8f069fd63d01fa962178b52217fd333cb8"
+    },
+    {
+      "path": "integration/pc/README.md",
+      "before_sha256": "26e324d568b9158eb4af4c0310aecb81a4318ede4526798e45ebb7dd8fd30f6f",
+      "after_sha256": "dac8cbd08129801184afe0b4671b69f5a109a45e5e500e042f1d4cd23bd16600"
+    },
+    {
+      "path": "integration/pc/tests/mfc_pipeline_checks.cpp",
+      "before_sha256": "4d653b722251d6c62d7d890ac0fdd036f9b393d01c32948243cb7e83edc577cd",
+      "after_sha256": "cd6ed73b79593b1b62fa7a6a352c4657b47f936a0625f7fb0d69afc99d1dac13"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Communication/CMegaBenchProtocol.cpp",
+      "before_sha256": "485a9192f577d9f21cff7ad6ae3dfeea1e814a1bbb8f8eaca27300a9847d1e9e",
+      "after_sha256": "58d49f00e585a1f663486006902d62724e8caa4bbd921bc9b71ddca0fd47d7b4"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Communication/CMegaBenchProtocol.h",
+      "before_sha256": "82a2ebadbe808eee7485cdf5f3266013a8f5eeefdb75896e2f24896a06bea6c3",
+      "after_sha256": "35857490433b5a9b018d15645f7b66867006fded8362047f1a7fa2cf8355c298"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Communication/CSerialManager.cpp",
+      "before_sha256": "595f04c308539d60af277033796178ead2e93dcad119b2cc9ef66cedd5027347",
+      "after_sha256": "b397af7375aba1bf3e1941b5a55cf33cfdcc495efb8971edb41db0de27c4be9f"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Communication/CSerialManager.h",
+      "before_sha256": "604c14bc5e79349b1f9a003d82bedd43f5569a6e9b5f28d771467b628251d444",
+      "after_sha256": "837be610731284a99ac68b1b4ab7632dffbf1effbf71fea1b2d4cd59a2d20885"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Core/CCommandManager.cpp",
+      "before_sha256": "ff6145d357d52022123994af22d6f0001ff73008534085d2a807f2cce67fa62d",
+      "after_sha256": "41179195c80b63973b6e75945a5dfa6fab33a6aad2e56f745ea604db51679159"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Core/CCommandManager.h",
+      "before_sha256": "bdec65c5569d539ecd5b56ca2dfd8a1231e81bca594bd08f1f7c164b13a01505",
+      "after_sha256": "7f502927f15f9b06e365193b18138b1294092c7f3e85e27a0a89e16f4ff525cf"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Core/CDataManager.cpp",
+      "before_sha256": "55bfa807e89a74dc0c2a36f2ff67f7f5c71e44a1d62b0c72aad9a60029bdbadc",
+      "after_sha256": "55909921a22828a0529bac020fa8f265e46d49aaeaca6bf8e940ca2a201711ae"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Core/CDataManager.h",
+      "before_sha256": "13cd973017a0602dbe4ebcc2c61ef3675ca8d9aeabfb89a24d1f4e585d88dee3",
+      "after_sha256": "7216c1c6cbf7b1fe629aa7a8117b58702830a308f535351262cd3892e1945b3a"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CConfigDlg.cpp",
+      "before_sha256": "32888c736f96322b397c16f976dafbcb976b61323c6df229b9b08e5b2fa2ae27",
+      "after_sha256": "7b934c76704e12bb5e1af6f64413e667a0f5cbc8ec35daceb7a4bdcb2dd6380e"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CConfigDlg.h",
+      "before_sha256": "efddc0db72323a4c6ab9a143d3cb06bc09c1fc4ff66da1ab3b3d275d2850f7ff",
+      "after_sha256": "8eaab2c776a91301e4d1dc30a07772cf01268e722523ecadaa6f257badcfaa95"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CManualDlg.cpp",
+      "before_sha256": "85be73e221736c23a2edcb310a8fdd4b8c6c2c88c451558aa7a765c7d620cc7e",
+      "after_sha256": "12b22c65f9bb32710e10a1b8c241dedf4ba48959ca0c671c7396683a795a4cd8"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Models/MachineStatus.h",
+      "before_sha256": "75e023e58a6adb4ac89c9ca3e29e35f40e6c201a480c305a3713093a32502081",
+      "after_sha256": "48c4415b0c457831ab976550768a7860a596740647388d30d80466d055d702b3"
+    },
+    {
+      "path": "tests/integration/mfc_mega_serial_check.cpp",
+      "before_sha256": "dcc16d5c7ccb8b9a9249b74e5de13e11a18901bfdf3bdcf7b2057393446023a9",
+      "after_sha256": "f4a21ed569fd725f01fa67fb3d9958f32704a607b9cd7e287bb695c99c506cf9"
+    },
+    {
+      "path": "tests/integration/mfc_ui_integration_check.cpp",
+      "before_sha256": "a0c9c9605711a6c85e674bfaeef94ed76d3331d1efce33cc7bfa5a400d39e19b",
+      "after_sha256": "64d6266fe4aec3ba43b91d124490741ead501fa4c65914ead546f86279346792"
+    }
+  ],
+  "added_files": [
+    {
+      "path": "docs/FINAL02_CHANGE_INDEX.md",
+      "sha256": "1c9f5f6ab572482faa902157b6e50beb2e79588d7bf71053daea76f25c18845d"
+    },
+    {
+      "path": "docs/FINAL02_PROTOCOL_V03.md",
+      "sha256": "a6753ba6ab159073f0f6d53ad1b6ec05b8a88d0c43c3399fb13eb6931f552960"
+    },
+    {
+      "path": "docs/FINAL02_REPORT_20261022.md",
+      "sha256": "19f2c6c0906462d5595eb4ed7a3c4b395e4ead10264f5aafab4f3dc28d94e3d6"
+    },
+    {
+      "path": "docs/FINAL02_REVIEW_DRAFT.md",
+      "sha256": "3a2ef630a0c6338ff8f26db017cb8bcb4717216596f8af4b4722dc8de691e94f"
+    },
+    {
+      "path": "docs/FINAL02_SOURCES.json",
+      "sha256": null
+    },
+    {
+      "path": "tests/integration/final02_control_check.cpp",
+      "sha256": "ffd1697baf8f9f4a3b60bfab6256895053e661be114811d5093e06cd23303f1c"
+    },
+    {
+      "path": "tests/integration/final02_preservation.py",
+      "sha256": "b4ce45ba4cff875694b2c95fb3746824bb1c3dbd2f87f3182b530088bdd7c2ba"
+    },
+    {
+      "path": "tests/integration/run_final02_checks.cmd",
+      "sha256": "6194af9cc187a69573eb8e98fc843dd50beafea4689671d4788d30cc0fbffe82"
+    }
+  ],
+  "self_sha256_omitted": true,
+  "firmware_reference": {
+    "workspace": "conveyor-label-side-fix-20261022",
+    "version": "v0.3 LABEL_SIDE_REQUIRED",
+    "handling": "reference only; no copy/build/upload in FINAL-01",
+    "files": {
+      ".gitattributes": "10603d4f0d7858dc9579b838914235d1c1087eb6f5bc22d0a377707850c5b242",
+      ".gitignore": "78974499a52823f7df8217a3afa6d5e27786d4057090291eb29525cdef235dd6",
+      "BASELINE_SHA256.json": "83dc377eb4c8fc5ba5210b56b5397b81d4f179e373aac6a110586efdf5179848",
+      "CONVEYOR_TEST_HANDOFF_20261022.md": "ff4e0fbe89276224b486b92475b9ae0991a20dbeaf89dc1899ffa5fd72e691c7",
+      "HARDWARE_TEST_V03.md": "d44c48eb41bad2b8ebb7fe603a09498d8df66c628cc9d132007d57dc7cda53f0",
+      "LABEL_SIDE_CHANGELOG.md": "4fc0c9c856ec2092757fb94b9b4caf0d92688735e90a13ccf3f831ca317cfb70",
+      "LABEL_SIDE_POLICY.patch": "c7af1426da31b88c6ed4a23e499fbe082159ca01c5156090d0a045ae8e604b84",
+      "README.md": "3f3d6fc8c36b38faabb36080e9d1fa0075dadd45bbcea7e701ccbe46bdd871ef",
+      "SOURCE_SHA256.txt": "9a89b80d6f693300d4a1b5fad5c999339b08dda3e16daf70c22cd93d1dfef157",
+      "SOURCE_SHA256_PATCHED.txt": "159ce15a7877189e5bb59f2dd0809cab14fbb8e90d9022eaca440e905923a99e",
+      "arduino/bench/main_sorting_test/main_sorting_test.ino": "26eb24220579f84cfbba1ed3c5106067f3ce6104626b73b7a2727e0d68d018b0",
+      "arduino/integration/main_aux_sorting/compile.ps1": "5ab71dd00b2029553d4d003a55c07f7d39f9e2a067dc79f81a00cfac2fa8abd6",
+      "arduino/integration/main_aux_sorting/MainAuxController.cpp": "2252760ab9391c3af1b5df622122f6d8b9d985b42e7aa5f20d2c2ec6ad41e055",
+      "arduino/integration/main_aux_sorting/MainAuxController.h": "bb517629802a5841e00809b64459edd20261951cab9ee1c2fc960f161af860fd",
+      "arduino/integration/main_aux_sorting/main_aux_sorting.ino": "4db577353339e4c47d6490d1a8b3a6e2a01b12c3f0fec856ed9a50d4eca68953",
+      "arduino/integration/main_aux_sorting/Settings.h": "b20a398fc9effb6d847ae6c84af8fdfe3085ed6433070b187306d4641417a418",
+      "docs/legacy_20261021/ARDUINO_TEST_HANDOFF.md": "ca75b09225eee77cbcee8231b3b37da878a5b9b04c4ea5ef9099c13760533e8f",
+      "docs/legacy_20261021/ARDUINO_TEST_RESULTS_20261021.md": "58c024d938f35141ea5487a1745b8494f1a474f9fa3c9022bd5972f31e939cf9",
+      "docs/legacy_20261021/GETTING_STARTED.md": "e92e365f568da1495e2cccac01e9167421b416251743a74098a52602e8759c66",
+      "docs/legacy_20261021/INT02_HARDWARE_TEST_GUIDE.md": "85aea766dc641edc16ee2f339306b409bd186551559d2fae3e0bead1584deae9",
+      "docs/legacy_20261021/INTEGRATION_CHANGELOG.md": "a76933255fe6fc42cd2f93716461194be87cab7b1ae4e4c010e1336f0e8ef77c",
+      "docs/legacy_20261021/MAIN_AUX_INTEGRATION_REVIEW_20261021.md": "409b3434ef93eee90014f2604f5e4637a99c3989db6c9757906495996459f93c",
+      "docs/legacy_20261021/main_aux_sorting_README.md": "7f1dcb633630e43e579bff40cdfaecdd3c484084b912d92889c49ed56815fa04",
+      "docs/legacy_20261021/README.md": "90b3135eaed15d623a86dced5bea943a85e9088bcdfee72b55588852027308bd",
+      "docs/legacy_20261021/S1_FIX_20261021.md": "650ae3b0969e9288de11dab502444df7dcb715edbb79a9cdb91967cad6a52b08",
+      "docs/legacy_20261021/TRANSFER_6000_FIX_20261021.md": "6f7e4d020667cba9b59c20e18209567001edfec0c0b8680950c0d6cdf98b74a5",
+      "sorting/bench/aux_sensorless_main_bridge_D11/AuxConveyor.h": "6390a6b5859bb03fca48fa7ea1e6934a162c357f45d6aa91ade1b030dba9bd36",
+      "sorting/bench/aux_sensorless_main_bridge_D11/aux_sensorless_main_bridge_D11.ino": "73d6233b09202a3db1796334550d33ada1e28e0c1d17467df370ff291b663fe7",
+      "tests/final_handoff/label_side.cpp": "54d37660d4c7657080acf83b1700398a1cd0c1b6ea5aa668908f469704aa4321",
+      "tests/final_handoff/README.md": "c68f0a67da73b870d0d81ed51f1cd090aed66be42f15871d45c404058d312c08",
+      "tests/final_handoff/run_checks.cmd": "e900186f03e314f838ad92b1e7ec442d56dc082c5bd4b998e7ee6ab6ab6a617a",
+      "tests/final_handoff/smoke.cpp": "bb823e6fb7be4bf0f639cf70256cfa1c82fc37a721c6cf34bfdc7a3bac2b8709",
+      "tests/bench/main_sorting/test.cpp": "8c5503136c5b8ce5acd2413123a6ba0e1b803319565694b5bdacf6d2d7ae2b90",
+      "tests/bench/main_sorting/stubs/Arduino.h": "f87494941f6058e14d10fc39d82538bf7443ca5619b1163fbed4919b11ed8399",
+      "tests/bench/main_sorting/stubs/Servo.h": "8e08f3a5158b44cf4a2b2c664c15c54436c4e50e494914e6624307db1e3a340a",
+      "tests/bench/main_sorting/stubs/avr/pgmspace.h": "c4393d01945a4374673e04993db2ddc76b4fd27f345904d795a7f353fb993ebb",
+      "tests/integration/main_aux_sorting/repro_sensor_servo_guard.cpp": "836a421241be6b9aa77a12a4cc0d2aec8ab55f6f0702eddf2de42cf5bc1ca269",
+      "tests/integration/main_aux_sorting/test.cpp": "a82b0d69ceef556294d1bb924662a873a5a53ef48a85d17a8dd6913c53513197",
+      "tests/integration/main_aux_sorting/test_s1_beam_guard.cpp": "6d5ce58ae8cb2f55706c5b327200f04bf616f3f656fe7339e0224bb72e99b259"
+    }
+  },
+  "origin": "Latest MFC4758be3 with FINAL-01 imports retained; no new teammate source copy in FINAL-02",
+  "protected": "All other FINAL-01 baseline source files and original workspaces checked with final02_preservation.py",
+  "report": "docs/FINAL02_REPORT_20261022.md",
+  "function_index": "docs/FINAL02_CHANGE_INDEX.md"
+}

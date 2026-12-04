@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup><OpenCvRoot Condition="'$(OpenCvRoot)'==''">C:\opencv\build</OpenCvRoot></PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalIncludeDirectories>$(MSBuildThisFileDirectory)include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>MOBLE_PC_INTEGRATION;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <AdditionalLibraryDirectories>$(MSBuildThisFileDirectory)..\..\build\pc\$(Configuration);$(OpenCvRoot)\x64\vc16\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>pc_integration.lib;winhttp.lib;ole32.lib;bcrypt.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies Condition="'$(Configuration)'=='Debug'">opencv_world4130d.lib;pc_integration.lib;winhttp.lib;ole32.lib;bcrypt.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies Condition="'$(Configuration)'!='Debug'">opencv_world4130.lib;pc_integration.lib;winhttp.lib;ole32.lib;bcrypt.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <Target Name="CopyIntegrationOpenCv" AfterTargets="Build">
+    <Copy Condition="'$(Configuration)'=='Debug'" SourceFiles="$(OpenCvRoot)\x64\vc16\bin\opencv_world4130d.dll" DestinationFolder="$(OutDir)" />
+    <Copy Condition="'$(Configuration)'!='Debug'" SourceFiles="$(OpenCvRoot)\x64\vc16\bin\opencv_world4130.dll" DestinationFolder="$(OutDir)" />
+  </Target>
+  <Target Name="CopyDefaultHmiConfiguration" AfterTargets="Build"
+          Condition="'$(MSBuildProjectName)'=='ManufacturingHMI'">
+    <!-- Keep operator edits on rebuild; only seed a missing executable-side INI. -->
+    <Copy SourceFiles="$(MSBuildThisFileDirectory)config\mfc.default.ini"
+          DestinationFiles="$(OutDir)ManufacturingHMI.ini"
+          Condition="!Exists('$(OutDir)ManufacturingHMI.ini')" />
+  </Target>
+</Project>

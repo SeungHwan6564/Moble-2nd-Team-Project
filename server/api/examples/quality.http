@@ -1,0 +1,32 @@
+﻿@server = http://127.0.0.1:5000
+@alertId = 1
+
+### 임시 정책: 최근 60분·유효 100제품·주의 3%·점검 5%. 운영 기준 확정 아님.
+### 기본 비활성. QualityMonitoring.Enabled=true일 때 조회 가능.
+GET {{server}}/api/v1/quality/summary
+
+### 활성 알림 조회. GET은 알림을 생성하지 않음.
+GET {{server}}/api/v1/quality/alerts?status=active&limit=50
+
+### 즉시 평가·DB 기록. InspectionStorage.Enabled=true와 쓰기 권한도 필요.
+POST {{server}}/api/v1/quality/evaluations
+
+### 확인은 읽음 처리. 재전송할 때 같은 UUID·본문을 유지.
+POST {{server}}/api/v1/quality/alerts/{{alertId}}/acknowledgements
+Content-Type: application/json
+
+{
+  "request_id": "0123456789abcdef0123456789abcdef",
+  "actor": "시험 담당자",
+  "note": "알림 내용 확인"
+}
+
+### 해제는 별도 행동이므로 새 UUID 사용. 검사 기록·비율은 초기화되지 않음.
+POST {{server}}/api/v1/quality/alerts/{{alertId}}/resolutions
+Content-Type: application/json
+
+{
+  "request_id": "1123456789abcdef0123456789abcdef",
+  "actor": "시험 담당자",
+  "note": "관련 공정 확인 후 시험 알림 해제"
+}

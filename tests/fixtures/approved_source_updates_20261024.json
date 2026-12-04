@@ -1,0 +1,44 @@
+{
+  "vision/runtime/automatic/camera_frames.cpp": {
+    "original_sha256": "d6980080bccdfe1c9cf0fe576b05960b3c585111a2e5c44a0e04825e6dd33d4f",
+    "original_normalized_sha256": "cebaceaaec1aa74110f4b21c662e0a35d47ec8700ad6ff1a0723544c5333fc2a",
+    "sha256": "cefd9c3ab6bf13f783d40440a1d6913bb696703a3b9dacdfe4c6007bd199b4e2",
+    "reason": "User-approved existing image transfer + current passage UI + UNKNOWN HOLD integration; original relocation evidence preserved"
+  },
+  "vision/runtime/automatic/http_result_client.cpp": {
+    "original_sha256": "e61805c59974fad1885282d79fcf8d6e7e12a366c8708708042f3593d732417f",
+    "original_normalized_sha256": "3da8898270144dde635575405b143e6ebb27e32f2ebd22037bdebdf1344814b8",
+    "sha256": "9c7c9c74503be3320bf465866d2975a78e2e1f3d17ab5ea7669b56feb07c9887",
+    "reason": "User-approved existing image transfer + current passage UI + UNKNOWN HOLD integration; original relocation evidence preserved"
+  },
+  "vision/runtime/automatic/outbox.cpp": {
+    "original_sha256": "d755938c425d5fa57aaa499a724ffb61c95521399c8c80bb115de0b2b6748dbb",
+    "original_normalized_sha256": "a6d076f3a8c73b20de1c88a1f02602de80740cd45c976c959ed448bd22b012d1",
+    "sha256": "0195ff70bca84708ba37250de6e11f70e63045d27e2baedfb55a9f6a2a80dd6a",
+    "reason": "User-approved existing image transfer + current passage UI + UNKNOWN HOLD integration; original relocation evidence preserved"
+  },
+  "vision/runtime/automatic/submission.cpp": {
+    "original_sha256": "7afc81e54ea577382d991c225fdad0f7e14ed69a7f6727cbb65c8c891de3d813",
+    "original_normalized_sha256": "4af5ee7e76a7acf1719f40813f2c55dcc8c9a90dd04a6677a880a6546471458f",
+    "sha256": "03a310ecff934a6240ba440e501285d9857f0b58e419eccff2ee30e31683c6e3",
+    "reason": "User-approved existing image transfer + current passage UI + UNKNOWN HOLD integration; original relocation evidence preserved"
+  },
+  "vision/runtime/automatic/yolo_top_inspector.cpp": {
+    "original_sha256": "b6da96a94525a7f707bdb95574ce11e6839842b4deabc965ccbdfaaa18d80ca8",
+    "original_normalized_sha256": "a523911d94d00b92ba5d6c3ea491257787a9ef8fa3e38fbd3ed2f170c076f7d7",
+    "sha256": "a1f22bb4c5bcdc48b9d9333e11da9c3469814219473ee10e07710101df8ca799",
+    "reason": "User-approved existing image transfer + current passage UI + UNKNOWN HOLD integration; original relocation evidence preserved"
+  },
+  "vision/runtime/camera_capture/top_inspection_result.h": {
+    "original_sha256": "5f372c1cfb40911a4e8062d81324c8260ea3b9550a8016936903bbfb9b2530a5",
+    "original_normalized_sha256": "85da0b01edcf504149e1f12b0de325cc5e4410de18c6d30c8d8878649dea4d70",
+    "sha256": "6376fb5f1d4e793905cf76e492ace125ff945b8b61f2ac09f437f8240d376f59",
+    "reason": "User-approved existing image transfer + current passage UI + UNKNOWN HOLD integration; original relocation evidence preserved"
+  },
+  "vision/runtime/side_inspection/app.h": {
+    "original_sha256": "b50cf585f0b6747999950d4442eebeb150564bf6a13a2065d86d0e4f3fe8097d",
+    "original_normalized_sha256": "98b84cbd0cb95b19ac52b5485007e558301c4b2b39e50f58e5a7963080b53206",
+    "sha256": "d711926308202a05331522754d92d62308125795351aaaa54fa62e9a9190fea9",
+    "reason": "User-approved existing image transfer + current passage UI + UNKNOWN HOLD integration; original relocation evidence preserved"
+  }
+}

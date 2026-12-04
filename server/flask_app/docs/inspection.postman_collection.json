@@ -1,0 +1,53 @@
+{
+  "info": {
+    "name": "Flask web via ASP.NET Core - read only",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:5001"
+    },
+    {
+      "key": "passageId",
+      "value": "1"
+    }
+  ],
+  "item": [
+    {
+      "name": "Web health",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/health"
+      }
+    },
+    {
+      "name": "API DB read readiness",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/ready"
+      }
+    },
+    {
+      "name": "Separate API and DB status",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/dashboard/connection"
+      }
+    },
+    {
+      "name": "Latest database passage",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/dashboard/passages/latest"
+      }
+    },
+    {
+      "name": "Database passage by ID",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/dashboard/passages/{{passageId}}"
+      }
+    }
+  ]
+}

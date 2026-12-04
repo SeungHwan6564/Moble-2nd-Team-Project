@@ -1,0 +1,1859 @@
+{
+  "at": "2026-10-23T10:30:58.004220+09:00",
+  "baseline": "UI_MCU_BASELINE_20261023.json",
+  "changed_or_added": [
+    {
+      "path": "AGENTS.md",
+      "status": "modified",
+      "sha256": "f1205ce13bf6690b277c1cfe092c307dfe6d6631ff902f2cbce0e8512e0e99ff",
+      "before_sha256": "6956dbc237c34a0011301d70c0e5ffcd1a33b6f3d6a7bf7b53601c72efefbc9c",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "status": "modified",
+      "sha256": "b19eb63d94eab17b888ee9d69c174a40f0cfc3309d4f8fee8872cf2646216c3f",
+      "before_sha256": "c24f704094b3145384427562028a16b27399223b06e619839f60d6bdfacc9d36",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "README.md",
+      "status": "modified",
+      "sha256": "decdbd92647bec16485b47c3eaad26d3cade8f5ab9a4b03bb70db16d0800b4aa",
+      "before_sha256": "6b76a4a146bbad9d9944b5265f5adf621e351b81bb0eebaf255160dd3657c8ca",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "archive/standalone/README.md",
+      "status": "added",
+      "sha256": "57c8a7f4f576c9f50709bb958e7c39173ab3bb3513aed11130ac057fab9252f1",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "archive/standalone/arduino/bench/main_sorting_test/README.md",
+      "status": "added",
+      "sha256": "87fbff4cb774263f9acf72b35d731fbc4b500192e79c1d3d9a27ae3935c42029",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "archive/standalone/arduino/bench/main_sorting_test/main_sorting_test.ino",
+      "status": "added",
+      "sha256": "9552f2fefa6a64f246dbaa68d514fcad65d64f39225f75834293fdcde05d8491",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "archive/standalone/arduino/manual_v03_20261023/README.md",
+      "status": "added",
+      "sha256": "2d4a3b9d3cb0c79c889a36bdc5bea5ae075175ab8fda6748a9e16a794a5fd3c4",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "archive/standalone/sorting/bench/aux_sensorless_main_bridge_D11/AuxConveyor.h",
+      "status": "added",
+      "sha256": "f39ec79ce5703218b9a04c40aa1c50a6ac0a444964eed9ef60f35f73436b5897",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "archive/standalone/sorting/bench/aux_sensorless_main_bridge_D11/MAIN_INTEGRATION_EXAMPLE.cpp.txt",
+      "status": "added",
+      "sha256": "715218330ba972f0b9d8c0f121a67c0d97d6922cff99e115075c5cf7cd810e0f",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "archive/standalone/sorting/bench/aux_sensorless_main_bridge_D11/README_FIRST_한국어.md",
+      "status": "added",
+      "sha256": "e8600a378677de500b4545be4038f312699c4e3a25b323db5f3543d64d36543f",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "archive/standalone/sorting/bench/aux_sensorless_main_bridge_D11/aux_sensorless_main_bridge_D11.ino",
+      "status": "added",
+      "sha256": "1f0cf8531e3f1ce09423c97a96bb107a93f9fc5b649401f57a3c27aefd643d91",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "archive/standalone/tests/bench/main_sorting/README.md",
+      "status": "added",
+      "sha256": "6e7f70ec764ba88e7fab3d6e975e99845143ed877daae2a2bd800a6fd012cc76",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "archive/standalone/tests/bench/main_sorting/stubs/Arduino.h",
+      "status": "added",
+      "sha256": "d4f687bbaafcea1fb2dd46433c4d7f39174c408cb04aedc18db0816d1772eb7a",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "archive/standalone/tests/bench/main_sorting/stubs/Servo.h",
+      "status": "added",
+      "sha256": "e3fd904dff5cad92379f2e486655572ec74618ef0aeb8bd8ad7da8cb15f552e2",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "archive/standalone/tests/bench/main_sorting/stubs/avr/pgmspace.h",
+      "status": "added",
+      "sha256": "4661c66d07b9d4c1d2f364fc096ec4ede8f0593cd0644d14205f42910c1b6127",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "archive/standalone/tests/bench/main_sorting/test.cpp",
+      "status": "added",
+      "sha256": "3777b4f218840dcd014958b11bed4792b7c57a773bcd66f204feacf870b5d329",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "archive/standalone/vision/camera/README.md",
+      "status": "added",
+      "sha256": "400dd9dec19e0b4c9b3f433bf1eb89e1958b8261785ed49ac619bed74faf163b",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "archive/standalone/vision/camera/top_camera.cpp",
+      "status": "added",
+      "sha256": "cca4fe6e3bdc39c157c187d049f1f811ba09c7df4349b9345bcfac2a4a0216b2",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": [
+        "Mat::zeros"
+      ]
+    },
+    {
+      "path": "archive/standalone/vision/camera/top_capture.h",
+      "status": "added",
+      "sha256": "48f07f84e3ee73c8555fa9ecc6a3cc8a2ad7e171c880d1c1b100ca2240a546c4",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "archive/standalone/vision/camera/top_delivery.cpp",
+      "status": "added",
+      "sha256": "129635df6df37fdec8de041e3b5d04360af6a506a2dd752d3245c95e40d9c5d8",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "archive/standalone/vision/side_opencv/CMakeLists.txt",
+      "status": "added",
+      "sha256": "c81797bd07b718886dc97c6aac69d58677f4aa0c2f743d9a1349bf3f2772c92c",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "archive/standalone/vision/side_opencv/README.md",
+      "status": "added",
+      "sha256": "a850a317c9958970508f5b0d1c62287d253c107a66a7edf042780ab7fdf64051",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "archive/standalone/vision/side_opencv/camera_config.ini",
+      "status": "added",
+      "sha256": "bc8fb4a46f727320adc788b097663ad3320cac8bbe90223692733627d99222bb",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "archive/standalone/vision/side_opencv/inspect_images.cpp",
+      "status": "added",
+      "sha256": "fbb90baf35150d05cbfc3d6dc6f8b7102e7b6f8a1f9e8b5843799baf76605d61",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "archive/standalone/vision/side_opencv/side_inspection/app.h",
+      "status": "added",
+      "sha256": "b50cf585f0b6747999950d4442eebeb150564bf6a13a2065d86d0e4f3fe8097d",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "archive/standalone/vision/side_opencv/side_inspection/camera.cpp",
+      "status": "added",
+      "sha256": "5ad463eaec91bc7538b2e15644dc3bded74dce5dbdd3d1e3a6d5f009982ab36c",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": [
+        "Mat::zeros"
+      ]
+    },
+    {
+      "path": "archive/standalone/vision/side_opencv/side_inspection/image_tools.cpp",
+      "status": "added",
+      "sha256": "080adf5dd6ea3750e9f769fcf37cc1ccbb7962fb23f407c6ff733bc503ae66dc",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": [
+        "Mat::zeros"
+      ]
+    },
+    {
+      "path": "archive/standalone/vision/side_opencv/side_inspection/inspection.cpp",
+      "status": "added",
+      "sha256": "208e8090d9f45e91715f8d3b080e89d0f7ea65ceeb5ac0a8798d22e13c712627",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": [
+        "Mat::zeros"
+      ]
+    },
+    {
+      "path": "archive/standalone/vision/side_opencv/side_inspection/storage.cpp",
+      "status": "added",
+      "sha256": "9b9d292768804a5d9a6936ad9330d45b0a727faf4d313e63adf14a6979e83f35",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "arduino/bench/main_sorting_test/README.md",
+      "status": "modified",
+      "sha256": "ca4f4f94bf88a4ac6aeaedcca8d7580f83e9d3cc548d4b6eb68564d81ddcff67",
+      "before_sha256": "87fbff4cb774263f9acf72b35d731fbc4b500192e79c1d3d9a27ae3935c42029",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "arduino/bench/main_sorting_test/main_sorting_test.ino",
+      "status": "modified",
+      "sha256": "26eb24220579f84cfbba1ed3c5106067f3ce6104626b73b7a2727e0d68d018b0",
+      "before_sha256": "9552f2fefa6a64f246dbaa68d514fcad65d64f39225f75834293fdcde05d8491",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "arduino/integration/main_aux_sorting/MainAuxController.cpp",
+      "status": "added",
+      "sha256": "a7ea8a8abcfe07a4797671d17fb06473a8258724d28d68d63ea53ea6833a538a",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": [
+        "AuxCore::auxIsDone",
+        "AuxCore::auxIsPrepared",
+        "AuxCore::auxIsReady",
+        "AuxCore::auxUpdate",
+        "AuxCore::beltIdle",
+        "AuxCore::elapsedMs",
+        "AuxCore::handleLine",
+        "AuxCore::mainAuxEmergencyCancel",
+        "AuxCore::mainAuxMotorFinished",
+        "AuxCore::mainAuxOnClassified",
+        "AuxCore::mainAuxOnHandoffEvent",
+        "AuxCore::mainAuxOperatorConfirmedEmpty",
+        "AuxCore::mainAuxReadyForHandoff",
+        "AuxCore::setup",
+        "AuxCore::stopAll",
+        "MainCore::auxiliaryReady",
+        "MainCore::badInput",
+        "MainCore::benchEditable",
+        "MainCore::elapsedMs",
+        "MainCore::halt",
+        "MainCore::handleLine",
+        "MainCore::number",
+        "MainCore::printStatus",
+        "MainCore::queueLog_P",
+        "MainCore::routeName",
+        "MainCore::serviceAxes",
+        "MainCore::serviceControl",
+        "MainCore::setup"
+      ]
+    },
+    {
+      "path": "arduino/integration/main_aux_sorting/MainAuxController.h",
+      "status": "added",
+      "sha256": "bb517629802a5841e00809b64459edd20261951cab9ee1c2fc960f161af860fd",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "arduino/integration/main_aux_sorting/ManualControl.inc",
+      "status": "added",
+      "sha256": "a14215c8aadc57cb38bab103d2e3c5bb168334ff4b78afa5de0e12dbabed16a8",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "arduino/integration/main_aux_sorting/README.md",
+      "status": "added",
+      "sha256": "8fc172c9522b605e6ced4337dc96bfb04d6ff3914292ff1e7a4791ce3a35bcbf",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "arduino/integration/main_aux_sorting/Settings.h",
+      "status": "added",
+      "sha256": "b20a398fc9effb6d847ae6c84af8fdfe3085ed6433070b187306d4641417a418",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "arduino/integration/main_aux_sorting/compile.ps1",
+      "status": "added",
+      "sha256": "4ac56b93c4fcbe2bff7d9637b71ce0adc9994e437e6c86ac8f4b274b2e9fbe78",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "arduino/integration/main_aux_sorting/main_aux_sorting.ino",
+      "status": "added",
+      "sha256": "4db577353339e4c47d6490d1a8b3a6e2a01b12c3f0fec856ed9a50d4eca68953",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "arduino/manual_v03_20261023/README.md",
+      "status": "added",
+      "sha256": "a9439dea959b09d8f39685467d1c6805d97fe855f6c1bbcffd555568465c6f4a",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "docs/DECISIONS.md",
+      "status": "modified",
+      "sha256": "dd9b9c8b77b9eaaa1ca672d382839f737c394137ec6b77672a1096099a38917c",
+      "before_sha256": "321a688df7b16cef5d9c20c520fd986d32f8e26a17c6f01f09b3447fe8095462",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "docs/GITHUB_WORKFLOW.md",
+      "status": "modified",
+      "sha256": "1a79f52f8d123d21ecffc0ad293ffd140a4c17a4818a1d0c8206ca326199a963",
+      "before_sha256": "c5fbd96f71ffb3ff0b973973a626fd595fc29ed4ab320f229b6aa04e7516089a",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "docs/HANDOFF.md",
+      "status": "modified",
+      "sha256": "304e8b858afa0bf6a27a3fdfd4311812bd0d1151de5e560c9d78e3942c1b08c7",
+      "before_sha256": "8e9347bf8545c9b9b8a3b49927aa2ceb11d006637282fe362937a5b6336ce26e",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "docs/INTEGRATION_CHANGELOG.md",
+      "status": "modified",
+      "sha256": "8e895f0457174d25a9bbef3ef11c00ee12e8f9a00ee30185c9151cc7503b7c19",
+      "before_sha256": "912dbbf4bbd4b88ace38b2e9679c100493b1f2749895f9bccbb020f88db39f7f",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "docs/MANUAL_CONTROL_BASELINE_20261023.json",
+      "status": "added",
+      "sha256": "4b0ec5cc8cab715a42e3f1a4c45e6fb292650e9e9395981b08a1265b8f748f40",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "docs/MFC_MANUAL_CONTROL_20261023.md",
+      "status": "added",
+      "sha256": "f985007100b13a2383c6c668f8bf89788e168dee342ec61366379a5e709828a3",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "docs/MFC_MANUAL_DEPLOYMENT_20261023.md",
+      "status": "added",
+      "sha256": "224cb9511711c1486dc5f9dfd80e10133095eb77e9ba54a0a34be0e86a7fa1cd",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "docs/MFC_쉬운_사용설명서_20261023.md",
+      "status": "added",
+      "sha256": "8cc101d86548119262cd4ac0f20ff8032289bdc5f8961256177db2a1a4d8eede",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "docs/MFC_화면항목_검토_20261023.md",
+      "status": "added",
+      "sha256": "494bda68be254776ea361823eebf3e53522272cbd82068254df040df74ed71a7",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "docs/SOURCE_LAYOUT.md",
+      "status": "added",
+      "sha256": "33681f82698c6229da50ca7a3abe447d94e941a9d84f481e27586490063cd6f0",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "docs/UI_MCU_BASELINE_20261023.json",
+      "status": "added",
+      "sha256": "39e3f3a71a7e8f668da5157d7e544572e03d72d4a9ccd0a4b9daa2a91e3d742f",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "docs/UI_MCU_INTEGRATION_20261023.md",
+      "status": "added",
+      "sha256": "c3f1cb29708f407a1102393981cbb7fc1bfafaf10d4dfb2ed3a2f8c7d20f35a6",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "docs/images/mfc-ui-20261023/advanced.png",
+      "status": "added",
+      "sha256": "8dd40dcdee57c64eee3f205a35826c23ec6a3c9fcfedd51259819e2b22b0a730",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "docs/images/mfc-ui-20261023/environment.png",
+      "status": "added",
+      "sha256": "cace290c3fd85e8f9f12bceb1e7f2c6aa0097fdda889b6f11a028afc738b2418",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "docs/images/mfc-ui-20261023/manual.png",
+      "status": "added",
+      "sha256": "34624b3f84b635347b6e381961004069f4ccd9f3c9634e24980e3d1a1487e082",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "docs/images/mfc-ui-20261023/operation.png",
+      "status": "added",
+      "sha256": "c8e8f68f039d6bf46dc40a537c78ca46a41ec0b40a1e191ed6daca51fafcefef",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "docs/images/mfc-ui-20261023/settings.png",
+      "status": "added",
+      "sha256": "58e2da0ad6aca4a361917d262d1c096944fc7351863497cba286f510784734a4",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "docs/images/mfc-ui-20261023/work-recipe.png",
+      "status": "added",
+      "sha256": "b8f08002e479f65e06d7c51b7586f1cd2bb967eb1120dcf8ac9d09a8ef463c12",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "docs/양승희_MFC_최종통합_변경전달_20261023.md",
+      "status": "added",
+      "sha256": "0283c78d1ef9e85e09765ea47df39ed422c3f5a226a8729597732ee0b4914ee5",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "integration/pc/CMakeLists.txt",
+      "status": "modified",
+      "sha256": "e5d211cb7f01469b3b5f9acc827df8454af412b281315403b1bd5c17c368a31e",
+      "before_sha256": "5e6398ce4f7daf464def08b0462bc518642bd76b2d2fc803c0158814d9a7a7d5",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "integration/pc/MfcIntegration.props",
+      "status": "modified",
+      "sha256": "a580a5176ecd7dd5d5b223fbe0345ad971fd46e75550f1ff66c1a0d565f2eeca",
+      "before_sha256": "01a86f66d47dd5b15d17e7e4ee6c393455665a631a95c99ac796245ad8d78c89",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "integration/pc/README.md",
+      "status": "modified",
+      "sha256": "0084e45cc71453009bbd0ca3063922aa05e4dcecefabe970bcb90a99c9cf504f",
+      "before_sha256": "4bd0055838e6f9305db1e7b53f8e4d70a8e34be4b53b1a0ad712712014406ecb",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "integration/pc/SOURCES.json",
+      "status": "modified",
+      "sha256": "37ff8d7086de6860e720af83ace3cf9fe6dfd703c1dbcee723759a933c3357cc",
+      "before_sha256": "db6323b9b69c4072600c5102abb0a9e36df7ba9c63507e085c4c9158b637ad2e",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "integration/pc/config/mfc.default.ini",
+      "status": "added",
+      "sha256": "52f7006a44e77c2694ff40778ea273aea47dd1eda8a6825d8f49e4993207ebce",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "integration/pc/tests/run_mfc_checks.cmd",
+      "status": "modified",
+      "sha256": "ce5933fbd77b5ff18a939c4404be2e69e9f5a5367c92d7158d9b475df7f85299",
+      "before_sha256": "1e4f0e06bb588480d97ac2992c428772928c70751e77ec32c34bcefd2f20af09",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Communication/CSerialManager.cpp",
+      "status": "modified",
+      "sha256": "b0344aae112f1ad649101e5af228cd776c03a27e3ab81ac50b1603f7ae54deca",
+      "before_sha256": "b397af7375aba1bf3e1941b5a55cf33cfdcc495efb8971edb41db0de27c4be9f",
+      "zip_sha256": "891bc3ed52350c109c418b92483cb5fa78c91683e28d7cb539f0e9b9fab47f4e",
+      "source": "ZIP UI + integrated runtime / documented merge",
+      "functions": [
+        "CJsonLinesFramer::Append",
+        "CJsonLinesFramer::BufferedBytes",
+        "CJsonLinesFramer::CJsonLinesFramer",
+        "CJsonLinesFramer::Reset",
+        "CSerialManager::AcknowledgeRecovered",
+        "CSerialManager::ArmInspection",
+        "CSerialManager::CSerialManager",
+        "CSerialManager::Connect",
+        "CSerialManager::Disconnect",
+        "CSerialManager::DrainEvents",
+        "CSerialManager::Fail",
+        "CSerialManager::FrameReceivedBytes",
+        "CSerialManager::IsConnected",
+        "CSerialManager::LastError",
+        "CSerialManager::Push",
+        "CSerialManager::Run",
+        "CSerialManager::SendInspectionResult",
+        "CSerialManager::SendLine",
+        "CSerialManager::SendPriorityStop"
+      ]
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Communication/CSerialManager.h",
+      "status": "modified",
+      "sha256": "0bc6aee266043cf850625e459a6ceef0f7850c27ee6242999cfe7b09df5ec32b",
+      "before_sha256": "837be610731284a99ac68b1b4ab7632dffbf1effbf71fea1b2d4cd59a2d20885",
+      "zip_sha256": "17a51750abbd5d65a7a8b1cd72e976eccdb74721bdfbf6f28816b54ed2fb05da",
+      "source": "ZIP UI + integrated runtime / documented merge",
+      "functions": []
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Core/CCommandManager.cpp",
+      "status": "modified",
+      "sha256": "af72d7a588596dd2954d3e30e7b37ec392e7cf40b9c68559709837e8e94a6626",
+      "before_sha256": "94a6a9674d7a38ccb053f27c01b1bc9bb3751d338ede4d95b0bfa439d44ad864",
+      "zip_sha256": "6a12a2f33c67101ecfd4afb1ae6d0e69e83a41604548550d0746ba7cace348b7",
+      "source": "ZIP UI + integrated runtime / documented merge",
+      "functions": [
+        "CCommandManager::ApplySimulatedStatus",
+        "CCommandManager::CCommandManager",
+        "CCommandManager::CanSubmit",
+        "CCommandManager::CheckRequest",
+        "CCommandManager::IsPending",
+        "CCommandManager::Last",
+        "CCommandManager::ObserveReal",
+        "CCommandManager::ObserveSerialEvent",
+        "CCommandManager::RealBlockedReason",
+        "CCommandManager::Reject",
+        "CCommandManager::Submit",
+        "CCommandManager::SubmitReal",
+        "CCommandManager::Tick",
+        "CCommandManager::Unknown"
+      ]
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Core/CCommandManager.h",
+      "status": "modified",
+      "sha256": "69d4cecbd06ea06818533a71951ed267a721ced019a4aac1a07b15c334e6cf53",
+      "before_sha256": "7f502927f15f9b06e365193b18138b1294092c7f3e85e27a0a89e16f4ff525cf",
+      "zip_sha256": "2241fbc07561a5e0ee1ba432f565ab721a15d0e88015103b928eaf2ca388c165",
+      "source": "ZIP UI + integrated runtime / documented merge",
+      "functions": []
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Core/CDataManager.cpp",
+      "status": "modified",
+      "sha256": "b99fde0f01ea389912736b735a411e4a3599bca13493622b7341aba1dce5b306",
+      "before_sha256": "edf8c6daccd24e1f63490ec76ee3fd63a1a84a72e0915da92c60d443d0f80e4d",
+      "zip_sha256": "793d3bd0e8b0ecf00b6c78b5f119c4ff957c35c279508579efded7ee5dd29018",
+      "source": "ZIP UI + integrated runtime / documented merge",
+      "functions": [
+        "CDataManager::AcknowledgeDemoAlert",
+        "CDataManager::AddEnvironmentAudit",
+        "CDataManager::ApplyDemoRecipe",
+        "CDataManager::ApplyEnvironmentLine",
+        "CDataManager::ApplyMegaMessage",
+        "CDataManager::ApplyPreparationReport",
+        "CDataManager::ApplyWorkOrderEvent",
+        "CDataManager::AutomaticProductRecipes",
+        "CDataManager::AutomaticRecipesBlockedReason",
+        "CDataManager::CDataManager",
+        "CDataManager::Camera",
+        "CDataManager::CameraFresh",
+        "CDataManager::CanChangeJob",
+        "CDataManager::CaptureInspectionWork",
+        "CDataManager::CheckDemoApi",
+        "CDataManager::ConnectWorkOrders",
+        "CDataManager::DisconnectCamera",
+        "CDataManager::DisplayProductType",
+        "CDataManager::ExpectMegaSession",
+        "CDataManager::ExpireSerialStatus",
+        "CDataManager::ExpireWorkOrder",
+        "CDataManager::FinishDemoJob",
+        "CDataManager::InvalidateMegaPreparation",
+        "CDataManager::LastConfirmedInspection",
+        "CDataManager::LoadLocalWorkRecipes",
+        "CDataManager::Log",
+        "CDataManager::ManualBlockedReason",
+        "CDataManager::MarkSerialStopRequested",
+        "CDataManager::MarkSerialStopWritten",
+        "CDataManager::MegaOutputsOff",
+        "CDataManager::MegaPreparationBlockedReason",
+        "CDataManager::PublishCameraFrame",
+        "CDataManager::ReleaseAfterMegaClear",
+        "CDataManager::ResetMegaPreparation",
+        "CDataManager::SaveDemoAction",
+        "CDataManager::SelectedAlert",
+        "CDataManager::SelectedInspection",
+        "CDataManager::SetApiConnected",
+        "CDataManager::SetMcuConnected",
+        "CDataManager::SetSerialLink",
+        "CDataManager::StartBlockedReason",
+        "CDataManager::StartDemoJob",
+        "CDataManager::WorkBlockedReason",
+        "CDataManager::WorkMutationBlockedReason",
+        "Environment::TryParseLine"
+      ]
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Core/CDataManager.h",
+      "status": "modified",
+      "sha256": "2ff627119f4d3c276a0b6780c6defe0df85a0f25b58b749da10accd4e3e5253a",
+      "before_sha256": "466e19d0fbe3bec48bdb25374266521c79e3c5eb21e89553e6568ef2b9545d76",
+      "zip_sha256": "8731c62df683d947f23a8b6d39301eeed9575887738e6afab487442b78c990a4",
+      "source": "ZIP UI + integrated runtime / documented merge",
+      "functions": []
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Core/COperatorSequence.cpp",
+      "status": "added",
+      "sha256": "df5fc19baa90a75cdf802c8d365de13c6e5a5f032e3e9b5687690bf1fd2f71c4",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": [
+        "CCommandManager::AdvanceOperatorAction",
+        "CCommandManager::BeginOperatorAction",
+        "CCommandManager::CanBeginOperatorAction",
+        "CCommandManager::EndOperatorAction"
+      ]
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Core/CQualityMonitor.cpp",
+      "status": "added",
+      "sha256": "bbf2196b735316450800e49d69c5e941dbb801ceec53c3efd335fa8c5b1c5977",
+      "before_sha256": null,
+      "zip_sha256": "bbf2196b735316450800e49d69c5e941dbb801ceec53c3efd335fa8c5b1c5977",
+      "source": "ZIP exact",
+      "functions": [
+        "CQualityMonitor::Acknowledge",
+        "CQualityMonitor::CQualityMonitor",
+        "CQualityMonitor::ClearDisplay",
+        "CQualityMonitor::Expire",
+        "CQualityMonitor::MarkUnavailable",
+        "CQualityMonitor::Publish",
+        "CQualityMonitor::RemovePending",
+        "CQualityMonitor::SetSourceConnection",
+        "CQualityMonitor::TryPop",
+        "CQualityMonitor::UnreadCount",
+        "CQualityMonitor::UpdateNotice"
+      ]
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Core/CQualityMonitor.h",
+      "status": "added",
+      "sha256": "ca0ed81b009e051eceac6107c764f952ea5d0852b720441ee0e6adc754061873",
+      "before_sha256": null,
+      "zip_sha256": "ca0ed81b009e051eceac6107c764f952ea5d0852b720441ee0e6adc754061873",
+      "source": "ZIP exact",
+      "functions": []
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Core/CStartupConfiguration.h",
+      "status": "added",
+      "sha256": "dc67da44e45a4f9be6e700dee5129bd83fc009e81a915dbd967d8d01059e3157",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CAdvancedMcuDlg.cpp",
+      "status": "added",
+      "sha256": "9f99cb2f973a7cbb7bdd31ada5eae223161067693deea7d1ed30c8772b0541a8",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": [
+        "CAdvancedMcuDlg::CAdvancedMcuDlg",
+        "CAdvancedMcuDlg::OnCommand",
+        "CAdvancedMcuDlg::OnInitDialog",
+        "CAdvancedMcuDlg::Open",
+        "CAdvancedMcuDlg::Refresh",
+        "CDialogEx::OnCommand",
+        "CDialogEx::OnInitDialog",
+        "Hmi::Font"
+      ]
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CAdvancedMcuDlg.h",
+      "status": "added",
+      "sha256": "6f98d789b32cf9f15fa677f8209b507aa77c589b82fdb06c9bf64a8307fd7d26",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CConfigDlg.cpp",
+      "status": "modified",
+      "sha256": "8189425a5df345ad87a5f9d4124ab9dca041cf5211f5a4c5f59091040f2a74cc",
+      "before_sha256": "78c59035825bbe200d52e08ad58522ddc5d7d16dd7c48fd05ac1765b884544da",
+      "zip_sha256": "ac6720a1f7b0aceb1db83c12aa7ac480224616f4d39ef3673498a1922e0a25d9",
+      "source": "ZIP UI + integrated runtime / documented merge",
+      "functions": [
+        "CApiClient::ValidateBaseUrl",
+        "CConfigDlg::ArrangeManual",
+        "CConfigDlg::Build",
+        "CConfigDlg::CConfigDlg",
+        "CConfigDlg::CloseSerial",
+        "CConfigDlg::NotifyParent",
+        "CConfigDlg::OnAdvancedCommand",
+        "CConfigDlg::OnApiStop",
+        "CConfigDlg::OnApiTest",
+        "CConfigDlg::OnManualChanged",
+        "CConfigDlg::OnMcuConnect",
+        "CConfigDlg::OnMcuDisconnect",
+        "CConfigDlg::OnOpenAlarms",
+        "CConfigDlg::OnOpenJob",
+        "CConfigDlg::OnOperatorAction",
+        "CConfigDlg::OnPrepare",
+        "CConfigDlg::OnQueryAccepted",
+        "CConfigDlg::OnQueryCancelled",
+        "CConfigDlg::OnRescanPorts",
+        "CConfigDlg::OnSize",
+        "CConfigDlg::PumpSerial",
+        "CConfigDlg::PumpWorkOrders",
+        "CConfigDlg::Refresh",
+        "CConfigDlg::RefreshCameras",
+        "CConfigDlg::RefreshPorts",
+        "CConfigDlg::RequestedPassage",
+        "CConfigDlg::ServerUrl",
+        "CHmiPage::OnSize"
+      ]
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CConfigDlg.h",
+      "status": "modified",
+      "sha256": "82ebf95786fceac4e9f7f5bd342c2f7a3d7b448b500ba7415cc3716429546b66",
+      "before_sha256": "afcad844f59797cde3c139b1d451770d60cc7323faa2c0662b447540f70cb338",
+      "zip_sha256": "cbbea67f61aa6b99c07695971c7752d6ef81071a055c5a76ec1b632be95e5ef6",
+      "source": "ZIP UI + integrated runtime / documented merge",
+      "functions": []
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CJobRecipeDlg.cpp",
+      "status": "modified",
+      "sha256": "828913840937528a6b5d45b99e02cd417cd15e6f56318d2517ea11c6499a8ea5",
+      "before_sha256": "0ff994ab41894582ee7ac7b3fc302cecef7ff5ab9b83809a10bac47f6db05594",
+      "zip_sha256": "2aee6ca1bcfaae39dee5536a22cfd2284fe3753999148ac5d60c18de870aec1f",
+      "source": "ZIP UI + integrated runtime / documented merge",
+      "functions": [
+        "CDialogEx::OnDestroy",
+        "CDialogEx::OnInitDialog",
+        "CDialogEx::OnTimer",
+        "CJobRecipeDlg::CJobRecipeDlg",
+        "CJobRecipeDlg::DraftLocked",
+        "CJobRecipeDlg::OnCancel",
+        "CJobRecipeDlg::OnClose",
+        "CJobRecipeDlg::OnCloseButton",
+        "CJobRecipeDlg::OnDestroy",
+        "CJobRecipeDlg::OnInitDialog",
+        "CJobRecipeDlg::OnProductAccepted",
+        "CJobRecipeDlg::OnProductCancelled",
+        "CJobRecipeDlg::OnProductChanged",
+        "CJobRecipeDlg::OnRecipeAccepted",
+        "CJobRecipeDlg::OnRecipeCancelled",
+        "CJobRecipeDlg::OnRecipeChanged",
+        "CJobRecipeDlg::OnSave",
+        "CJobRecipeDlg::OnServerFinish",
+        "CJobRecipeDlg::OnServerRefresh",
+        "CJobRecipeDlg::OnServerStart",
+        "CJobRecipeDlg::OnTimer",
+        "CJobRecipeDlg::Open",
+        "CJobRecipeDlg::ProductCode",
+        "CJobRecipeDlg::RebuildRecipes",
+        "CJobRecipeDlg::Refresh"
+      ]
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CManualDlg.cpp",
+      "status": "modified",
+      "sha256": "e9eb491c19700f110bfb802baa5c39605e2508b09ff123a39e2752f884e5d219",
+      "before_sha256": "12b22c65f9bb32710e10a1b8c241dedf4ba48959ca0c671c7396683a795a4cd8",
+      "zip_sha256": "e70a11dd8c4c377d9202cab72605f24a48e5ab314e6f9357e967396f959c9da1",
+      "source": "ZIP UI + integrated runtime / documented merge",
+      "functions": [
+        "CManualDlg::Build",
+        "CManualDlg::CManualDlg",
+        "CManualDlg::OnManualAction",
+        "CManualDlg::ReadNumber",
+        "CManualDlg::Refresh",
+        "CManualDlg::SubmitManual"
+      ]
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CManualDlg.h",
+      "status": "modified",
+      "sha256": "342e1b652677b6b954c1e31d2cfb18fa411a0c725aedd7884d50417c9fe1eb06",
+      "before_sha256": "e3f8ea7da1cdb98bebb0fc61f3c765338511350ed94371c5293660b65526cce5",
+      "zip_sha256": "6794f8b4883d8dee7a0754a799aa49b52a0a55b1df841e2beefc7739b359fa6b",
+      "source": "ZIP UI + integrated runtime / documented merge",
+      "functions": []
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CMonitoringDlg.cpp",
+      "status": "modified",
+      "sha256": "85eb67d009df5b87d4b3a8e85695e87642c2803c42a98b52dc9fb092e1c4069d",
+      "before_sha256": "7e3a47c69fbb9a3896ab25a7b8d20e13927db66ae757c55a8e2222835a535972",
+      "zip_sha256": "b818c2b1d1678a3e25bacb4c1c5ca63e1b4444accaff2e2dd44423441e02f5dc",
+      "source": "ZIP UI + integrated runtime / documented merge",
+      "functions": [
+        "CHmiPage::OnCtlColor",
+        "CHmiPage::OnSize",
+        "CHmiPage::PreTranslateMessage",
+        "CMonitoringDlg::ArrangeWidgets",
+        "CMonitoringDlg::Build",
+        "CMonitoringDlg::CMonitoringDlg",
+        "CMonitoringDlg::OnCtlColor",
+        "CMonitoringDlg::OnOperatorAction",
+        "CMonitoringDlg::OnPreviewCamera",
+        "CMonitoringDlg::OnQualityDetails",
+        "CMonitoringDlg::OnSize",
+        "CMonitoringDlg::PreTranslateMessage",
+        "CMonitoringDlg::Refresh",
+        "CMonitoringDlg::SetResultValue"
+      ]
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CMonitoringDlg.h",
+      "status": "modified",
+      "sha256": "52da71d5bf8ecb409bfd91501cd7cf6a1762dc8dd007057fd6eee437f2ac87a6",
+      "before_sha256": "c19146162541fc40888ec73f495d433ad44c5da4099490fed3100955e25f05d0",
+      "zip_sha256": "a63f505161728ec7a62c6341b6affc962ebfc19d4a67e0c2855a23e9747e218c",
+      "source": "ZIP UI + integrated runtime / documented merge",
+      "functions": []
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/COperatorWidgets.cpp",
+      "status": "added",
+      "sha256": "1958cc6d40a591eed33f158431777997929cf1bbc8872b40de988d175243ab60",
+      "before_sha256": null,
+      "zip_sha256": "bf5fffa17845ecdaba6733ac74bae7b4e5558e70f414a718ae84dcd9eb41c015",
+      "source": "ZIP UI + integrated runtime / documented merge",
+      "functions": [
+        "COperatorProcessFlow::DrawCanvas",
+        "COperatorProcessFlow::OnEraseBkgnd",
+        "COperatorProcessFlow::OnPaint",
+        "COperatorProcessFlow::OnPrintClient",
+        "COperatorProcessFlow::SetState",
+        "COperatorQualityCard::DrawCanvas",
+        "COperatorQualityCard::OnEraseBkgnd",
+        "COperatorQualityCard::OnPaint",
+        "COperatorQualityCard::OnPrintClient",
+        "COperatorQualityCard::SetCard",
+        "Hmi::Font",
+        "Hmi::Label"
+      ]
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/COperatorWidgets.h",
+      "status": "added",
+      "sha256": "2f40f944adf8090951181f3711109a277c54200a07ece1755f41db96776289eb",
+      "before_sha256": null,
+      "zip_sha256": "2f40f944adf8090951181f3711109a277c54200a07ece1755f41db96776289eb",
+      "source": "ZIP exact",
+      "functions": []
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CQualityAlertDlg.cpp",
+      "status": "added",
+      "sha256": "92859bd7784f3e3f6e8623fa3d9d794fa18645415dd0d9e544e80141f606b336",
+      "before_sha256": null,
+      "zip_sha256": "92859bd7784f3e3f6e8623fa3d9d794fa18645415dd0d9e544e80141f606b336",
+      "source": "ZIP exact",
+      "functions": [
+        "CDialogEx::OnCtlColor",
+        "CDialogEx::OnInitDialog",
+        "CQualityAlertDlg::CQualityAlertDlg",
+        "CQualityAlertDlg::OnAcknowledge",
+        "CQualityAlertDlg::OnCancel",
+        "CQualityAlertDlg::OnClose",
+        "CQualityAlertDlg::OnCtlColor",
+        "CQualityAlertDlg::OnEraseBkgnd",
+        "CQualityAlertDlg::OnInitDialog",
+        "CQualityAlertDlg::OnPrintClient",
+        "CQualityAlertDlg::OnSelection",
+        "CQualityAlertDlg::Open",
+        "CQualityAlertDlg::Refresh",
+        "CQualityAlertDlg::ShowNotice"
+      ]
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CQualityAlertDlg.h",
+      "status": "added",
+      "sha256": "207d2beab74f0e1e817360c30b213ab65c087b038003daf8411decad4d463b6e",
+      "before_sha256": null,
+      "zip_sha256": "207d2beab74f0e1e817360c30b213ab65c087b038003daf8411decad4d463b6e",
+      "source": "ZIP exact",
+      "functions": []
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/HmiTheme.cpp",
+      "status": "modified",
+      "sha256": "dd75e2c5318479163e597dde29795a275f76750724beb7656dd86028e519aaac",
+      "before_sha256": "da91db49d12c1e0b3d902cc6a5c6f355a7e63afd2f05a7e8f1692a9bf72ea016",
+      "zip_sha256": "88ca6576bf5e51f831108ba6cfef91b37903ad9806257e026a2979f82305abdc",
+      "source": "ZIP UI + integrated runtime / documented merge",
+      "functions": [
+        "CDialogEx::OnCtlColor",
+        "CDialogEx::OnInitDialog",
+        "CDialogEx::OnSize",
+        "CHmiApiImage::DrawCanvas",
+        "CHmiApiImage::OnEraseBkgnd",
+        "CHmiApiImage::OnPaint",
+        "CHmiApiImage::OnPrintClient",
+        "CHmiApiImage::SetInspection",
+        "CHmiButton::DrawItem",
+        "CHmiButton::SetNotificationCount",
+        "CHmiInspectionView::DrawCanvas",
+        "CHmiInspectionView::OnEraseBkgnd",
+        "CHmiInspectionView::OnPaint",
+        "CHmiInspectionView::OnPrintClient",
+        "CHmiInspectionView::SetDefectRegions",
+        "CHmiInspectionView::SetFrame",
+        "CHmiInspectionView::SetResult",
+        "CHmiLiveView::DrawCanvas",
+        "CHmiLiveView::OnEraseBkgnd",
+        "CHmiLiveView::OnPaint",
+        "CHmiLiveView::OnPrintClient",
+        "CHmiLiveView::SetFrame",
+        "CHmiPage::ApiImage",
+        "CHmiPage::Arrange",
+        "CHmiPage::Button",
+        "CHmiPage::CHmiPage",
+        "CHmiPage::Combo",
+        "CHmiPage::Control",
+        "CHmiPage::DrawCanvas",
+        "CHmiPage::Edit",
+        "CHmiPage::Enable",
+        "CHmiPage::Image",
+        "CHmiPage::List",
+        "CHmiPage::LiveImage",
+        "CHmiPage::Note",
+        "CHmiPage::OnCtlColor",
+        "CHmiPage::OnEraseBkgnd",
+        "CHmiPage::OnInitDialog",
+        "CHmiPage::OnPaint",
+        "CHmiPage::OnPrintClient",
+        "CHmiPage::OnSize",
+        "CHmiPage::Panel",
+        "CHmiPage::Register",
+        "CHmiPage::Repaint",
+        "CHmiPage::SetText",
+        "CHmiPage::SetTone",
+        "CHmiPage::Text",
+        "Hmi::Background",
+        "Hmi::Font",
+        "Hmi::Foreground",
+        "Hmi::Label"
+      ]
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/HmiTheme.h",
+      "status": "modified",
+      "sha256": "878a27d1596e108f52ad4dd2c250396b9f07a7894576ae93778a7bbc9fa09152",
+      "before_sha256": "59363457041374609a3c5eab72a10b0e7aff633511f66d38bcab53fdc6dc2fdd",
+      "zip_sha256": "26cae6da559de5efaeef458fb08020e38cadea2ee9be6d3f4428a35f66d6494d",
+      "source": "ZIP UI + integrated runtime / documented merge",
+      "functions": []
+    },
+    {
+      "path": "mfc/ManufacturingHMI/EnvironmentMonitoring/CEnvironmentData.cpp",
+      "status": "added",
+      "sha256": "6ef4a4ea7407ef2cb6559ce6427e5793041de78b0b0277b044581f6e4ed350f8",
+      "before_sha256": null,
+      "zip_sha256": "ff0373ed1385f53987d802d138164e5dfd941344d7736c1b531f0723072f0d0d",
+      "source": "ZIP UI + integrated runtime / documented merge",
+      "functions": [
+        "History::Add"
+      ]
+    },
+    {
+      "path": "mfc/ManufacturingHMI/EnvironmentMonitoring/CEnvironmentData.h",
+      "status": "added",
+      "sha256": "dca8fdd19735b717c406f26075570a8a530f48b3be7e4d132379dcaf655f4e76",
+      "before_sha256": null,
+      "zip_sha256": "dca8fdd19735b717c406f26075570a8a530f48b3be7e4d132379dcaf655f4e76",
+      "source": "ZIP exact",
+      "functions": []
+    },
+    {
+      "path": "mfc/ManufacturingHMI/EnvironmentMonitoring/CEnvironmentDlg.cpp",
+      "status": "added",
+      "sha256": "bd1b58056d441534b8ef1f61d4ad2a8f1ac8b119cda3ea6d8d97369dd1821f5f",
+      "before_sha256": null,
+      "zip_sha256": "95c23f2fffe694bce0f6e0f6044ac78ee893bfb1dde982e16890b318514c9e0d",
+      "source": "ZIP UI + integrated runtime / documented merge",
+      "functions": [
+        "CEnvironmentDlg::Build",
+        "CEnvironmentDlg::CEnvironmentDlg",
+        "CEnvironmentDlg::OnApplyPreview",
+        "CEnvironmentDlg::OnExportAudit",
+        "CEnvironmentDlg::OnExportSamples",
+        "CEnvironmentDlg::OnSize",
+        "CEnvironmentDlg::PlaceGraphs",
+        "CEnvironmentDlg::Refresh",
+        "CEnvironmentDlg::RefreshAudit",
+        "CHmiPage::OnSize"
+      ]
+    },
+    {
+      "path": "mfc/ManufacturingHMI/EnvironmentMonitoring/CEnvironmentDlg.h",
+      "status": "added",
+      "sha256": "adbde68b0f9d13fcc85d522a4d80e9c884dfec86bce95c5a0e9a425d893fcfe4",
+      "before_sha256": null,
+      "zip_sha256": "adbde68b0f9d13fcc85d522a4d80e9c884dfec86bce95c5a0e9a425d893fcfe4",
+      "source": "ZIP exact",
+      "functions": []
+    },
+    {
+      "path": "mfc/ManufacturingHMI/EnvironmentMonitoring/CEnvironmentGraph.cpp",
+      "status": "added",
+      "sha256": "61b6445a21b521e2bd0f0452badbd730029b60f2f5c827930cbe4a5a48838d5d",
+      "before_sha256": null,
+      "zip_sha256": "61b6445a21b521e2bd0f0452badbd730029b60f2f5c827930cbe4a5a48838d5d",
+      "source": "ZIP exact",
+      "functions": [
+        "CEnvironmentGraph::OnPaint"
+      ]
+    },
+    {
+      "path": "mfc/ManufacturingHMI/EnvironmentMonitoring/CEnvironmentGraph.h",
+      "status": "added",
+      "sha256": "2c117c1ca728b9c27ccccc83253ec90f1e803961137552438f8ea48f2ed9a626",
+      "before_sha256": null,
+      "zip_sha256": "2c117c1ca728b9c27ccccc83253ec90f1e803961137552438f8ea48f2ed9a626",
+      "source": "ZIP exact",
+      "functions": []
+    },
+    {
+      "path": "mfc/ManufacturingHMI/ManufacturingHMI.cpp",
+      "status": "modified",
+      "sha256": "a9370dddee1f5eb5caedd2c1e3ee2199d0f0437f0f88fb5a86d3a0e72e643ace",
+      "before_sha256": "f523627fbd3b02380c5488df0dd02428a0f15c7b5d2a0324e7961bc1339bfbbc",
+      "zip_sha256": "746a0de93ab79cc671d0024def45c0453f6e2277bc332191f86f3f9bf037d210",
+      "source": "ZIP UI + integrated runtime / documented merge",
+      "functions": [
+        "CManufacturingHMIApp::CManufacturingHMIApp",
+        "CManufacturingHMIApp::InitInstance",
+        "CWinApp::InitInstance"
+      ]
+    },
+    {
+      "path": "mfc/ManufacturingHMI/ManufacturingHMI.rc",
+      "status": "modified",
+      "sha256": "46bc665f4c3b5c46d504097023ee13e07abb470273583444329da3f5ebd06142",
+      "before_sha256": "d308d2834abbcb10da03250dfdb71c2a51a42255454530f4fb50afaedc2a8ed0",
+      "zip_sha256": "b14a8d5a9e0d7c2f77b80e66efba72c67af30f3c8556a4afd7ece6bb58fb0fab",
+      "source": "ZIP UI + integrated runtime / documented merge"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/ManufacturingHMI.vcxproj",
+      "status": "modified",
+      "sha256": "024d0bab4405f5375d4f7477ae486997b73470b2310449d2fa0507a0c2a6dc2c",
+      "before_sha256": "83163b490079c622f4c95b8e57234b811ba09bc4f41ba66f9a51ddf98ce7e9d2",
+      "zip_sha256": "5146946756473d569507a500d230dd5d48f498934686b880dd5fa4becff47646",
+      "source": "ZIP UI + integrated runtime / documented merge"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/ManufacturingHMIDlg.cpp",
+      "status": "modified",
+      "sha256": "60f372e518e7c5b8a0693c5e8c16dc89cd16493c12807ca8f57464e05b27a781",
+      "before_sha256": "9fdad25fa063b4eb3da857f76a3cef5ae0a1d845406fa9250983c29a3bd9ff39",
+      "zip_sha256": "9434a6399c7e5765c012745b590996c6382e899d5ba3808bb8f03c527f079fde",
+      "source": "ZIP UI + integrated runtime / documented merge",
+      "functions": [
+        "CApiClient::ValidateBaseUrl",
+        "CDialogEx::OnCtlColor",
+        "CDialogEx::OnDestroy",
+        "CDialogEx::OnGetMinMaxInfo",
+        "CDialogEx::OnInitDialog",
+        "CDialogEx::OnSize",
+        "CDialogEx::OnTimer",
+        "CManufacturingHMIDlg::Arrange",
+        "CManufacturingHMIDlg::CManufacturingHMIDlg",
+        "CManufacturingHMIDlg::DrainApiEvents",
+        "CManufacturingHMIDlg::DrawCanvas",
+        "CManufacturingHMIDlg::OnApiReadRequested",
+        "CManufacturingHMIDlg::OnApiReadStopped",
+        "CManufacturingHMIDlg::OnCameraPreviewRequested",
+        "CManufacturingHMIDlg::OnCancel",
+        "CManufacturingHMIDlg::OnCtlColor",
+        "CManufacturingHMIDlg::OnDataChanged",
+        "CManufacturingHMIDlg::OnDestroy",
+        "CManufacturingHMIDlg::OnEraseBkgnd",
+        "CManufacturingHMIDlg::OnGetMinMaxInfo",
+        "CManufacturingHMIDlg::OnInitDialog",
+        "CManufacturingHMIDlg::OnNavigate",
+        "CManufacturingHMIDlg::OnOperatorAction",
+        "CManufacturingHMIDlg::OnPaint",
+        "CManufacturingHMIDlg::OnPrintClient",
+        "CManufacturingHMIDlg::OnQualityDetailsRequested",
+        "CManufacturingHMIDlg::OnSize",
+        "CManufacturingHMIDlg::OnStart",
+        "CManufacturingHMIDlg::OnStop",
+        "CManufacturingHMIDlg::OnTimer",
+        "CManufacturingHMIDlg::PublishQualitySummary",
+        "CManufacturingHMIDlg::PumpInspection",
+        "CManufacturingHMIDlg::PumpQualityNotifications",
+        "CManufacturingHMIDlg::Refresh",
+        "CManufacturingHMIDlg::SetInspectionHandler",
+        "CManufacturingHMIDlg::SetQualitySourceConnection",
+        "CManufacturingHMIDlg::SwitchPage",
+        "Hmi::Font",
+        "Hmi::Foreground"
+      ]
+    },
+    {
+      "path": "mfc/ManufacturingHMI/ManufacturingHMIDlg.h",
+      "status": "modified",
+      "sha256": "b64bbdc7c27fd7de20c4335bb78ed466cd86a5d5b19b408ff9fc9dcdc6f096a2",
+      "before_sha256": "1d1e9020a80bbb85aa1811b4d50c897900a22058d7b13d21af279b16cb42d13c",
+      "zip_sha256": "811f816e95ac81b00ae6963e969c58992c4943ba897303d240644861e934f812",
+      "source": "ZIP UI + integrated runtime / documented merge",
+      "functions": []
+    },
+    {
+      "path": "mfc/ManufacturingHMI/MfcUiIntegrationChecks.vcxproj",
+      "status": "modified",
+      "sha256": "c9b42b05fb851a083d8e05cfaa2520efbfc9f315ddb2cad8da0bf12f97f0ebdf",
+      "before_sha256": "7349b5dad4535f34346edb601134e95e93df0797abad28b0710b35dff50dcd71",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Models/MachineStatus.h",
+      "status": "modified",
+      "sha256": "bbccc4292c7068c681fb65b40ddbdf1af3f0bc8f656d2adbe26b2c80de43034a",
+      "before_sha256": "48c4415b0c457831ab976550768a7860a596740647388d30d80466d055d702b3",
+      "zip_sha256": "940df5b9c5d189ab950a77477b1fddb1e704a5a542e1dbe80a8f44eeeb191298",
+      "source": "ZIP UI + integrated runtime / documented merge",
+      "functions": []
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Models/ManualControlProtocol.h",
+      "status": "added",
+      "sha256": "4d0e8ed767a0e84a30351cb3c271c79a238c5f7861a6b449fd361bd2c8f0b39a",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Models/QualityStatus.h",
+      "status": "added",
+      "sha256": "5c26d74f327788faa96a599afff492d8bfb45cd50d41c01895eb5020381d0857",
+      "before_sha256": null,
+      "zip_sha256": "5c26d74f327788faa96a599afff492d8bfb45cd50d41c01895eb5020381d0857",
+      "source": "ZIP exact",
+      "functions": []
+    },
+    {
+      "path": "mfc/ManufacturingHMI/resource.h",
+      "status": "modified",
+      "sha256": "a8decfa0c81660a8484e300bc65d480a46c1d2c099ae0ea4e432e8ee81caf0da",
+      "before_sha256": "17206e005df5747b8e51e36fcb07baf73e6161f219e174ecabb041c514ff02fc",
+      "zip_sha256": "a8decfa0c81660a8484e300bc65d480a46c1d2c099ae0ea4e432e8ee81caf0da",
+      "source": "ZIP exact",
+      "functions": []
+    },
+    {
+      "path": "mfc/README.md",
+      "status": "modified",
+      "sha256": "dea9988485f93fc7ec996ba004d14bf7fea97e0ba94bd79221624380c9aac3bd",
+      "before_sha256": "0393c85f951c5690190b1e259ae3f28f3c9307525866952ea24aa0f96c717f13",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Services/MfcInspectionService.cs",
+      "status": "added",
+      "sha256": "3d84a4dbef34d5594eb90ad6dbf68a9e9199cf58410da63b05bc03fc3a747404",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "sorting/bench/aux_sensorless_main_bridge_D11/AuxConveyor.h",
+      "status": "modified",
+      "sha256": "6390a6b5859bb03fca48fa7ea1e6934a162c357f45d6aa91ade1b030dba9bd36",
+      "before_sha256": "f39ec79ce5703218b9a04c40aa1c50a6ac0a444964eed9ef60f35f73436b5897",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "sorting/bench/aux_sensorless_main_bridge_D11/README.md",
+      "status": "added",
+      "sha256": "7a1c1f7c92037a924aae6273b21d89663af1d125857531c0c2e9e6af704ae356",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "sorting/bench/aux_sensorless_main_bridge_D11/aux_sensorless_main_bridge_D11.ino",
+      "status": "modified",
+      "sha256": "73d6233b09202a3db1796334550d33ada1e28e0c1d17467df370ff291b663fe7",
+      "before_sha256": "1f0cf8531e3f1ce09423c97a96bb107a93f9fc5b649401f57a3c27aefd643d91",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "tests/bench/main_sorting/README.md",
+      "status": "modified",
+      "sha256": "0a396b9fa391faadf00c9f89622a48f1725cf72229cddfd95d9df79541a9291a",
+      "before_sha256": "6e7f70ec764ba88e7fab3d6e975e99845143ed877daae2a2bd800a6fd012cc76",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "tests/bench/main_sorting/stubs/Arduino.h",
+      "status": "modified",
+      "sha256": "f87494941f6058e14d10fc39d82538bf7443ca5619b1163fbed4919b11ed8399",
+      "before_sha256": "d4f687bbaafcea1fb2dd46433c4d7f39174c408cb04aedc18db0816d1772eb7a",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "tests/bench/main_sorting/stubs/Servo.h",
+      "status": "modified",
+      "sha256": "8e08f3a5158b44cf4a2b2c664c15c54436c4e50e494914e6624307db1e3a340a",
+      "before_sha256": "e3fd904dff5cad92379f2e486655572ec74618ef0aeb8bd8ad7da8cb15f552e2",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "tests/bench/main_sorting/stubs/avr/pgmspace.h",
+      "status": "modified",
+      "sha256": "c4393d01945a4374673e04993db2ddc76b4fd27f345904d795a7f353fb993ebb",
+      "before_sha256": "4661c66d07b9d4c1d2f364fc096ec4ede8f0593cd0644d14205f42910c1b6127",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "tests/bench/main_sorting/test.cpp",
+      "status": "modified",
+      "sha256": "8c5503136c5b8ce5acd2413123a6ba0e1b803319565694b5bdacf6d2d7ae2b90",
+      "before_sha256": "3777b4f218840dcd014958b11bed4792b7c57a773bcd66f204feacf870b5d329",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "tests/final_handoff/README.md",
+      "status": "added",
+      "sha256": "765a23277a5221673eaffc99bcf8b08131f34024b919471d1b714c7d210aa58c",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "tests/final_handoff/label_side.cpp",
+      "status": "added",
+      "sha256": "54d37660d4c7657080acf83b1700398a1cd0c1b6ea5aa668908f469704aa4321",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": [
+        "A::beltIdle",
+        "I::begin",
+        "I::update",
+        "M::elapsedMs",
+        "M::homeReady",
+        "M::stateName"
+      ]
+    },
+    {
+      "path": "tests/final_handoff/manual.cpp",
+      "status": "added",
+      "sha256": "ffcae665c8175c40875896af77188328f0399aaa8ebda64c27018320132f66ab",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": [
+        "A::auxIsReady",
+        "A::beltIdle",
+        "I::update"
+      ]
+    },
+    {
+      "path": "tests/final_handoff/run_checks.cmd",
+      "status": "added",
+      "sha256": "b4677625bca896e776f5200c054cfe562efcc56853341950992162941d00a6c2",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "tests/final_handoff/smoke.cpp",
+      "status": "added",
+      "sha256": "bb823e6fb7be4bf0f639cf70256cfa1c82fc37a721c6cf34bfdc7a3bac2b8709",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": [
+        "A::auxIsDone",
+        "I::phaseName",
+        "M::elapsedMs",
+        "M::stateName"
+      ]
+    },
+    {
+      "path": "tests/fixtures/source_layout_20261023.json",
+      "status": "added",
+      "sha256": "158387465e31bb95586f24de477bebc395bcf22f583d3eb9ddac6452d8aa8769",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "tests/integration/final03_status_check.cpp",
+      "status": "modified",
+      "sha256": "d817fbb0ebaf6695ad2fb18e316576737c8f43820fd9f6642822f5bd437c211a",
+      "before_sha256": "65509dce4268ce36d934d6ca0a0db7930ae81bf9a45ca1d1a9f6fee2ea58c380",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "tests/integration/main_aux_sorting/repro_sensor_servo_guard.cpp",
+      "status": "added",
+      "sha256": "836a421241be6b9aa77a12a4cc0d2aec8ab55f6f0702eddf2de42cf5bc1ca269",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": [
+        "I::update",
+        "M::homeReady",
+        "M::stateName"
+      ]
+    },
+    {
+      "path": "tests/integration/main_aux_sorting/test.cpp",
+      "status": "added",
+      "sha256": "a82b0d69ceef556294d1bb924662a873a5a53ef48a85d17a8dd6913c53513197",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": [
+        "A::auxIsDone",
+        "A::auxIsReady",
+        "A::beltIdle",
+        "A::queueLog_P",
+        "I::begin",
+        "I::phaseName",
+        "I::pumpLogs",
+        "I::update",
+        "M::elapsedMs",
+        "M::homeReady",
+        "M::queueLog_P",
+        "M::stateName"
+      ]
+    },
+    {
+      "path": "tests/integration/main_aux_sorting/test_s1_beam_guard.cpp",
+      "status": "added",
+      "sha256": "6d5ce58ae8cb2f55706c5b327200f04bf616f3f656fe7339e0224bb72e99b259",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": [
+        "M::homeReady"
+      ]
+    },
+    {
+      "path": "tests/integration/manual_control_check.cpp",
+      "status": "added",
+      "sha256": "a6d3aa8346f9cf09007c134eb5101e64f44c809d9614ed2ac420d73c8d1a295a",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "tests/integration/mfc_ui_integration_check.cpp",
+      "status": "modified",
+      "sha256": "d08782751b30898b9b6fbb5fcedc8f5f7bf672771ac7aa396aa58eaea7d5f061",
+      "before_sha256": "f100b7ab4307d61a83a2f32f8b8f55a0e16973516394ea997b1100919091e9cd",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": [
+        "CWinApp::DoMessageBox",
+        "CWinApp::ExitInstance",
+        "CWinApp::InitInstance"
+      ]
+    },
+    {
+      "path": "tests/integration/operator_sequence_check.cpp",
+      "status": "added",
+      "sha256": "4ca87621d64141bcc4d966d556b2d8b768676f533b0027213e90697eb05037cf",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "tests/integration/run_final025_checks.cmd",
+      "status": "modified",
+      "sha256": "f32e18f2bed3e55e3454d35a025fd43bd8853aa79d03a91bb1ec298987c7521f",
+      "before_sha256": "bcb7ac744ab9ea72fa19d0d828fcf5023f2eb1f2fdd0dd45e9fbfdc92de6a9ac",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "tests/integration/run_final02_checks.cmd",
+      "status": "modified",
+      "sha256": "84627bc83255452f4ad80be9604624920bdfd0b146d4b95a2d6cb947d1a2b390",
+      "before_sha256": "b1d71de4d0426071016d42b5e29e19af131c613d9abc9e8940a7f6252275787b",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "tests/integration/run_final03_camera_checks.cmd",
+      "status": "modified",
+      "sha256": "2cc3fee95f9930994b19ff6e51e5d055d73ffff32c7fef62db82d0977d5fe973",
+      "before_sha256": "703be1157800cbb7fc961dbf512ad3b4e9c74af085bb0ee760a9c719992479f8",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "tests/integration/run_final03_status_checks.cmd",
+      "status": "modified",
+      "sha256": "1f51f0df18871333f6c8a44b14fcc506587edfb89bb1d83eea32c760235647fa",
+      "before_sha256": "f3b56ee665cc2bb86bd365b876e1be90204b730afb1f22b4fb33f1df545b3995",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "tests/integration/run_manual_control_checks.cmd",
+      "status": "added",
+      "sha256": "1702d78bbf1176ec4ef1c7decaeb2da4fa37310ba6f79b42dc4e270366708dc4",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "tests/integration/run_mixed_auto_checks.cmd",
+      "status": "modified",
+      "sha256": "363415102375246a46cd3ebccc420ccd51fe4bf7daf26dfc1a987881e45cf891",
+      "before_sha256": "f8b0efac151ef7c3f1c8b3acac0ab877e10bce5b66fb915ded5e6275a6a86bf5",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "tests/integration/run_mixed_mcu_checks.ps1",
+      "status": "modified",
+      "sha256": "55307517e3f87af1125b73acf50a0b10ce21fa67498828ee579377c5a6ecf7cf",
+      "before_sha256": "5289716e1d3c27006f11d31f8cea04564872379d781f9cb1eb261d7bd3897001",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "tests/integration/run_operator_sequence_checks.cmd",
+      "status": "added",
+      "sha256": "9fe719b97d06d020415f9ed4d64766a8d6a69e2d1a5c5f6dc489d5975a6eed0d",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "tests/integration/run_startup_configuration_checks.cmd",
+      "status": "added",
+      "sha256": "bc6b33a40d6e54f1c7a795fb386f75072748016e236fd13c470f9d8a82d49593",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "tests/integration/source_layout_check.py",
+      "status": "added",
+      "sha256": "57017d316de83f9aff550810333cbaaed5b0744ffb0054b993678bc077936d76",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "tests/integration/startup_configuration_check.cpp",
+      "status": "added",
+      "sha256": "6242ef42fa579191584e757797e1ecae5959467d34ff2de73d16d74ec055a0b2",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "tests/integration/verify_ui_mcu_sources.py",
+      "status": "added",
+      "sha256": "df640af7e98676c9710ece470abfe3ac35451d473ca9f379eeb214b1859427b1",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "tests/vision/top_capture_check.cpp",
+      "status": "modified",
+      "sha256": "eb663652f3982f4dc7b71f03478323a083f10b65d29f98bf0098d6eff66f5964",
+      "before_sha256": "d65880c935bd8ac3cf9ec16cb1ba8b5a4d0f2ff9b95c980ca5794627d82bcaa0",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "vision/camera/README.md",
+      "status": "modified",
+      "sha256": "ddb567aecabc6f3dacda2c9494901fa8f4d3392834bfc1a694d760d35afbb872",
+      "before_sha256": "400dd9dec19e0b4c9b3f433bf1eb89e1958b8261785ed49ac619bed74faf163b",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "vision/runtime/README.md",
+      "status": "added",
+      "sha256": "ada8c7486e0dc318230b51f5f866b5a4a0ab480e7ceeffe7ac2ba306bae3ec69",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "vision/runtime/automatic/camera_frames.cpp",
+      "status": "added",
+      "sha256": "d6980080bccdfe1c9cf0fe576b05960b3c585111a2e5c44a0e04825e6dd33d4f",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": [
+        "CameraFrames::CameraFrames",
+        "CameraFrames::fresh",
+        "CameraFrames::latest"
+      ]
+    },
+    {
+      "path": "vision/runtime/automatic/camera_frames.h",
+      "status": "added",
+      "sha256": "c85921eae55d584eb83930d3a7f9f10549f39f863380bf6dbafb691862142686",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "vision/runtime/automatic/http_result_client.cpp",
+      "status": "added",
+      "sha256": "e61805c59974fad1885282d79fcf8d6e7e12a366c8708708042f3593d732417f",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": [
+        "HttpResultClient::HttpResultClient",
+        "HttpResultClient::send"
+      ]
+    },
+    {
+      "path": "vision/runtime/automatic/http_result_client.h",
+      "status": "added",
+      "sha256": "5a09bb3755dd69ecc383e5cc4f888b7f3b5fd8c6b381a9a7e5b94f16e295306d",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "vision/runtime/automatic/inspection_controller.h",
+      "status": "added",
+      "sha256": "8b847882a6038ff41a8a64de922efe4cb275b6f5799a561ac579f4e631e7472b",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "vision/runtime/automatic/outbox.cpp",
+      "status": "added",
+      "sha256": "d755938c425d5fa57aaa499a724ffb61c95521399c8c80bb115de0b2b6748dbb",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": [
+        "Outbox::Outbox",
+        "Outbox::list",
+        "Outbox::load",
+        "Outbox::localReview",
+        "Outbox::mark",
+        "Outbox::saveReceipt",
+        "Outbox::store"
+      ]
+    },
+    {
+      "path": "vision/runtime/automatic/outbox.h",
+      "status": "added",
+      "sha256": "0a53903ecd4199572f7dcdaef17d627e9c065ba5dbe76ec0199b3f2331031c4f",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "vision/runtime/automatic/payload.cpp",
+      "status": "added",
+      "sha256": "e4c158245b3ff3d0cf0e2e214f9df93d8e3ae4c71d947efdd2a53d6452c890cf",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "vision/runtime/automatic/payload.h",
+      "status": "added",
+      "sha256": "c11f406cc3e262a2a5bea0b92684bf063da13db0616c1259c6ad631b5a3a45a5",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "vision/runtime/automatic/submission.cpp",
+      "status": "added",
+      "sha256": "7afc81e54ea577382d991c225fdad0f7e14ed69a7f6727cbb65c8c891de3d813",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "vision/runtime/automatic/submission.h",
+      "status": "added",
+      "sha256": "914eae5bf0e66ad2afbae499c8633a44daa073d2df5fc44db96cb6efcacff5ac",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "vision/runtime/automatic/yolo_top_inspector.cpp",
+      "status": "added",
+      "sha256": "b6da96a94525a7f707bdb95574ce11e6839842b4deabc965ccbdfaaa18d80ca8",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": [
+        "YoloTopInspector::YoloTopInspector",
+        "YoloTopInspector::inspect",
+        "YoloTopInspector::judge"
+      ]
+    },
+    {
+      "path": "vision/runtime/automatic/yolo_top_inspector.h",
+      "status": "added",
+      "sha256": "fc0c440db12398f069e27060e2432d2b0f38db7905ba7e49cc20316f2d492c39",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "vision/runtime/camera_capture/top_capture.h",
+      "status": "added",
+      "sha256": "fc4800d0853f4d4b4cd3bb1797657c086e2fdb06c1c5a6c7c98607aac809740c",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "vision/runtime/camera_capture/top_inspection_result.h",
+      "status": "added",
+      "sha256": "5f372c1cfb40911a4e8062d81324c8260ea3b9550a8016936903bbfb9b2530a5",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "vision/runtime/side_inspection/app.h",
+      "status": "added",
+      "sha256": "b50cf585f0b6747999950d4442eebeb150564bf6a13a2065d86d0e4f3fe8097d",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "vision/runtime/side_inspection/image_tools.cpp",
+      "status": "added",
+      "sha256": "080adf5dd6ea3750e9f769fcf37cc1ccbb7962fb23f407c6ff733bc503ae66dc",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": [
+        "Mat::zeros"
+      ]
+    },
+    {
+      "path": "vision/runtime/side_inspection/inspection.cpp",
+      "status": "added",
+      "sha256": "208e8090d9f45e91715f8d3b080e89d0f7ea65ceeb5ac0a8798d22e13c712627",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": [
+        "Mat::zeros"
+      ]
+    },
+    {
+      "path": "vision/runtime/side_inspection/storage.cpp",
+      "status": "added",
+      "sha256": "9b9d292768804a5d9a6936ad9330d45b0a727faf4d313e63adf14a6979e83f35",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request",
+      "functions": []
+    },
+    {
+      "path": "vision/side_opencv/README.md",
+      "status": "modified",
+      "sha256": "4a45f2faeab82d52aa6ddd3bd87dc7599c444bd8376ca89c2f9a3cc997132471",
+      "before_sha256": "a850a317c9958970508f5b0d1c62287d253c107a66a7edf042780ab7fdf64051",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "vision/top_yolo/opencv_memory_api/README.md",
+      "status": "modified",
+      "sha256": "553603e226b08a2c32dd97c6c78b8f622517495ec456fd394a7c3ac67e9a3a71",
+      "before_sha256": "ada8c7486e0dc318230b51f5f866b5a4a0ab480e7ceeffe7ac2ba306bae3ec69",
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    },
+    {
+      "path": "카메라확인_MFC실행.cmd",
+      "status": "added",
+      "sha256": "07e0860fd82ae5386b651d3c1b02eaee4876fb33d4f9e8d93d15df236513ba92",
+      "before_sha256": null,
+      "zip_sha256": null,
+      "source": "integrated baseline + current request"
+    }
+  ],
+  "metadata_not_self_hashed": [
+    "docs/UI_MCU_CHANGES_20261023.md",
+    "docs/UI_MCU_SOURCES_20261023.json"
+  ],
+  "preservation": {
+    "original_files_checked": 721,
+    "original_changes": [],
+    "protected_files_checked": 551,
+    "protected_changes": [
+      "mfc/ManufacturingHMI/Communication/CSerialManager.cpp",
+      "mfc/ManufacturingHMI/Communication/CSerialManager.h"
+    ],
+    "approved_manual_transport_changes": [
+      "mfc/ManufacturingHMI/Communication/CSerialManager.cpp",
+      "mfc/ManufacturingHMI/Communication/CSerialManager.h"
+    ]
+  },
+  "physical_hardware": false,
+  "operational_writes": false,
+  "git_publish": false
+}

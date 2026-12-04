@@ -1,0 +1,8 @@
+<div class="workspace-content operations-layout" data-workspace="operations">
+  <section class="panel workspace-section work-record-panel">
+    <div class="panel-heading"><h2>작업 기록</h2><span class="api-chip">장비 상태와 별도</span></div>
+    <form class="filter-bar api-search" id="work-order-form"><div class="filter-field"><label for="work-order-id">작업 번호</label><input id="work-order-id" type="number" min="1" max="2147483647" step="1" required placeholder="번호 입력"></div><button class="button button-dark" type="submit">조회</button><button class="button button-white" type="button" id="work-order-current">현재 작업</button></form>
+    <p class="query-status" id="work-order-message" role="status" aria-live="polite">작업 조회 중</p><details class="request-details" id="work-order-error-details" hidden><summary>오류 상세</summary><p id="work-order-error-detail"></p></details><dl class="workspace-facts" id="work-order-facts" hidden></dl>
+  </section>
+  {% include '_quality_summary.html' %}
+</div>

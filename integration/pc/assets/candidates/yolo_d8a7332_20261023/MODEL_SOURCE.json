@@ -1,0 +1,78 @@
+{
+  "imported_at": "2026-10-23T18:16:00.523535+09:00",
+  "source_repository": "https://github.com/smlee11-hash/Moble-2nd-Team-Project",
+  "source_branch": "feature/yolo",
+  "source_commit": "d8a73329928a91f57b7cd0f8e64f2261d0bb163f",
+  "model_version": "YOLO26n-d8a7332-20261023-candidate",
+  "criteria_version": "whole-product-4classes-conf060-qualified-v2",
+  "recipe_version": "candidate-d8a7332",
+  "status": "staged_inactive_not_accuracy_qualified",
+  "models": [
+    {
+      "file": "best.onnx",
+      "source_path": "vision/top_yolo/best.onnx",
+      "bytes": 9855247,
+      "sha256": "207b040d0ddfd58741e89354d20e1cfbe2582f9355f3c35d7f5affbe9b6bf337"
+    },
+    {
+      "file": "best.pt",
+      "source_path": "vision/top_yolo/best.pt",
+      "bytes": 5437445,
+      "sha256": "38171f2044b56c84d09d8ebdbd8634be776a8397f234fa58c7a48a168d270a8c"
+    }
+  ],
+  "onnx_input": [
+    1,
+    3,
+    640,
+    640
+  ],
+  "onnx_output": [
+    1,
+    8,
+    8400
+  ],
+  "class_names": [
+    "mcp_normal",
+    "mcp_missing",
+    "camera_normal",
+    "camera_lens_missing"
+  ],
+  "protected_unchanged": [
+    {
+      "path": "integration/pc/assets/top_yolo_46fd595.onnx",
+      "sha256": "df02da395c9999cc0e1a981318ed96474059c93885712da283b8c6b9336f62a0"
+    },
+    {
+      "path": "integration/pc/config/yolo.yml",
+      "sha256": "5eb3965b9465ad547ae9b27d23d051f08a0db70e535a7a6dd928295be292bab2"
+    },
+    {
+      "path": "integration/pc/config/work_recipes.ini",
+      "sha256": "27a76cfb2a406f6bc04489590dc4eca3da82d67b3d443ebf5ff0c3435248bd17"
+    },
+    {
+      "path": "mfc/x64/Release/ManufacturingHMI.ini",
+      "sha256": "8c20f41dbf4e0531034b71011f1a5c3c92d2a11ec1e54024c5058ba6c5fa0f40"
+    },
+    {
+      "path": "vision/top_yolo/best.onnx",
+      "sha256": "d71e7bcd6674afb1875edee332fca68161ad528a672afa15149f496d0edb596a"
+    },
+    {
+      "path": "vision/top_yolo/best.pt",
+      "sha256": "7297e95ab80c280ba11d05fb0871b4951c33d680140c2c795025b8f01421f2ad"
+    },
+    {
+      "path": "mfc/x64/Debug/ManufacturingHMI.ini",
+      "sha256": "52f7006a44e77c2694ff40778ea273aea47dd1eda8a6825d8f49e4993207ebce"
+    }
+  ],
+  "not_performed": [
+    "MFC active profile switch",
+    "MFC/camera/COM execution",
+    "model inference/accuracy evaluation",
+    "server work creation or DB writes",
+    "Git commit/push/merge"
+  ]
+}

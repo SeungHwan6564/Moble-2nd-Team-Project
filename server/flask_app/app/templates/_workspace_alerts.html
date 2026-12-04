@@ -1,0 +1,19 @@
+<div class="workspace-content alerts-layout" data-workspace="alerts">
+  <form class="panel filter-bar api-search" id="quality-alert-form">
+    <div class="filter-field"><label for="quality-alert-status">처리 상태</label><select id="quality-alert-status"><option value="active">활성 · 미확인/확인</option><option value="all">전체 상태</option><option value="OPEN">미확인</option><option value="ACKNOWLEDGED">확인</option><option value="RESOLVED">해제</option></select></div>
+    <div class="filter-field"><label for="quality-alert-limit">표시 건수</label><input id="quality-alert-limit" type="number" min="1" max="100" step="1" value="5" required></div><button class="button button-dark" type="submit">조회</button>
+  </form>
+  <section class="panel workspace-section" id="quality-alerts">
+    <div class="panel-heading"><div><h2>점검 알림</h2></div><span class="api-chip">조회 전용</span></div>
+    <div class="query-status-row"><p class="query-status" id="quality-alert-message" role="status" aria-live="polite">조회 중</p><button type="button" class="button button-white status-retry" id="quality-alert-retry" data-retry hidden>재시도</button></div>
+    <details class="request-details" id="quality-alert-error-details" hidden><summary>오류 상세</summary><p id="quality-alert-error-detail"></p></details>
+    <div id="quality-alert-content" hidden><p class="api-hint quality-update" id="quality-alert-count"></p><div class="table-scroll"><table class="inspection-table"><caption class="sr-only">서버가 제공한 알림 목록 · 페이지/전체 건수 미제공</caption><thead><tr><th>최초 발생</th><th>품종 / 불량 유형</th><th>등급</th><th>제목</th><th>처리 상태</th><th>조회</th></tr></thead><tbody id="quality-alert-rows"></tbody></table></div></div>
+    <p class="sr-only" id="quality-alert-last-success">마지막 성공 조회: 없음</p><p class="api-hint quality-update" id="quality-alert-generated">서버 응답 생성 시각: 미수신</p>
+  </section>
+  <section class="panel workspace-section alert-detail-panel"><div class="panel-heading"><div><h2>선택한 알림</h2></div></div>
+    <p class="scope-notice quality-message" id="quality-alert-selection">조회 후 상세 보기를 선택하세요.</p><dl class="workspace-facts" id="quality-alert-facts" hidden></dl><button class="text-button alert-evidence" type="button" data-open-dialog="alert-evidence-dialog" disabled>발생 근거·시각 상세 ↗</button>
+  </section>
+  <p class="panel-note alert-note" id="alert-action-note">확인·조치·해제는 MFC에서 처리합니다. 웹은 조회 전용입니다.</p>
+</div>
+
+<dialog class="detail-dialog" id="alert-evidence-dialog" aria-labelledby="alert-evidence-title"><div class="dialog-heading"><h2 id="alert-evidence-title">알림 발생 근거·시각</h2><button class="button button-white" type="button" data-close-dialog>닫기</button></div><dl class="workspace-facts" id="quality-alert-extra"></dl></dialog>

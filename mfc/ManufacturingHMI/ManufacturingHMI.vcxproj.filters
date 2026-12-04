@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Dialogs">
+      <UniqueIdentifier>{4dcc6143-5531-425d-a470-cb24dc6c69c3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Models">
+      <UniqueIdentifier>{d9e7f005-e3d8-46d9-8e5d-bad36e3e3959}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core">
+      <UniqueIdentifier>{afc08cb0-104b-4419-a02d-a960ed7a64f2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Communication">
+      <UniqueIdentifier>{8d3b11aa-a70a-407f-96ce-ec21228facb2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="res">
+      <UniqueIdentifier>{79f78918-5c98-4c34-b43d-a9166dd85666}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Dialogs\CConfigDlg.h">
+      <Filter>Dialogs</Filter>
+    </ClInclude>
+    <ClInclude Include="Dialogs\CJobRecipeDlg.h"><Filter>Dialogs</Filter></ClInclude>
+    <ClInclude Include="Dialogs\CAlarmDlg.h"><Filter>Dialogs</Filter></ClInclude>
+    <ClInclude Include="Models\CurrentInspection.h"><Filter>Models</Filter></ClInclude>
+    <ClInclude Include="Core\CInspectionWorker.h"><Filter>Core</Filter></ClInclude>
+    <ClInclude Include="Core\COperatorManagement.h"><Filter>Core</Filter></ClInclude>
+    <ClCompile Include="Dialogs\CJobRecipeDlg.cpp"><Filter>Dialogs</Filter></ClCompile>
+    <ClCompile Include="Dialogs\CAlarmDlg.cpp"><Filter>Dialogs</Filter></ClCompile>
+    <ClCompile Include="Core\CInspectionWorker.cpp"><Filter>Core</Filter></ClCompile>
+    <ClCompile Include="Core\COperatorManagement.cpp"><Filter>Core</Filter></ClCompile>
+    <ClInclude Include="Dialogs\CManualDlg.h">
+      <Filter>Dialogs</Filter>
+    </ClInclude>
+    <ClInclude Include="Dialogs\CMonitoringDlg.h">
+      <Filter>Dialogs</Filter>
+    </ClInclude>
+    <ClInclude Include="framework.h" />
+    <ClInclude Include="ManufacturingHMI.h" />
+    <ClInclude Include="ManufacturingHMIDlg.h" />
+    <ClInclude Include="pch.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="targetver.h" />
+    <ClInclude Include="Dialogs\HmiTheme.h">
+      <Filter>Dialogs</Filter>
+    </ClInclude>
+    <ClInclude Include="Models\InspectionResult.h">
+      <Filter>Models</Filter>
+    </ClInclude>
+    <ClInclude Include="Models\CameraFrame.h">
+      <Filter>Models</Filter>
+    </ClInclude>
+    <ClInclude Include="Models\ApiInspection.h">
+      <Filter>Models</Filter>
+    </ClInclude>
+    <ClInclude Include="Communication\CInspectionParser.h">
+      <Filter>Communication</Filter>
+    </ClInclude>
+    <ClInclude Include="Communication\CInspectionReader.h">
+      <Filter>Communication</Filter>
+    </ClInclude>
+    <ClInclude Include="Models\JobRecipe.h">
+      <Filter>Models</Filter>
+    </ClInclude>
+    <ClInclude Include="Models\MachineStatus.h">
+      <Filter>Models</Filter>
+    </ClInclude>
+    <ClInclude Include="Models\QualityAlert.h">
+      <Filter>Models</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\CCommandManager.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\CDataManager.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Communication\CApiClient.h">
+      <Filter>Communication</Filter>
+    </ClInclude>
+    <ClInclude Include="Communication\CCameraFrameInbox.h">
+      <Filter>Communication</Filter>
+    </ClInclude>
+    <ClInclude Include="Communication\CSerialManager.h">
+      <Filter>Communication</Filter>
+    </ClInclude>
+    <ClInclude Include="Communication\CMegaBenchProtocol.h">
+      <Filter>Communication</Filter>
+    </ClInclude>
+    <ClCompile Include="Dialogs\CConfigDlg.cpp">
+      <Filter>Dialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="Dialogs\CManualDlg.cpp">
+      <Filter>Dialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="Dialogs\CMonitoringDlg.cpp">
+      <Filter>Dialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="ManufacturingHMI.cpp" />
+    <ClCompile Include="ManufacturingHMIDlg.cpp" />
+    <ClCompile Include="pch.cpp" />
+    <ClCompile Include="Dialogs\HmiTheme.cpp">
+      <Filter>Dialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="Core\CCommandManager.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Core\CDataManager.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Communication\CApiClient.cpp">
+      <Filter>Communication</Filter>
+    </ClCompile>
+    <ClCompile Include="Communication\CInspectionParser.cpp">
+      <Filter>Communication</Filter>
+    </ClCompile>
+    <ClCompile Include="Communication\CInspectionReader.cpp">
+      <Filter>Communication</Filter>
+    </ClCompile>
+    <ClCompile Include="Communication\CSerialManager.cpp">
+      <Filter>Communication</Filter>
+    </ClCompile>
+    <ClCompile Include="Communication\CMegaBenchProtocol.cpp">
+      <Filter>Communication</Filter>
+    </ClCompile>
+    <ResourceCompile Include="ManufacturingHMI.rc" />
+    <Image Include="res\ManufacturingHMI.ico">
+      <Filter>res</Filter>
+    </Image>
+    <None Include="res\ManufacturingHMI.rc2">
+      <Filter>res</Filter>
+    </None>
+    <ClInclude Include="Dialogs\CCameraPreviewDlg.h">
+      <Filter>Dialogs</Filter>
+    </ClInclude>
+    <ClCompile Include="Dialogs\CCameraPreviewDlg.cpp">
+      <Filter>Dialogs</Filter>
+    </ClCompile>
+  </ItemGroup>
+<ItemGroup>
+<ClCompile Include="Communication\CQualityReader.cpp"><Filter>Communication</Filter></ClCompile>
+<ClInclude Include="Communication\CQualityReader.h"><Filter>Communication</Filter></ClInclude>
+<ClCompile Include="Communication\CQualityParser.cpp"><Filter>Communication</Filter></ClCompile>
+<ClInclude Include="Communication\CQualityParser.h"><Filter>Communication</Filter></ClInclude>
+</ItemGroup>
+<ItemGroup><ClCompile Include="Communication\CRecentInspectionReader.cpp"><Filter>Communication</Filter></ClCompile><ClInclude Include="Communication\CRecentInspectionReader.h"><Filter>Communication</Filter></ClInclude></ItemGroup>
+</Project>

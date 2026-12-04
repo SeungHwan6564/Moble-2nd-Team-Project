@@ -1,0 +1,18 @@
+%YAML:1.0
+---
+configured: 1
+model: "best.onnx"
+model_version: "YOLO26n-d8a7332-20261023-candidate"
+criteria_version: "whole-product-4classes-conf060-qualified-v2"
+judgment_mode: "whole_product"
+input_size: 640
+confidence: 0.35
+judgment_confidence: 0.60
+nms: 0.45
+class_names: ["mcp_normal", "mcp_missing", "camera_normal", "camera_lens_missing"]
+mcp_class: 0
+camera_class: 2
+label_class: -1
+lens_class: -1
+missing_label_class: 1
+missing_lens_class: 3

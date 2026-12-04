@@ -1,0 +1,6 @@
+# C++ domain headers must not match the repository's trained models exclusion.
+!ManufacturingHMI/Models/
+!ManufacturingHMI/Models/*.h
+
+# Visual Studio resource-editor cache is local state.
+*.aps

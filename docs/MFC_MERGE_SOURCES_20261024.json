@@ -1,0 +1,638 @@
+{
+  "time": "2026-10-24 21:13 KST",
+  "local_base": "final-mfc-ui-integration-20261023 (preserved)",
+  "common_git_base": "dd454dc0676ff098db5fd238aabba20f71fb2631",
+  "imported_branch": "feature/opencv",
+  "imported_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+  "candidate": "final-mfc-merged-20261024",
+  "git_checkout": false,
+  "commit_push": false,
+  "files": [
+    {
+      "path": "integration/pc/CMakeLists.txt",
+      "change": "modified",
+      "source_sha256": "e5d211cb7f01469b3b5f9acc827df8454af412b281315403b1bd5c17c368a31e",
+      "sha256": "38f04cdfe6b44409dd02f00c7561258130d7244f03f6c15eeca3b87a638c2830",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "5198d2c7a866c37e3541dae5e162163b8444fec14da235509c343e52c37082e7",
+      "identical_upstream": false
+    },
+    {
+      "path": "integration/pc/include/IntegrationPipeline.h",
+      "change": "modified",
+      "source_sha256": "4f0389ccacf939fe106e12c656ede0e4205aa7014cc0f223c26b79e1a9b7b283",
+      "sha256": "c2b2a876de1a0024cfd8d72b0ae0fdf4058fdbdebd0ad7c14ac77db75099b54c",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "07217794749554f8d69b1719d7735b3624a198932b649c98c9a165a3c2fe917e",
+      "identical_upstream": false
+    },
+    {
+      "path": "integration/pc/include/UploadRecovery.h",
+      "change": "added",
+      "source_sha256": null,
+      "sha256": "4efeff31bdcaad1989c242f82b2ba3f31c176c9e3d8c175de6ddca9a1cf2b3c1",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "4efeff31bdcaad1989c242f82b2ba3f31c176c9e3d8c175de6ddca9a1cf2b3c1",
+      "identical_upstream": true
+    },
+    {
+      "path": "integration/pc/include/UploadRetryState.h",
+      "change": "added",
+      "source_sha256": null,
+      "sha256": "a98a161785ccfd2e252538a07217df37fa7e20fc4c5d8d16988897202c83b3b7",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "a98a161785ccfd2e252538a07217df37fa7e20fc4c5d8d16988897202c83b3b7",
+      "identical_upstream": true
+    },
+    {
+      "path": "integration/pc/README.md",
+      "change": "modified",
+      "source_sha256": "0084e45cc71453009bbd0ca3063922aa05e4dcecefabe970bcb90a99c9cf504f",
+      "sha256": "3afbadd4b30fb5f9fdc84ed4e0e3ac2549c34850717d0206db4b5bbedb7cc16f",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "ee1c51213f54a1fad80e942d6d43a70a0dd1ccc4af2c8d0a986a45b8a3508645",
+      "identical_upstream": false
+    },
+    {
+      "path": "integration/pc/src/IntegrationPipeline.cpp",
+      "change": "modified",
+      "source_sha256": "da49c86436ae5ec169e0153e3d14814373054660b83b5ab08ed8df01cb1e5df7",
+      "sha256": "7cbf22228d090c45768300fe082bf8b5b6ab33256d2fc5d066e3af3c7a77df61",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "3fd8179f23f6e759a6a4bea4fdf0f1a767f1086294b10b812d7027d2e1e3d612",
+      "identical_upstream": false
+    },
+    {
+      "path": "integration/pc/src/UploadOutbox.cpp",
+      "change": "added",
+      "source_sha256": null,
+      "sha256": "63eb3d5c8d464a5923ab8c2c54e8bf2cda835f2879fddb7194a3cc90698748b7",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "63eb3d5c8d464a5923ab8c2c54e8bf2cda835f2879fddb7194a3cc90698748b7",
+      "identical_upstream": true
+    },
+    {
+      "path": "integration/pc/tests/outbox_move_checks.cpp",
+      "change": "added",
+      "source_sha256": null,
+      "sha256": "7a3f9ecbe9e58270da466eaf3c8f1e481a2c3637d9402909c252f93a0e7d2e18",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "7a3f9ecbe9e58270da466eaf3c8f1e481a2c3637d9402909c252f93a0e7d2e18",
+      "identical_upstream": true
+    },
+    {
+      "path": "integration/pc/tests/run_outbox_move_checks.py",
+      "change": "added",
+      "source_sha256": null,
+      "sha256": "d62cb408952beaebcfef505c8ea89dffd49d7acc17a7172e887adca43891abd1",
+      "upstream_commit": null,
+      "upstream_sha256": null,
+      "identical_upstream": false
+    },
+    {
+      "path": "integration/pc/tests/run_upload_retry_checks.py",
+      "change": "added",
+      "source_sha256": null,
+      "sha256": "bba8ee99ac276dfa48053163c8cdc03d8d176528c1dacba060b2b8abcdf19522",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "bba8ee99ac276dfa48053163c8cdc03d8d176528c1dacba060b2b8abcdf19522",
+      "identical_upstream": true
+    },
+    {
+      "path": "integration/pc/tests/upload_recovery_checks.cpp",
+      "change": "added",
+      "source_sha256": null,
+      "sha256": "84e94071bb3b0f48f3f1eba5afa9a9abb883068d6131c7777627a5ba9945aeb3",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "5caa9b75a4932255c139b2d1b449d476897d630b49b728a781e8e3dbcf517477",
+      "identical_upstream": false
+    },
+    {
+      "path": "integration/pc/tests/upload_retry_state_checks.cpp",
+      "change": "added",
+      "source_sha256": null,
+      "sha256": "81d6432bcabff2c187ede2035261e4021277b6d78e70d1a04e3bc3b7b9a919d6",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "81d6432bcabff2c187ede2035261e4021277b6d78e70d1a04e3bc3b7b9a919d6",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Communication/CApiClient.cpp",
+      "change": "modified",
+      "source_sha256": "2ff1a640c5428e32b04b8ff9637b5b0a0566f48f63f7b2e15889d941dc5759ba",
+      "sha256": "d0db5536f8487bfbff9853aeb5b2c51a765af6b3ce2f22598bdce062a9969ddd",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "d0db5536f8487bfbff9853aeb5b2c51a765af6b3ce2f22598bdce062a9969ddd",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Communication/CApiClient.h",
+      "change": "modified",
+      "source_sha256": "766e143f695f4654b0bd8bd198d97b3bd7a43e15aef4bb4e19c843ce7b2e88db",
+      "sha256": "ea977554910aa6679db932db8dabd55f8499f76080d6b37a79e7389b9ebca95e",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "ea977554910aa6679db932db8dabd55f8499f76080d6b37a79e7389b9ebca95e",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Communication/CCameraStatusProbe.h",
+      "change": "added",
+      "source_sha256": null,
+      "sha256": "f2c0bc59fc542ce486aa25f66b3ef93ad91c27a2851ac0e3a2412f4e42eddfc5",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "f2c0bc59fc542ce486aa25f66b3ef93ad91c27a2851ac0e3a2412f4e42eddfc5",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Communication/CInspectionReader.cpp",
+      "change": "modified",
+      "source_sha256": "42762f60a512670e647ead329b937c69b972f9ee7288c104a7c3a503bbefdf01",
+      "sha256": "f0d9baf65b42cbdd99173586742f94a72a887ddd1626d7c7f3efe8f267eb5f21",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "f0d9baf65b42cbdd99173586742f94a72a887ddd1626d7c7f3efe8f267eb5f21",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Communication/CInspectionReader.h",
+      "change": "modified",
+      "source_sha256": "37881181f5d66a1354ac2fe25943ae4c6534cdc16cdb46bd01681d8743094a56",
+      "sha256": "dd087071709652730e157633a6248f4ec16346ce91fd8bfe1c23b4989cae001b",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "dd087071709652730e157633a6248f4ec16346ce91fd8bfe1c23b4989cae001b",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Communication/CQualityParser.cpp",
+      "change": "added",
+      "source_sha256": null,
+      "sha256": "5bea07add89a7783720d118ec46640342bfc6771b443976414a5d0d7e5ed619b",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "5bea07add89a7783720d118ec46640342bfc6771b443976414a5d0d7e5ed619b",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Communication/CQualityParser.h",
+      "change": "added",
+      "source_sha256": null,
+      "sha256": "7dc517d315b1fdd2763fe36c1c16db6eaf4c537a0d0259454359ad3b592a43b7",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "7dc517d315b1fdd2763fe36c1c16db6eaf4c537a0d0259454359ad3b592a43b7",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Communication/CQualityReader.cpp",
+      "change": "added",
+      "source_sha256": null,
+      "sha256": "c99be24e387b7201278deb220271cb4f1f959dacd3e597189d7cee4d601ddd0f",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "c99be24e387b7201278deb220271cb4f1f959dacd3e597189d7cee4d601ddd0f",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Communication/CQualityReader.h",
+      "change": "added",
+      "source_sha256": null,
+      "sha256": "3a4d95913efb1ce4938d5dba3746212d21c242687f41d2b7e7e09ad6a7077fec",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "3a4d95913efb1ce4938d5dba3746212d21c242687f41d2b7e7e09ad6a7077fec",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Communication/CRecentInspectionReader.cpp",
+      "change": "added",
+      "source_sha256": null,
+      "sha256": "2fbfa58393ecc90807cb29874ab952f61d9b8705c7c3999d5c7d921b56b2890d",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "2fbfa58393ecc90807cb29874ab952f61d9b8705c7c3999d5c7d921b56b2890d",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Communication/CRecentInspectionReader.h",
+      "change": "added",
+      "source_sha256": null,
+      "sha256": "a9b634544d2e6b146e844cb7791401c2721065608f6739279dd86c226c861c67",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "a9b634544d2e6b146e844cb7791401c2721065608f6739279dd86c226c861c67",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Core/CDataManager.h",
+      "change": "modified",
+      "source_sha256": "68a62e65bd0ed7e1e811bcc1d05c808816240a26ecfb8c987afe47455092c706",
+      "sha256": "0ad927dd8802117a91b45456aaeb7d25f6f4e61ecfcc17734de99fad70f5abed",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "bbc338ff2250dc2f46c766d09053c40e71de6f2a9dc0e2f56679f4bffd2ea5da",
+      "identical_upstream": false
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Core/CQualityMonitor.cpp",
+      "change": "modified",
+      "source_sha256": "bbf2196b735316450800e49d69c5e941dbb801ceec53c3efd335fa8c5b1c5977",
+      "sha256": "fc25fbb9a3dc9cf441bfe4a13ac00121621d4228e0b025fabfcef6aed1e7e999",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "fc25fbb9a3dc9cf441bfe4a13ac00121621d4228e0b025fabfcef6aed1e7e999",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Core/CQualityMonitor.h",
+      "change": "modified",
+      "source_sha256": "ca0ed81b009e051eceac6107c764f952ea5d0852b720441ee0e6adc754061873",
+      "sha256": "77b7949dac8f0c28f437af8631a951051acb9f58980ad9fc22f1bea48d238b72",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "77b7949dac8f0c28f437af8631a951051acb9f58980ad9fc22f1bea48d238b72",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Core/CVisionIntegration.cpp",
+      "change": "modified",
+      "source_sha256": "630962cae098ea491e88c7dc2e27c75b4df438365423e697a5950426dbb36dbe",
+      "sha256": "360d2a7afaa54e7294353368bef8e666e2f2de325272b0d0add588f5a7870951",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "ae6f17f8bf09fb40169c9e0d45a788741009fa2f1037c63809906e4165d3713e",
+      "identical_upstream": false
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Core/CVisionIntegration.h",
+      "change": "modified",
+      "source_sha256": "4fcfbc5d0c24575893244129406bdc316f8b2bbf61007c89e450945bca4d6600",
+      "sha256": "aa18d2652ca00d331cc5aa58a038eb483894576aa97e9a84bed6a07d9ad30999",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "aa18d2652ca00d331cc5aa58a038eb483894576aa97e9a84bed6a07d9ad30999",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CAdvancedMcuDlg.cpp",
+      "change": "modified",
+      "source_sha256": "10b18e56befa79cba621fa95734ce74671283cf6de450a36566a7be0a3c716fc",
+      "sha256": "b64226a2ab8ac869ff3a22f5126b3928b015822ea72121ce3200ba7a46c5064a",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "4341152eff9c3aa03a618c208bc3841e5bddf454295b07c522a608d97bb52836",
+      "identical_upstream": false
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CAdvancedMcuDlg.h",
+      "change": "modified",
+      "source_sha256": "6f98d789b32cf9f15fa677f8209b507aa77c589b82fdb06c9bf64a8307fd7d26",
+      "sha256": "3d5b016673a6af948acef933d24dac512fff1e802afbda9c6bc74234f1682c02",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "3d5b016673a6af948acef933d24dac512fff1e802afbda9c6bc74234f1682c02",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CCameraPreviewDlg.cpp",
+      "change": "modified",
+      "source_sha256": "7a9168d760020b283387e65ea8e879a63f9f133ec28708a27c993cb1f4d0e664",
+      "sha256": "a1ffb62aff2330070867a2f5bcbebec6ca914159eebc84402f8c7b0cef8ff3d7",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "a1ffb62aff2330070867a2f5bcbebec6ca914159eebc84402f8c7b0cef8ff3d7",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CCameraPreviewDlg.h",
+      "change": "modified",
+      "source_sha256": "b4ebdc05a7d609055fe5815aaef15d2870113fe007c1073ba0efff0dcdfae34b",
+      "sha256": "ad2327a58145ff9ac815be44eeb0870b6a221bbead485b4f1fe7ff206bcf7f22",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "ad2327a58145ff9ac815be44eeb0870b6a221bbead485b4f1fe7ff206bcf7f22",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CConfigDlg.cpp",
+      "change": "modified",
+      "source_sha256": "36454a883b3cd82ef701a29843f0396597d9bc6737d506bc256a55ad774a87d3",
+      "sha256": "82efd22cbda370fe05725b3c2ed5c70214b04e6e2f906dc35174af24b4e1a7a9",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "b6d5cbddf14b0ae69557e83ae3eb89b02177d487e1c78cd5942e5d9864622d25",
+      "identical_upstream": false
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CConfigDlg.h",
+      "change": "modified",
+      "source_sha256": "82ebf95786fceac4e9f7f5bd342c2f7a3d7b448b500ba7415cc3716429546b66",
+      "sha256": "000dde94eb64a04e585f299fd8ff84eff939bf1e1fda68e2200c8aac5fde185a",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "c9d80448781fb59d979a0cf850582ea1e9e951554300ec963ba9f6abf61fbb7b",
+      "identical_upstream": false
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CManualDlg.cpp",
+      "change": "modified",
+      "source_sha256": "e9eb491c19700f110bfb802baa5c39605e2508b09ff123a39e2752f884e5d219",
+      "sha256": "1eb347d8a15bad6e1246c1d4b441aaa453635dce6629bd74b216198ad78e7d1b",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "1eb347d8a15bad6e1246c1d4b441aaa453635dce6629bd74b216198ad78e7d1b",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CManualDlg.h",
+      "change": "modified",
+      "source_sha256": "342e1b652677b6b954c1e31d2cfb18fa411a0c725aedd7884d50417c9fe1eb06",
+      "sha256": "797fa78e9ecd17e75352a36c3b7bb92d7ea7462206d678d499cd453206d3a2ce",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "797fa78e9ecd17e75352a36c3b7bb92d7ea7462206d678d499cd453206d3a2ce",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CMonitoringDlg.cpp",
+      "change": "modified",
+      "source_sha256": "85eb67d009df5b87d4b3a8e85695e87642c2803c42a98b52dc9fb092e1c4069d",
+      "sha256": "f0676cf0799190124096fee86b1ea63d29a0e162be94205b705223d97fdc4cd5",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "415a9abd78adc5a5f9914fdb7ac69ae075dbcae9d2caa67b13ed0c1afe22a9fc",
+      "identical_upstream": false
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CMonitoringDlg.h",
+      "change": "modified",
+      "source_sha256": "52da71d5bf8ecb409bfd91501cd7cf6a1762dc8dd007057fd6eee437f2ac87a6",
+      "sha256": "f04bdd37dbf75a112c14b1b6718aac14b3a6671cf26fb82cacbf857fe7940920",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "e6a228280f63e7ec80a94f5da75d611fa73d4ba091ac575c995ce6f68abc246d",
+      "identical_upstream": false
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/COperatorWidgets.cpp",
+      "change": "modified",
+      "source_sha256": "1958cc6d40a591eed33f158431777997929cf1bbc8872b40de988d175243ab60",
+      "sha256": "9b117f17bb57df736baa2c6a9bba714db44ef6f4882309c920b70d5a7c1ea94f",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "9b117f17bb57df736baa2c6a9bba714db44ef6f4882309c920b70d5a7c1ea94f",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CQualityAlertDlg.cpp",
+      "change": "modified",
+      "source_sha256": "92859bd7784f3e3f6e8623fa3d9d794fa18645415dd0d9e544e80141f606b336",
+      "sha256": "6dd1c2766b498297b0376ccc63251e0ab2bde3eced3c4fdc6764f233a7a238fc",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "6dd1c2766b498297b0376ccc63251e0ab2bde3eced3c4fdc6764f233a7a238fc",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/CQualityAlertDlg.h",
+      "change": "modified",
+      "source_sha256": "207d2beab74f0e1e817360c30b213ab65c087b038003daf8411decad4d463b6e",
+      "sha256": "780765cbbd13bb126161292dffd2cc9a2f6361f5e4e2bc0a5d7f2cdc7d8c1f48",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "780765cbbd13bb126161292dffd2cc9a2f6361f5e4e2bc0a5d7f2cdc7d8c1f48",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/HmiTheme.cpp",
+      "change": "modified",
+      "source_sha256": "dd75e2c5318479163e597dde29795a275f76750724beb7656dd86028e519aaac",
+      "sha256": "2db035c70f37c7f30d7bd48dcebe5f8a4a84e28abe35c2684875c0f7c6906abf",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "e525360b01d577b5890097557ccc1b7c1b85578a2458de6dd5497b3e443497cd",
+      "identical_upstream": false
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Dialogs/HmiTheme.h",
+      "change": "modified",
+      "source_sha256": "878a27d1596e108f52ad4dd2c250396b9f07a7894576ae93778a7bbc9fa09152",
+      "sha256": "fe831847b0defefc002069099d24bab679a2fcd9b07341255df98182e49f1ff1",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "fe831847b0defefc002069099d24bab679a2fcd9b07341255df98182e49f1ff1",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/EnvironmentMonitoring/CEnvironmentDlg.cpp",
+      "change": "modified",
+      "source_sha256": "31f78c8b798c4f4948547cbfd928b3cfdb80bb6bb4d9261849de928d55582c58",
+      "sha256": "b0bc1212108b2071e31c04fd1f1e8cc9a3660a1fe2259d48c4eda099c40a019b",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "7a5127893f3e894973fc9d55f26396375ba873dc599df0685cb78da58e800481",
+      "identical_upstream": false
+    },
+    {
+      "path": "mfc/ManufacturingHMI/EnvironmentMonitoring/CEnvironmentDlg.h",
+      "change": "modified",
+      "source_sha256": "a28c1c791dfe4ed06b1391dcbf10d8f70261190e66e395c6c437dba58488a1e0",
+      "sha256": "d60ec200c67a380b4919c3d04eb053dcf439af3c5a7a2236032a3beffa0d8754",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "1933e1733b57bee33ef68f43acbaa21534519d31a40319382df8d412db3ac1ec",
+      "identical_upstream": false
+    },
+    {
+      "path": "mfc/ManufacturingHMI/ManufacturingHMI.rc",
+      "change": "modified",
+      "source_sha256": "46bc665f4c3b5c46d504097023ee13e07abb470273583444329da3f5ebd06142",
+      "sha256": "d667695f8878509c477db56c69af7e910b0e916e4fb2d7c25d85ae39f70ff9d4",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "d667695f8878509c477db56c69af7e910b0e916e4fb2d7c25d85ae39f70ff9d4",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/ManufacturingHMI.vcxproj",
+      "change": "modified",
+      "source_sha256": "024d0bab4405f5375d4f7477ae486997b73470b2310449d2fa0507a0c2a6dc2c",
+      "sha256": "dad14b4f72a0ad9c66ee4d3b7b5b4bf8d481837ff84336b90799bf20922e1a15",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "dad14b4f72a0ad9c66ee4d3b7b5b4bf8d481837ff84336b90799bf20922e1a15",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/ManufacturingHMI.vcxproj.filters",
+      "change": "modified",
+      "source_sha256": "ac6cf1e61008b8f87306ff5251bca3992c886af4a3e114e345edda18bebdc249",
+      "sha256": "99a2359dd00e59d91095a11408244a8940929357aeb2d3d0e4d8cddaac06c49e",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "99a2359dd00e59d91095a11408244a8940929357aeb2d3d0e4d8cddaac06c49e",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/ManufacturingHMIDlg.cpp",
+      "change": "modified",
+      "source_sha256": "60f372e518e7c5b8a0693c5e8c16dc89cd16493c12807ca8f57464e05b27a781",
+      "sha256": "fdf087b7754f89bad353409fb347d7715b4138c1f6da3853c7b05adce6cdbd2f",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "6fecc99cf8d8927e83f3b7e2786e3498b2c24ecdf30a003b607a8bac394575e6",
+      "identical_upstream": false
+    },
+    {
+      "path": "mfc/ManufacturingHMI/ManufacturingHMIDlg.h",
+      "change": "modified",
+      "source_sha256": "b64bbdc7c27fd7de20c4335bb78ed466cd86a5d5b19b408ff9fc9dcdc6f096a2",
+      "sha256": "98a3eb80db8cca8b630092556cae797fa1116ddd172add94f52a126d8eae7291",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "98a3eb80db8cca8b630092556cae797fa1116ddd172add94f52a126d8eae7291",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/MfcUiIntegrationChecks.vcxproj",
+      "change": "modified",
+      "source_sha256": "c9b42b05fb851a083d8e05cfaa2520efbfc9f315ddb2cad8da0bf12f97f0ebdf",
+      "sha256": "7c4e1c5b5c1c7bb813925be444bfbb0120cf0156020d1c24a8845f776d629066",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "7c4e1c5b5c1c7bb813925be444bfbb0120cf0156020d1c24a8845f776d629066",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Models/ApiInspection.h",
+      "change": "modified",
+      "source_sha256": "c3f96f446d1ef2a46d0ac80040202442faeac1c3ea8de16321f2f909c6951c94",
+      "sha256": "caac0f69734a85c470d8318239172c267a6d9340a3adbc0bda63d30b71fb498b",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "caac0f69734a85c470d8318239172c267a6d9340a3adbc0bda63d30b71fb498b",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Models/QualityStatus.h",
+      "change": "modified",
+      "source_sha256": "5c26d74f327788faa96a599afff492d8bfb45cd50d41c01895eb5020381d0857",
+      "sha256": "79045c5d4aec8e67e40ee5edd7c5dae28f932105ef5346af96c84c4e260fcc37",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "79045c5d4aec8e67e40ee5edd7c5dae28f932105ef5346af96c84c4e260fcc37",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI/resource.h",
+      "change": "modified",
+      "source_sha256": "a8decfa0c81660a8484e300bc65d480a46c1d2c099ae0ea4e432e8ee81caf0da",
+      "sha256": "2f0b1c392f31c763d0adb0ed3eccc43928a711c3afe808db8ecb18ffd36298ad",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "2f0b1c392f31c763d0adb0ed3eccc43928a711c3afe808db8ecb18ffd36298ad",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/ManufacturingHMI.sln",
+      "change": "modified",
+      "source_sha256": "bde2bf6ace0ce1b8a5c2e85031ae8d714f4929c6cf61f3c4d09e72d15dcb5338",
+      "sha256": "88699c0b8e7e4052d8246a79fc5bcb3359890cb381aae7c4ac97fe23a0819b49",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "88699c0b8e7e4052d8246a79fc5bcb3359890cb381aae7c4ac97fe23a0819b49",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/README.md",
+      "change": "modified",
+      "source_sha256": "dea9988485f93fc7ec996ba004d14bf7fea97e0ba94bd79221624380c9aac3bd",
+      "sha256": "920d4d9bd0df736b1c2a839c5dbd64c2e3dd17efc924cd9577385146fe7b4b65",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "a21af6582c614b04350b25c0bf07763813c6831b2d28dc70b4aad99aa2ff5382",
+      "identical_upstream": false
+    },
+    {
+      "path": "mfc/RECENT50_CLIENT_20261023.md",
+      "change": "added",
+      "source_sha256": null,
+      "sha256": "91459428c245cf93a0b980c5e210e300ab723e40ad2ea29c9580ba36ad183372",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "91459428c245cf93a0b980c5e210e300ab723e40ad2ea29c9580ba36ad183372",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/tests/recent50_checks.cpp",
+      "change": "added",
+      "source_sha256": null,
+      "sha256": "4831b99ad75a29ada1aa588850def5fd8def44c14ad946fdae4c04740e4d4c66",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "535eb07826c7296ae4ca6231f41a6345d6c8eb36f344dbe8f53908ce503cf926",
+      "identical_upstream": false
+    },
+    {
+      "path": "mfc/tests/run_recent50_checks.py",
+      "change": "added",
+      "source_sha256": null,
+      "sha256": "853d2be49e13f21be60098d953b2a8e011fcdc25d72346ba3087b8e0090d95ee",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "853d2be49e13f21be60098d953b2a8e011fcdc25d72346ba3087b8e0090d95ee",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/UI_API_MERGE_20261023.md",
+      "change": "added",
+      "source_sha256": null,
+      "sha256": "dc235bd700fc921fe0cb4c0f94fade9d36f0d3e7cfb3b4b5d72de6064dcb570d",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "dc235bd700fc921fe0cb4c0f94fade9d36f0d3e7cfb3b4b5d72de6064dcb570d",
+      "identical_upstream": true
+    },
+    {
+      "path": "mfc/UI_STORAGE_FOLLOWUP_20261023.md",
+      "change": "added",
+      "source_sha256": null,
+      "sha256": "e7807a0675911e82dc79ff7520f9ce124fae99808b1dd349c682a4881878937e",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "e7807a0675911e82dc79ff7520f9ce124fae99808b1dd349c682a4881878937e",
+      "identical_upstream": true
+    },
+    {
+      "path": "tests/integration/inspection_reader_check.cpp",
+      "change": "modified",
+      "source_sha256": "26553206222a9010669a8b8241e5c7bd6444eacb4f901d667fcadd8c848cdc0b",
+      "sha256": "281c44e87dc3c1456cbbc72697ba1115e8c8dbd8603e97208693c0eeb1c0fee0",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "741831f10e65e2233cbfe6d0a98d7fdedd2a2711fb175c1955b2a6b069266cf3",
+      "identical_upstream": false
+    },
+    {
+      "path": "tests/integration/mfc_ui_integration_check.cpp",
+      "change": "modified",
+      "source_sha256": "f41180d49470d02f24ba402cd47c03cc3cb69750a36b4d291e27a6ab56032548",
+      "sha256": "7eefd698f563bcc2e44215769e16c82307669e63275d3eaff7acca4c115c4417",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "d08782751b30898b9b6fbb5fcedc8f5f7bf672771ac7aa396aa58eaea7d5f061",
+      "identical_upstream": false
+    },
+    {
+      "path": "tests/integration/operator_sequence_check.cpp",
+      "change": "modified",
+      "source_sha256": "4ca87621d64141bcc4d966d556b2d8b768676f533b0027213e90697eb05037cf",
+      "sha256": "46bb1fb81213c6bb85e552bcac260003fe6157d051c8ddc25f61099e006c4ffb",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "4ca87621d64141bcc4d966d556b2d8b768676f533b0027213e90697eb05037cf",
+      "identical_upstream": false
+    },
+    {
+      "path": "tests/integration/quality_reader_merge_check.cpp",
+      "change": "added",
+      "source_sha256": null,
+      "sha256": "96c120027d33f637491529a69ec6c8adcf92547a4a16f33da93eff9673cf12da",
+      "upstream_commit": null,
+      "upstream_sha256": null,
+      "identical_upstream": false
+    },
+    {
+      "path": "tests/integration/run_quality_reader_merge_checks.py",
+      "change": "added",
+      "source_sha256": null,
+      "sha256": "98d741232fa134d4c639db5b0d64e0fa91704d31c1ea90550b32e78684c59f8a",
+      "upstream_commit": null,
+      "upstream_sha256": null,
+      "identical_upstream": false
+    },
+    {
+      "path": "tests/integration/startup_configuration_check.cpp",
+      "change": "modified",
+      "source_sha256": "6242ef42fa579191584e757797e1ecae5959467d34ff2de73d16d74ec055a0b2",
+      "sha256": "05517da7277abc9764115614ed1db736ca417b952525ebcb038f5dc918e867e5",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "0c2eed76b6346a85640260394f6d495038e7ae52889b047ebe46afd47d96ff42",
+      "identical_upstream": false
+    },
+    {
+      "path": "vision/runtime/automatic/http_result_client.cpp",
+      "change": "modified",
+      "source_sha256": "e61805c59974fad1885282d79fcf8d6e7e12a366c8708708042f3593d732417f",
+      "sha256": "8775bf7cab400ba2c6e1e1f541c8c3cac74e9bf1e705d2ba79cf695673d5a29a",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "8775bf7cab400ba2c6e1e1f541c8c3cac74e9bf1e705d2ba79cf695673d5a29a",
+      "identical_upstream": true
+    },
+    {
+      "path": "vision/runtime/automatic/outbox.cpp",
+      "change": "modified",
+      "source_sha256": "d755938c425d5fa57aaa499a724ffb61c95521399c8c80bb115de0b2b6748dbb",
+      "sha256": "8ab87084d35212f05ebea98febce28aea33d27e56585bada170e149cafb5a643",
+      "upstream_commit": "ad11797349af51f372f5e67d8c83930572d7ef68",
+      "upstream_sha256": "8ab87084d35212f05ebea98febce28aea33d27e56585bada170e149cafb5a643",
+      "identical_upstream": true
+    }
+  ],
+  "source_integrity": {
+    "files": 827,
+    "changed": 0
+  },
+  "deleted": []
+}

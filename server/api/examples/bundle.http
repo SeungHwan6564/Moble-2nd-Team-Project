@@ -1,0 +1,56 @@
+﻿@server = http://127.0.0.1:5000
+
+### 시험용 자동 ID 생성: 결과는 PC 보관 필요, DB 회차 생성 아님
+POST {{server}}/api/v1/inspection-bundles/identity
+
+### MCP3008 통합 시험: 상단 라벨 누락 + 좌측 3·6 누락 + 우측 통과
+# 아래 ID·판정·시각은 시험 자료다. 실제 YOLO 결과가 아니다.
+POST {{server}}/api/v1/inspection-bundles/validate
+Content-Type: application/json
+
+{
+  "schema_version": 2,
+  "inspection_id": "11111111111111111111111111111111",
+  "request_id": "22222222222222222222222222222222",
+  "component_type": "MCP3008",
+  "cameras": [
+    {
+      "position": "TOP", "status": "DEFECT",
+      "criteria_version": "TEST-YOLO-v1", "inspected_at": "2026-10-19T10:00:00Z",
+      "defects": [{"defect_type": "MCP_LABEL_MISSING"}]
+    },
+    {
+      "position": "LEFT", "status": "DEFECT",
+      "criteria_version": "TEST-OpenCV-v1", "inspected_at": "2026-10-19T10:00:01Z",
+      "defects": [
+        {"defect_type": "MCP_PIN_MISSING", "pin_number": 3},
+        {"defect_type": "MCP_PIN_MISSING", "pin_number": 6}
+      ]
+    },
+    {
+      "position": "RIGHT", "status": "PASS",
+      "criteria_version": "TEST-OpenCV-v1", "inspected_at": "2026-10-19T10:00:01Z",
+      "defects": []
+    }
+  ]
+}
+
+### 카메라 모듈 통합 시험: 상단 렌즈 누락, 측면은 해당 없음
+POST {{server}}/api/v1/inspection-bundles/validate
+Content-Type: application/json
+
+{
+  "schema_version": 2,
+  "inspection_id": "33333333333333333333333333333333",
+  "request_id": "44444444444444444444444444444444",
+  "component_type": "CAMERA_MODULE",
+  "cameras": [
+    {
+      "position": "TOP", "status": "DEFECT",
+      "criteria_version": "TEST-YOLO-v1", "inspected_at": "2026-10-19T10:00:00Z",
+      "defects": [{"defect_type": "CAM_LENS_MISSING"}]
+    },
+    {"position": "LEFT", "status": "NOT_REQUIRED", "defects": []},
+    {"position": "RIGHT", "status": "NOT_REQUIRED", "defects": []}
+  ]
+}

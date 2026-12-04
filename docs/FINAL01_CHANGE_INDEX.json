@@ -1,0 +1,839 @@
+{
+  "recorded_at": "2026-10-22T10:17:34.468067+09:00",
+  "base_commit": "4758be3c22d664cb00632578b6616f0066e1a565",
+  "branch": "codex/final-integration",
+  "staged_files": 0,
+  "entries": [
+    {
+      "path": "AGENTS.md",
+      "git_status": " M",
+      "sha256": "8035c04e49ad09cb6757a674c3151db174724f48a147f7fc93e19c4d75322c6d"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "git_status": " M",
+      "sha256": "919569e5f044b6dcef6c6ca17e1e69a27458c870ad4cd5ba31623c28a022d0cf"
+    },
+    {
+      "path": "README.md",
+      "git_status": " M",
+      "sha256": "c4a58f077f58672bab53767d3b56d5672454ae58a88590fbcb9b82854833c75a"
+    },
+    {
+      "path": "docs/DECISIONS.md",
+      "git_status": " M",
+      "sha256": "488b1da7bf082c8094482e2e1af41872faafc1376a944e43566501510cbb8cd8"
+    },
+    {
+      "path": "docs/HANDOFF.md",
+      "git_status": " M",
+      "sha256": "10044d7485d48539b95d5c67c5ce9f11b3157251698cef4449982da0696a51bb"
+    },
+    {
+      "path": "docs/INTEGRATION_CHANGELOG.md",
+      "git_status": " M",
+      "sha256": "7e310053386474884cb2aa5169f1f6d16c15f631732294b3fd8c2ee1400c3e33"
+    },
+    {
+      "path": "docs/PROJECT_CONTEXT.md",
+      "git_status": " M",
+      "sha256": "cbca02745bc9c4cb29ec7fa8d7c1be145747d708e05db28057a569c67cec6776"
+    },
+    {
+      "path": "docs/PROJECT_PLAN.md",
+      "git_status": " M",
+      "sha256": "f9c78fba63e1411cbf217e62bde2c6c22add27ab50007d60ef0140f5cc2b91ff"
+    },
+    {
+      "path": "integration/pc/README.md",
+      "git_status": " M",
+      "sha256": "26e324d568b9158eb4af4c0310aecb81a4318ede4526798e45ebb7dd8fd30f6f"
+    },
+    {
+      "path": "integration/pc/tests/mfc_pipeline_checks.cpp",
+      "git_status": " M",
+      "sha256": "4d653b722251d6c62d7d890ac0fdd036f9b393d01c32948243cb7e83edc577cd"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Communication/CInspectionReader.cpp",
+      "git_status": " M",
+      "sha256": "42762f60a512670e647ead329b937c69b972f9ee7288c104a7c3a503bbefdf01"
+    },
+    {
+      "path": "mfc/ManufacturingHMI/Communication/CInspectionReader.h",
+      "git_status": " M",
+      "sha256": "37881181f5d66a1354ac2fe25943ae4c6534cdc16cdb46bd01681d8743094a56"
+    },
+    {
+      "path": "server/README.md",
+      "git_status": " M",
+      "sha256": "1a832a6d81b1ba79d0fde56a2499cee8d21e564de2637abb664937ebde1c99aa"
+    },
+    {
+      "path": "server/api/.gitignore",
+      "git_status": " M",
+      "sha256": "33a32fd068d79423cc912b61b69c4be9294bfd2cae148950d4212df7c1431364"
+    },
+    {
+      "path": "server/api/Directory.Build.props",
+      "git_status": " M",
+      "sha256": "d9ffd3f5eef78e751b794a40d1f850f4bd7b0f18d51d096cffac64ed9f7a8aed"
+    },
+    {
+      "path": "server/api/Manufacturing.Server.sln",
+      "git_status": " M",
+      "sha256": "fb0c5cf29cd8fe848ef8b973ea0e76eec9d230adaa108ab97c0e41439c713269"
+    },
+    {
+      "path": "server/api/NuGet.Config",
+      "git_status": " M",
+      "sha256": "f75f6771f370b93b5868503a775175716251362f0b60d6e6738bfd05568a6eea"
+    },
+    {
+      "path": "server/api/README.md",
+      "git_status": " M",
+      "sha256": "aec3551bfcce72cd6568121c656a73ad7ef33aae8996f32ee46b6d38729063fb"
+    },
+    {
+      "path": "server/api/examples/bundle.http",
+      "git_status": " M",
+      "sha256": "e750f6469c2979727959d67e428d84e7b50c7b9a47fdff042d4d9da03c41690f"
+    },
+    {
+      "path": "server/api/examples/inspection.http",
+      "git_status": " M",
+      "sha256": "8f8d3361394580fda41b3a7052f17e2979f7f34bb4013f69a78f1aa1e138e587"
+    },
+    {
+      "path": "server/api/examples/mfc.http",
+      "git_status": " M",
+      "sha256": "4df9bf2b42865b5b4528df05f586ad4d596d308e563dfb57cf0878d8f54d090f"
+    },
+    {
+      "path": "server/api/global.json",
+      "git_status": " M",
+      "sha256": "2bf8a8b05c321e8667287071d9ea780178c4330c51243572c662475763d6e83d"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Controllers/DatabaseController.cs",
+      "git_status": " M",
+      "sha256": "e62d808b98d1f26eb17486a0faaf47929d358714ff4bfd635b4accbf1e11af67"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Controllers/HealthController.cs",
+      "git_status": " M",
+      "sha256": "fb80d105f6ca9742107f4411c304bb6d641b2fe39f73979cd6062a19b16cb0d6"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Controllers/InspectionBundlesController.cs",
+      "git_status": " M",
+      "sha256": "aac95a6fc8a44386727953efdb16c83a69ee7578ba767d01b04d1e1dc46a41bb"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Controllers/InspectionsController.cs",
+      "git_status": " M",
+      "sha256": "7d8ef36ef1b29df64a39a13d8ee1dfd45c8ac3dcbc1df5e9ff39c9b272d63aa4"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Controllers/MfcController.cs",
+      "git_status": " M",
+      "sha256": "9248f52d011c6b6e46feada358f6a7ee76fd844e5610474c3fb556dc2bfcc262"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Controllers/PassagesController.cs",
+      "git_status": " M",
+      "sha256": "102ea545ce0a52aa87e0d611f7206c4c34975d402385e8e149d9ebeeb3591004"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/DTOs/HealthResponse.cs",
+      "git_status": " M",
+      "sha256": "74cd00c426511cb1de25a8271a40f52fec6d82b71157c1307c001d418b67518e"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/DTOs/InspectionBundleRequest.cs",
+      "git_status": " M",
+      "sha256": "11a50384685cce4cf759958c3bef300b9d29e7c4108b0d355675f50bbb697645"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/DTOs/InspectionValidationRequest.cs",
+      "git_status": " M",
+      "sha256": "1efd58cdc4e86aa27eb2ee80b4aff9b5930a8a3f8c98ed7011750b421df0b631"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/DTOs/MfcInspectionResponse.cs",
+      "git_status": " M",
+      "sha256": "e49338835c87bd05c33bc8b1fc0ada7fb3f1b1c1bbe78a0049afa43427aa3ff6"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/DTOs/PassageResponse.cs",
+      "git_status": " M",
+      "sha256": "39030d01ca49ac9ec6274a8bddbf764d9a7fc0da1e0078b23e215eb0f12ebd07"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Data/InspectionDatabase.cs",
+      "git_status": " M",
+      "sha256": "47ab55456898ef5ea1eb24f75489b3491454a7346dd2da71632c5bab23986b21"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Manufacturing.Server.csproj",
+      "git_status": " M",
+      "sha256": "db4b71feffc0ca04cfe7d32f870b9d580a6b1fe33dd1686f7617aef452541a8d"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Program.cs",
+      "git_status": " M",
+      "sha256": "e0daa6c5c4e3be610d6f5da0eea07b088e8c3a5893384f68f7b8adf725085ed1"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Properties/launchSettings.json",
+      "git_status": " M",
+      "sha256": "d91747d51881a2a39a94478cfa58e7f913382c5ba69c3448d186b26d0e92a502"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Repositories/InspectionRepository.cs",
+      "git_status": " M",
+      "sha256": "111261a4e38a2d7d9bf6415089c56828c6cc7d702fdb09c2ea1129939e51745f"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Services/InspectionBundleService.cs",
+      "git_status": " M",
+      "sha256": "aaf94e748b4347fbfb6c98ead17f4fb0cf8c0869309a7893675294debc63b16a"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Services/InspectionImageService.cs",
+      "git_status": " M",
+      "sha256": "2aba3d520bc5860d0afaa22e1ebe149d3fa83464783b71ec32d496d0ab49c2f8"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Services/InspectionQueryService.cs",
+      "git_status": " M",
+      "sha256": "b57ac3823da5c6e8cc86b6dc8e0e0b7b2ce3a39e60e076c82298cab7f98a5934"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Services/MfcInspectionService.cs",
+      "git_status": " M",
+      "sha256": "bb52b5e1c3a6780a661d575f7d87141d9fce9825bacc9db731562ed4ba156264"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/appsettings.Local.example.json",
+      "git_status": " M",
+      "sha256": "77298aa173109c6e38ac3066f344213e7ced613a6005ebb390592c40831f5c4e"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/appsettings.json",
+      "git_status": " M",
+      "sha256": "eb877168d75c459cadff80c5d5c8638b86aeb2ca60710c4b8d62db07867b007e"
+    },
+    {
+      "path": "server/api/실행.cmd",
+      "git_status": " M",
+      "sha256": "ac38f08561ee39fe2971212663dc5db190f154cb97f63f71c9a443d013db75f3"
+    },
+    {
+      "path": "server/api/실행_MFC연결시험.cmd",
+      "git_status": " M",
+      "sha256": "2c38c7b9b577604e690e4f50e6d58a5ce4159382659ad34832ece502b449bd49"
+    },
+    {
+      "path": "server/database/ERD.mmd",
+      "git_status": " M",
+      "sha256": "4942fece318bc2944f24b0042ac21855b767babc401de05d0b37bf04f29f86ab"
+    },
+    {
+      "path": "server/database/README.md",
+      "git_status": " M",
+      "sha256": "40d0ebac337b5d0844f7b86d0af29f556ea758a3bc994510a4928167de4aa7ad"
+    },
+    {
+      "path": "server/database/TABLE_CHECKLIST_2026-10-20.md",
+      "git_status": " M",
+      "sha256": "53626d0b11a29d00652228fe029729cdd846446c8744c79e8d42f8868ba59042"
+    },
+    {
+      "path": "server/database/checks/read_only_table_checks.sql",
+      "git_status": " M",
+      "sha256": "aa41130515f6cf1d2069ffbf67d997caa6fbc784f4a8702b4fa482c9e0c4ea71"
+    },
+    {
+      "path": "server/database/schema.sql",
+      "git_status": " M",
+      "sha256": "a54d765ec3ddb39dec683dc4062cc630ef9171f13ea54e131d0cef162bb47187"
+    },
+    {
+      "path": "server/database/seed_test_data.json",
+      "git_status": " M",
+      "sha256": "f20cfc0d08825251942f6ceb4fb77e3c76c122e58d94bd429c4b82647bbd5d73"
+    },
+    {
+      "path": "server/flask_app/.env.example",
+      "git_status": " M",
+      "sha256": "448076bd689c6576e179777fab24cff5909bc4f37a23b916f86f2f3317691476"
+    },
+    {
+      "path": "server/flask_app/API_INTEGRATION.md",
+      "git_status": " M",
+      "sha256": "fc1b998da038a6e3b35cdb46d24986628ead8aadceef2fe53b60b717e36dffae"
+    },
+    {
+      "path": "server/flask_app/README.md",
+      "git_status": " M",
+      "sha256": "4cf4671e27e5a06376d5e14fb7d65e13eebd12cb7055812a68182c833b3fad46"
+    },
+    {
+      "path": "server/flask_app/WORK_REPORT.md",
+      "git_status": " M",
+      "sha256": "84b6ba84933de79236d25439881bf0d3d3620e339decd37c0f415279f1deb1cb"
+    },
+    {
+      "path": "server/flask_app/app/__init__.py",
+      "git_status": " M",
+      "sha256": "39a2d84a68b7732db6ef2ddc5b1c3a38bf72358be5876881479568eb9dfe7612"
+    },
+    {
+      "path": "server/flask_app/app/api.py",
+      "git_status": " M",
+      "sha256": "2618f6cea8213a136eec6035290b1904c098127a5132f5a918d8910c02acd3f1"
+    },
+    {
+      "path": "server/flask_app/app/api_client.py",
+      "git_status": " M",
+      "sha256": "92d4f417200554fde79594c1911d83087fb072c832dcfbb278edcf2dc189d83a"
+    },
+    {
+      "path": "server/flask_app/app/api_web.py",
+      "git_status": " M",
+      "sha256": "579525ebd5fd1785588720bf249f61110fd86ba57cfe1909b8efb1224a398a39"
+    },
+    {
+      "path": "server/flask_app/app/catalog.py",
+      "git_status": " M",
+      "sha256": "47afb5a01f4c7ddebf52f41493eda1ab4d30e461ecb7af20031cd81324820c4e"
+    },
+    {
+      "path": "server/flask_app/app/config.py",
+      "git_status": " M",
+      "sha256": "9486496e0319e76a1cb553dac017347bd57066ae3190e79983698cfe58e824ff"
+    },
+    {
+      "path": "server/flask_app/app/dashboard.py",
+      "git_status": " M",
+      "sha256": "467942ab18c1ea9abc2b1c717c94d86debc288f487f0097cee04e8d9e008a237"
+    },
+    {
+      "path": "server/flask_app/app/database_config.py",
+      "git_status": " M",
+      "sha256": "4e93a22b00dbb0425cd60be8f740b7bc45808fe41e9c5418c8801c4c162b5970"
+    },
+    {
+      "path": "server/flask_app/app/database_tools.py",
+      "git_status": " M",
+      "sha256": "cc8245d8810da994d02940e46bd9520236838069011c06321797523aa513ad01"
+    },
+    {
+      "path": "server/flask_app/app/demo_data.py",
+      "git_status": " M",
+      "sha256": "a771a097f096ed2f38322fc9f6fa6e871ff2c7f91bd36cbdee819871fd91c067"
+    },
+    {
+      "path": "server/flask_app/app/demo_upgrade.py",
+      "git_status": " M",
+      "sha256": "8907afafaa34451aa88984600dcd7d8968decc41d21ca24e802356fc116de151"
+    },
+    {
+      "path": "server/flask_app/app/extensions.py",
+      "git_status": " M",
+      "sha256": "cf1c53b08c6c73115eee2a5884c898264df1de2881b3cd095bb95c4ee3b6e772"
+    },
+    {
+      "path": "server/flask_app/app/management.py",
+      "git_status": " M",
+      "sha256": "92d82b38975a2542b74363290065e0b38bf212e1ea9d2d627f597d417d535247"
+    },
+    {
+      "path": "server/flask_app/app/models.py",
+      "git_status": " M",
+      "sha256": "486f28f9d2a104edf52704494bde96a60fb8c9a99d6da1b47f9ab60c42a811ac"
+    },
+    {
+      "path": "server/flask_app/app/presentation.py",
+      "git_status": " M",
+      "sha256": "0c3b24a4644e66785cab083e42a7ae496e6eae93130e6b70f15f0d5e0e7e07f0"
+    },
+    {
+      "path": "server/flask_app/app/preview_data.py",
+      "git_status": " M",
+      "sha256": "5e419d057bc3d7d6fa9394cbec00aa7b5e4a9ff4fde720d6554b3b988bc301a8"
+    },
+    {
+      "path": "server/flask_app/app/schema.py",
+      "git_status": " M",
+      "sha256": "fc2d3992553c45f402ae66557af3bb2e448190be53838d1cf91960a7ec98559b"
+    },
+    {
+      "path": "server/flask_app/app/services.py",
+      "git_status": " M",
+      "sha256": "0a0279750e33f45e9d601f594c3e01b7a87925a7a9075cd9ba561620b082b057"
+    },
+    {
+      "path": "server/flask_app/app/static/api_dashboard.css",
+      "git_status": " M",
+      "sha256": "0e363a01801bdc8b2fe93c299a4e8573aab65ee355635b562689cbd79d19b3fb"
+    },
+    {
+      "path": "server/flask_app/app/static/api_dashboard.js",
+      "git_status": " M",
+      "sha256": "0328ba383c4cd60bd0c86492503a878b2bdc5b899d00e8222b40bf43b91ac828"
+    },
+    {
+      "path": "server/flask_app/app/static/brand.svg",
+      "git_status": " M",
+      "sha256": "15977821d167e160980a769df6d3e2549fdade304fc5d98e6b790f1480aab438"
+    },
+    {
+      "path": "server/flask_app/app/static/dashboard.css",
+      "git_status": " M",
+      "sha256": "e90419e690fd34ffc5dc78be77ccf0306603fb171978955b551f977700682ec1"
+    },
+    {
+      "path": "server/flask_app/app/static/dashboard.js",
+      "git_status": " M",
+      "sha256": "4e2ceb8d5aeb3300a75aecc99c9177fc77139d5070b2ddfbe4a9e320ec615f43"
+    },
+    {
+      "path": "server/flask_app/app/templates/_history_panel.html",
+      "git_status": " M",
+      "sha256": "d83819f188e6104da16dc64f64bc74349d35b0a42fe7036e29d0e8c16bc9f97a"
+    },
+    {
+      "path": "server/flask_app/app/templates/_icons.html",
+      "git_status": " M",
+      "sha256": "ad9e9ac4eb13f891ca627e67470d42fa77e45b89e8c68e8cc8d0a1ada75aadd5"
+    },
+    {
+      "path": "server/flask_app/app/templates/api_dashboard.html",
+      "git_status": " M",
+      "sha256": "598037222df3bee1e0d4827aba5c69775c9cf4d5fedaf99bc8379c86466add88"
+    },
+    {
+      "path": "server/flask_app/app/templates/dashboard.html",
+      "git_status": " M",
+      "sha256": "bf3e68409305987056d9ecde5bfd89eefd659cac77e3b1e8e2b41762e6191354"
+    },
+    {
+      "path": "server/flask_app/app/validation.py",
+      "git_status": " M",
+      "sha256": "b4d5f72772d882a12f055cb980a3328fad06bcff076132dd092d39291bf4d07f"
+    },
+    {
+      "path": "server/flask_app/demo.cmd",
+      "git_status": " M",
+      "sha256": "817069751679ed906b330627987ffbf8669a53d847aab852a0555ff19e7ab459"
+    },
+    {
+      "path": "server/flask_app/docs/API.md",
+      "git_status": " M",
+      "sha256": "942671877ae37562a7fd367396178e71111e66177a70e95b2b33c942e761f1fd"
+    },
+    {
+      "path": "server/flask_app/docs/PI_RUNBOOK_2026-10-20.md",
+      "git_status": " M",
+      "sha256": "4052bc7353e10dbc7f782ea94ebfdbe1258de2852861845e1e713b9332ca18fc"
+    },
+    {
+      "path": "server/flask_app/docs/inspection.postman_collection.json",
+      "git_status": " M",
+      "sha256": "fd291104073ca4729c12ac8e48553c5a71fe1be12f5549f30c7fb175e0b6887d"
+    },
+    {
+      "path": "server/flask_app/pytest.ini",
+      "git_status": " M",
+      "sha256": "fd1c694b49e80ec2b8ad928ffa71300020567d5f92fd2273388186ef48f6ab89"
+    },
+    {
+      "path": "server/flask_app/requirements-database-tools.txt",
+      "git_status": " M",
+      "sha256": "3870328c639d1fa6985939d1d58577e90de0cc4c8bc20be7de47eb11d0e27247"
+    },
+    {
+      "path": "server/flask_app/requirements-dev.txt",
+      "git_status": " M",
+      "sha256": "8636f9ab1a075be9f3039e2a6471837259c4f36b625bcaf7a3d9a1edd2419c6d"
+    },
+    {
+      "path": "server/flask_app/requirements-lock.txt",
+      "git_status": " M",
+      "sha256": "be8dd47e28d88e563ca29477b6d1a54614917d43e4b6472429cd123908f6a87b"
+    },
+    {
+      "path": "server/flask_app/requirements.txt",
+      "git_status": " M",
+      "sha256": "01a954a99c18309b37f2b7dcb495bc76ba2c0ed1bb1b5c0c3f4b0fe7c2a4ac0b"
+    },
+    {
+      "path": "server/flask_app/run.py",
+      "git_status": " M",
+      "sha256": "1002b140329d24df4868555b9f090582135c49c1430619a60b342023e7e8f967"
+    },
+    {
+      "path": "server/flask_app/scripts/demo.py",
+      "git_status": " M",
+      "sha256": "2e4001835292917673c80c526de0940e60c74654ad0372645bf188db020729b0"
+    },
+    {
+      "path": "server/flask_app/scripts/initialize_schema.py",
+      "git_status": " M",
+      "sha256": "5eb196adeefa861278b6d2e7b6884328597c0398a337ea3c0781776476b57c7d"
+    },
+    {
+      "path": "server/flask_app/scripts/load_test_data.py",
+      "git_status": " M",
+      "sha256": "bf24e97ba0d7c196bf9ab36b0394ce6559dc597859bcf4bc84342fba68d126f7"
+    },
+    {
+      "path": "server/flask_app/scripts/pi/link_flask_api_b2e1037.py",
+      "git_status": " M",
+      "sha256": "bbe9f5afbc43272603cd9bd8270351dbbb225d778f1138820a254629b5464883"
+    },
+    {
+      "path": "server/flask_app/scripts/prepare_dashboard.py",
+      "git_status": " M",
+      "sha256": "471854869544874045e7636583780c34cba16c72f2e1756ac68f1475a8cf63ca"
+    },
+    {
+      "path": "server/flask_app/scripts/setup_database.py",
+      "git_status": " M",
+      "sha256": "a07afe3398903e880e2b49891016493e02a555cdbda5e749084342b38b4eb9ba"
+    },
+    {
+      "path": "server/flask_app/setup.cmd",
+      "git_status": " M",
+      "sha256": "908fa232169ec9d2f6e8a58a872364c394b801bf54b0df50f20e51df9a78a843"
+    },
+    {
+      "path": "server/flask_app/start.cmd",
+      "git_status": " M",
+      "sha256": "a0ffa5efe901b52e9176f862e23fc9a08464124bbedcfbe33d09141cc1ca6f8e"
+    },
+    {
+      "path": "server/flask_app/tests/conftest.py",
+      "git_status": " M",
+      "sha256": "9d88ddb4350fb43ea90158b2ae66d265dbb12a2ebafcacb13ca9503b279404b0"
+    },
+    {
+      "path": "server/flask_app/tests/test_api.py",
+      "git_status": " M",
+      "sha256": "5e257ea7aeb1eb21bd754d5107d33cd14111d782af5d681c45d8305cb5634a48"
+    },
+    {
+      "path": "server/flask_app/tests/test_dashboard.py",
+      "git_status": " M",
+      "sha256": "4007fc9880bf519d0c19a4f5c1a89e69c7a648316f3c9583717c6c343a7f9d75"
+    },
+    {
+      "path": "server/flask_app/tests/test_errors.py",
+      "git_status": " M",
+      "sha256": "d002c0315fbf9b95ee62bb56be441d596675e40d698f32a2c042269026ff6ae3"
+    },
+    {
+      "path": "server/flask_app/tests/test_management.py",
+      "git_status": " M",
+      "sha256": "c131d7891bf9fe10bf6453d6d282caf965fc071ced1c9c0f5e699c24b01be97d"
+    },
+    {
+      "path": "server/flask_app/tests/test_schema.py",
+      "git_status": " M",
+      "sha256": "163bfc0d4036cdc2c627676b77ec466aab6ec32fbf560c147264e6e757c0c8f6"
+    },
+    {
+      "path": "server/flask_app/tests/test_scope_revision.py",
+      "git_status": " M",
+      "sha256": "c61a1727db39ac70852e80608aa131a07b8fc8c2f25903079b67af014aed46a8"
+    },
+    {
+      "path": "server/flask_app/tests/test_setup.py",
+      "git_status": " M",
+      "sha256": "78a75d9bc64d08150243363d0d7d36d5c236558d2da095876daceb0127635349"
+    },
+    {
+      "path": "server/flask_app/tests/test_small_fixture.py",
+      "git_status": " M",
+      "sha256": "f06a0846505528fc5535aad0fb4e5c454362e203dd91b6956e8158c9c77bc341"
+    },
+    {
+      "path": "server/flask_app/tests_api/test_gateway.py",
+      "git_status": " M",
+      "sha256": "052bcf79f6b01aaccfcb0538b4d513fdd5ee26953e5a00b8d8efca2fa9d905e1"
+    },
+    {
+      "path": "server/flask_app/wsgi.py",
+      "git_status": " M",
+      "sha256": "d0e730c9f0089d5c52970d5cd0beec0557567936e631f7236b13f4245b7eea2a"
+    },
+    {
+      "path": "docs/FINAL01_FILE_LIST.md",
+      "git_status": "??",
+      "sha256": "034226c7c22f9c805bf95704a22886c7c46cd3bd12265e1b256517132107690e"
+    },
+    {
+      "path": "docs/FINAL01_REPORT_20261022.md",
+      "git_status": "??",
+      "sha256": "23da17269ff411db98014f71c903b2ebada47ef85b50b06d75e66a53dbf7d4d9"
+    },
+    {
+      "path": "docs/FINAL01_REVIEW_DRAFT.md",
+      "git_status": "??",
+      "sha256": "3e3572d6333c4bb3c59a7a31ff42bd272aa361fe87b5da63403709a9820b2d5c"
+    },
+    {
+      "path": "docs/FINAL01_SOURCES.json",
+      "git_status": "??",
+      "sha256": "f693eeecb30732bfaacd0d39fe58e67d0400fddadf5f52eec4229ce867c46b0b"
+    },
+    {
+      "path": "docs/INT03_CAMERA_TEST_RESULTS_20261021.md",
+      "git_status": "??",
+      "sha256": "2aae71a7db34d90cbd078f5f31d51922a8c61d5f41c9b91f360cab25d7c1bf31"
+    },
+    {
+      "path": "docs/PC_INTEGRATION_REPORT_20261021.md",
+      "git_status": "??",
+      "sha256": "9c197f6d890cccd35e1e07ccc2ec09a6d068333ff96e916397b6f9f553ea2b39"
+    },
+    {
+      "path": "docs/PC_INTEGRATION_SOURCES_20261021.json",
+      "git_status": "??",
+      "sha256": "dae2e2fcee8f772633bb0645ea2da9675772d62350879005e5a70969b8392ea6"
+    },
+    {
+      "path": "integration/pc/tests/run_storage_stack.py",
+      "git_status": "??",
+      "sha256": "a5be39cd9c3aa72a5264ed51c79bc96e31ea59823d1ef84bf046e674984953b4"
+    },
+    {
+      "path": "server/api/examples/work_orders.http",
+      "git_status": "??",
+      "sha256": "79ec7de0124927e88b96378520b39f499a571a29cc707a08ad9eb8a1057788d3"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Controllers/InspectionSubmissionsController.cs",
+      "git_status": "??",
+      "sha256": "8cebb5c81506413ba2e469b7ecfe1848c5b5b2af0e7cbc1452e02c33b9bbd1d9"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Controllers/WorkOrdersController.cs",
+      "git_status": "??",
+      "sha256": "f72bcced4b55db3a76f39cf742e2385877e65570bdd8bdeeb73530a91a8a339b"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/DTOs/InspectionSubmissionRequest.cs",
+      "git_status": "??",
+      "sha256": "5059adcd73ec470e41f76340b1a43f5192bdbc3286c8ea1d5906de91a2b6acfe"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/DTOs/ValidatedSubmission.cs",
+      "git_status": "??",
+      "sha256": "fce1c772d1007aba681db5eb8495d0ccb26dc78da5bd7eec9712711b62ba3c60"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/DTOs/WorkOrderRequest.cs",
+      "git_status": "??",
+      "sha256": "6afbe9ace184ce574b37e08816301a8972684ccd1f6e34d091f95c2f003057ca"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Data/InspectionWriteTransaction.cs",
+      "git_status": "??",
+      "sha256": "b6dbba2c56da85d040fa3389d7a4a603b9c58a6a64be8df56b03e9e9625f7d8b"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Repositories/IInspectionSubmissionRepository.cs",
+      "git_status": "??",
+      "sha256": "1b66dd4dd025a4dd7be38e2a818294614d246361b49e160644c36f2d0aae959b"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Repositories/InspectionSubmissionRepository.cs",
+      "git_status": "??",
+      "sha256": "ead99632e8023fe7f86df4c3dadc208bb7207d78aecc4d1b3414ea378b5c502f"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Repositories/WorkOrderRepository.cs",
+      "git_status": "??",
+      "sha256": "e75ad05eef29749dece4e802f429b7c46e5c4f191142c1ef582d6eec2d8556a5"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Services/InspectionImageStorageService.cs",
+      "git_status": "??",
+      "sha256": "6b7a489430582a510ab185611ede354ad85cbb9f5720f1aa27bf1871f84e9574"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Services/InspectionSubmissionSaveService.cs",
+      "git_status": "??",
+      "sha256": "57a6847f66f2975f4c8eafb93b3a2ff6b357c86ec30fb069fbd6345d7dc36ff8"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Services/InspectionSubmissionService.cs",
+      "git_status": "??",
+      "sha256": "451606eba57f9bbd0378825b863e834338b6d6c6fe3424ade750f36cfa83d28e"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Services/SubmissionSaveException.cs",
+      "git_status": "??",
+      "sha256": "bec965f2053b5e04bdc4363ff75109922f9a1b75ec08e6e10cc8ca93c1bae11f"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Services/WorkOrderException.cs",
+      "git_status": "??",
+      "sha256": "6ec6783548ddad2b9df8e97ba93f45ec9f3133479c94945c7be8d34643b4870d"
+    },
+    {
+      "path": "server/api/src/Manufacturing.Server/Services/WorkOrderService.cs",
+      "git_status": "??",
+      "sha256": "be0f28a97d10416a78638e5f9268fd0d2ceaa9417a1daf44eb533d4ed96b706d"
+    },
+    {
+      "path": "server/api/검증/bundle_api_checks.ps1",
+      "git_status": "??",
+      "sha256": "2d69ec6676ba7c2e135e1fbc5000e8aa44d305db9f0561172cc2e9ab02ae2733"
+    },
+    {
+      "path": "server/api/검증/database_api_checks.ps1",
+      "git_status": "??",
+      "sha256": "8bef2c6ad089f52a4c5a5c53cc39d3021732abae90d5bc758352949b11d9a759"
+    },
+    {
+      "path": "server/api/검증/mfc_api_checks.ps1",
+      "git_status": "??",
+      "sha256": "6082da3e33df670056bfd660afd042c6c972451c55d57d84000ebda96a58ac48"
+    },
+    {
+      "path": "server/api/검증/mfc_contract/Checks.csproj",
+      "git_status": "??",
+      "sha256": "a7e6237a445de48769fa7fc46fc1e460b7f1f861c08e71d7e2a5021aaf86842b"
+    },
+    {
+      "path": "server/api/검증/mfc_contract/Program.cs",
+      "git_status": "??",
+      "sha256": "33f115ced2c018c7402417d09ce369bf3908876c8970b61b5ac9e908d4f6ced4"
+    },
+    {
+      "path": "server/api/검증/server_api_checks.ps1",
+      "git_status": "??",
+      "sha256": "db6f01a9e6ad5cd1e8cce50a8e16f4baa4609f4a1d736a5d9e0fa5fbe9987831"
+    },
+    {
+      "path": "server/api/검증/submission_api_checks.py",
+      "git_status": "??",
+      "sha256": "161bd1cf3e61e930c1f4cb9045d19d8cf7ab420f8bbb55300218822e3fd30c7c"
+    },
+    {
+      "path": "server/api/검증/submission_mysql_checks.py",
+      "git_status": "??",
+      "sha256": "cf65cec0c9aecd0428a06c112d5ed17d917dedb88da725535688cb47a737c805"
+    },
+    {
+      "path": "server/api/검증/submission_storage/Program.cs",
+      "git_status": "??",
+      "sha256": "c06fdd7a82364d20a95279173ac9636a6026815e7e67607c01a3b853209d73eb"
+    },
+    {
+      "path": "server/api/검증/submission_storage/SubmissionChecks.csproj",
+      "git_status": "??",
+      "sha256": "54145f4767e70fab198810106024a4e4e8894db84524baa56f1a37cc7ba4256e"
+    },
+    {
+      "path": "server/api/실행_Flask연결시험.cmd",
+      "git_status": "??",
+      "sha256": "3bf2c2e9a716d0d3f79cd87627b24a199da76864f928dc4409a9d729baf4a10f"
+    },
+    {
+      "path": "server/database/checks/pi_db_audit_2026-10-21/.gitattributes",
+      "git_status": "??",
+      "sha256": "2fd04988d0b8feb8e20e823cfa081e6050f28c984a3712f9cf323fd5545899d9"
+    },
+    {
+      "path": "server/database/checks/pi_db_audit_2026-10-21/README.md",
+      "git_status": "??",
+      "sha256": "0fd143e8ba7ab1d6fa693f98e39cbb1f0ef0df83adef7c64c9c1e7c1ccffd6b6"
+    },
+    {
+      "path": "server/database/checks/pi_db_audit_2026-10-21/check.sql",
+      "git_status": "??",
+      "sha256": "b6e0771f4ff7c1483619f72e5b0c7877da8cba031dda9fb68ca617f274311580"
+    },
+    {
+      "path": "server/database/checks/pi_db_audit_2026-10-21/run.sh",
+      "git_status": "??",
+      "sha256": "cef4ebac63ca0cea583deea198b2994709b0d0eb3d8829969753ec178af867c9"
+    },
+    {
+      "path": "server/database/docs/API_ACCOUNT_HANDOFF_2026-10-21.md",
+      "git_status": "??",
+      "sha256": "72f368337f46f9171de98512aabcd6ff8d09389e2bfbee141bd1e27d7754f2dd"
+    },
+    {
+      "path": "server/database/docs/DB_AUDIT_2026-10-21.md",
+      "git_status": "??",
+      "sha256": "d1fce867305f7fda6da30e9a19223a2b514ac7393bf610f25ed9015a4d0ec689"
+    },
+    {
+      "path": "server/flask_app/app/history_export.py",
+      "git_status": "??",
+      "sha256": "5c7f5b8ee6a224240217dc7207259939a8aaa5a5e5275be8132083a51552d64f"
+    },
+    {
+      "path": "server/flask_app/docs/PI_UI_DEPLOYMENT_2026-10-21.md",
+      "git_status": "??",
+      "sha256": "2cfb3be377cae2e117e3eca20c7056f357737e21f5d7e7a207d647f6ffab38d8"
+    },
+    {
+      "path": "server/flask_app/docs/UI_CHANGES_2026-10-21.md",
+      "git_status": "??",
+      "sha256": "37eb6829db93bc7b3c3b9893e7e3ac896ca391f3266d1fee2d6de012983d3e12"
+    },
+    {
+      "path": "server/flask_app/docs/WORK_SUMMARY_2026-10-21.md",
+      "git_status": "??",
+      "sha256": "2a2eaacc1f287afeed8c0ea0bf7561a2310841e7e3741c98130536a889d1b48d"
+    },
+    {
+      "path": "server/flask_app/scripts/pi/deploy_ui_eac8b09/README.md",
+      "git_status": "??",
+      "sha256": "46d95813602050e171f6db9f5b1c27f4dea6fe29bc6ee643092bee1b85a8f019"
+    },
+    {
+      "path": "server/flask_app/scripts/pi/deploy_ui_eac8b09/build_package.py",
+      "git_status": "??",
+      "sha256": "4f273c36b2d1ee3a8635701dbdaf1d6cd40f5b760ddf21d379b6ce1065c4ef43"
+    },
+    {
+      "path": "server/flask_app/scripts/pi/deploy_ui_eac8b09/deploy_ui.py",
+      "git_status": "??",
+      "sha256": "0a1ade66045b87778167512aa229e27a08c6baa2033629fb8b578155eba49d5b"
+    },
+    {
+      "path": "tests/integration/final01_sources.py",
+      "git_status": "??",
+      "sha256": "3fb4300092775f250b800e6ad999eca233930c5147c415a9011606ad83d2d3a2"
+    },
+    {
+      "path": "tests/integration/inspection_reader_check.cpp",
+      "git_status": "??",
+      "sha256": "26553206222a9010669a8b8241e5c7bd6444eacb4f901d667fcadd8c848cdc0b"
+    },
+    {
+      "path": "tests/integration/run_inspection_reader_checks.cmd",
+      "git_status": "??",
+      "sha256": "b9c0520919d0ba0acd9871a3367ebddf2239999c3f19b2c481c1068018f365fe"
+    },
+    {
+      "path": "tests/integration/run_inspection_reader_checks.py",
+      "git_status": "??",
+      "sha256": "87eb3cc08653e0b2c61a70006ba384aba009198c2fe5fc2306757898e7b27601"
+    },
+    {
+      "path": "docs/FINAL01_CHANGE_INDEX.json",
+      "git_status": "??",
+      "sha256": null,
+      "note": "self-reference; hash omitted"
+    }
+  ]
+}
